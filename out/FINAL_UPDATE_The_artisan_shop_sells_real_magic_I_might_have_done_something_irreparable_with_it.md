@@ -2,7 +2,7 @@
 
 My mother wasn’t recovering, so I knew I had any choice but to go back to that damn shop. Who could have guessed the same girl would still be behind the counter?
 
-She was lazily scrolling on her phone, slumped over the wooden surface and resting her head on her right forearm. I could now plainly see that the same wild ink covered the back of her left hand, reaching all the way to her knuckles. Her right hand, still clutching her vape, was white as snow.
+She was lazily scrolling on her phone, slumped over the wooden surface and resting her head on her right forearm. I could now plainly see that the same wild ink covered the back of her left hand, reaching all the way to her nails. Her right hand, still clutching her vape, was white as snow.
 
 “Bro, if you want to ask me out on a date, just say so,” she said without looking up. “I’m not my mom: I don’t bite.”
 
@@ -207,3 +207,5 @@ She headed for the door, slipped the cube into her backpack and closed it. Then 
 “Could you pack up the components and bring them with you on Friday when you come pick me up at the store? I’ll close at four to prep,” she said, turning back toward me. “I got a reservation. Had to drop my mom’s name and everything. Oh, and wear a fucking suit, please.”
 
 “Whatever,” I mumbled while dialing 911.
+
+[THE DATE HAPPENED](https://www.reddit.com/r/nosleep/comments/1y8eoe0/the_artisan_shop_sells_real_magic_i_have_a_date/)
