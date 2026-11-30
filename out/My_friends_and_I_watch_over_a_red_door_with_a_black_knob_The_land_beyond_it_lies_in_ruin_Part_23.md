@@ -240,3 +240,4 @@ Her lips that were once painted a perfect glossy red were now only the shade of 
 
 “Hello, Jessie…” hummed Adeline, “It’s so lovely to *finally* see you again.”
 
+[{Next Part}](https://www.reddit.com/r/nosleep/s/y4zGFq8iy4)
