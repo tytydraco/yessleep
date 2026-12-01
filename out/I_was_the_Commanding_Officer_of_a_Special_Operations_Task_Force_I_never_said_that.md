@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/99DKo5t66h)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)
+[Previously](https://www.reddit.com/r/nosleep/s/99DKo5t66h)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)| [Next](https://www.reddit.com/r/nosleep/s/RmzGH2cs4T)
 
 I decided against having any of the men sleep in that room that evening. There was enough space in one of the other rooms along the corridor to accommodate the section, although the men weren't too pleased about having to move their things. One of them asked if he'd have to move his locker as well.
 
