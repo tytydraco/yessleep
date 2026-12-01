@@ -230,13 +230,15 @@ I could feel her fingers gently threading through my hair, as if soothing a frig
 
 Elise bent down and, with an irresistible force, pulled me up from where I had collapsed on the floor. She led me toward Maya’s bedroom, just as she had made decisions for me countless times before.
 
-"Look at her, David. She is our daughter, and she believes it herself."
+"'Look at her, David. She is our daughter, and she believes it herself. You can think of her as our other daughter who was absorbed… Maya’s older or younger sister. Don’t you want to make it up to your other daughter? She never even got the chance to be born. Don’t you feel like you owe her even more?'"
 
 So as not to wake Maya, Elise lowered her voice, sounding almost as if she were softly singing a lullaby.
 
-"You're just a hardworking father with so much on your plate every day. It's completely normal that you didn't have time to adjust to your daughter's changes. It's okay, no one is going to blame you… you can slowly learn to accept it."
+"It’s better for us, and it’s better for Maya. You're just a hardworking father with so much on your plate every day. It's completely normal that you didn't have time to adjust to your daughter's changes. It's okay, no one is going to blame you… you can slowly learn to accept it."
 
-Elise gently kissed my cheek, though my eyes couldn't pull away from Maya. She was already asleep, half her little face buried in the pillow, her breathing steady and deep, a faint smile playing on her lips as if she were having a sweet dream.
+Elise gently kissed my cheek, her lips pressing against my skin like ice, yet my eyes couldn't pull away from Maya.
+
+ She was already asleep, half her little face buried in the pillow, her breathing steady and deep, a faint smile playing on her lips as if she were having a sweet dream.
 
 What a lovely face.
 

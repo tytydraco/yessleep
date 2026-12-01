@@ -625,3 +625,5 @@ Looking down at his feet, he says coldly, “Rita was the cook.”
 He stares back up at me, harsh eyes burning into me like hot coals.
 
 “She answered the call last spring.”
+
+[part 2](https://www.reddit.com/u/PattFoad/s/KD2uFSGunQ) [part 3](https://www.reddit.com/u/PattFoad/s/7ESD5f4R8B)

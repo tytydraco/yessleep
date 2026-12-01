@@ -366,4 +366,4 @@ But that's when I got the notification.
 
 'Selania, as a VIP Gold Member, has booked a repeat date. The date will be this coming Friday, 12/4/2026.'
 
-[\[Part 2\]](https://www.reddit.com/r/TalesFromTheCreeps/s/qcPkdvazPu)
+[\[Part 2\]](https://www.reddit.com/r/nosleep/s/je2ffciFPR)

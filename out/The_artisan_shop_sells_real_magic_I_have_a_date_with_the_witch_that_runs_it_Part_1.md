@@ -209,3 +209,5 @@ I didn’t dignify her with a response.
 “I could,” she conceded. “But in my world, word is bond. People who know things they shouldn’t can do very bad things to a man who breaks his promise.”
 
 She finally disappeared through the doors.
+
+[\[Part 2\]](https://www.reddit.com/r/nosleep/comments/1y9hql4/the_artisan_shop_sells_real_magic_i_have_a_date/)
