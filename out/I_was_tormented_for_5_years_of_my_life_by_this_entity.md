@@ -1,0 +1,31 @@
+Hi my name is Sylvia (fake name) and I have been wanting to tell someone this ever since it happened but it has left me so scarred that I never could bring myself to do it. Just a warning this is very emotional and no one should go through what happened to me. Now I am in my junior year of college and I am 21 years old.
+
+This started when I was in 6th grade. Back then I was very naive and was interested in the other side of the spiritual plane. I am Catholic and was raised in a very traditional Catholic family so these topics of the paranormal, demonic entities, ouija, and other topics involved were banned and back then I didn't really know why or understood how it was bad. But I was curious and still am, so I would read supernatural books whenever I could get my hands on one. And one day in 6th grade I saw a book on ouija stories and I checked it out of the school library. Now that I think about it, I am very surprised that they allowed books like this in a school because not only was this book about stories at the end of it, it taught you how to play it. 
+
+But in a Catholic family we obviously didn't have a board so I came up with a solution and that was to make a homemade one. So I did. And this is what started my torment by this entity because when I made it and then proceeded to play it I woke up something truly evil. That night I had my very first nightmare. This nightmare was my first one ever. My dreams beforehand were happy, sometimes sad but never scary to where I would vomit when I woke up or would start uncontrollable crying. This nightmare was about how I was camping with my grandma and we were being followed by some creature we could not see and we eventually fell asleep in the cabin but I was awoken to scratching noises at the front door of the cabin and so I got up and looked out the window and what I saw in this first nightmare would be the entity I would see in all of my dreams forward. 
+
+To describe this entity I would need Picasso himself to draw it because it is hard to explain. This entity would take the shape of different animals in each dream but it would always have the face of a human but the skull of a wendigo and his eyes would follow me no matter where I was in the dream and he would always try to enter the building I was in but everytime I would reject it and then I would wake up in cold sweat and the tell tale sign that I had this nightmare was I would wake up with three deep red scratches on my body.
+
+I tried to explain the scratches and told myself maybe I did it in my sleep but I am a nail bitter and don't have nails for that, or maybe I scratched myself on the bed post but that would require me to rub against it three times wherever the scratches were which is not possible when the scratches were in my inner thigh or my chest. But I have siblings so maybe my siblings were scratching me at night for whatever reason but I sleep alone in my room and my mom put a camera in the hallway and everytime I would get a scratch she would check to see if anyone went in my room and no one would.
+
+Then in 7th grade that's when things got worse. I got very ill and went to the hospital because my whole body would not move. My muscles stopped working and I couldn't move my hands. And then I got discharged because they just told me it was anxiety and I was having a panic attack which sometimes can cause your body to freeze up. But that whole night I couldn't move my hands and when I woke up not only did I remember having the nightmare I had a deep scratch on my shoulder in the letter of a Z. My mom thought I was committing self harm although I was not and she put me in a therapy program which did not help with any of these events because it wasn't helping with what I was actually going through. 
+
+The same thing would happen every night for these 5 years. But the third year in that's when I started seeing my nightmare entity in the real world. He would be around the corner of where I was when I was in public and I tried my best to get rid of him. I tried holy water, praying, but nothing worked. And at night when my mom would tell me to close all the blinds to every window I could feel his presence outside looking at me and I was so scared every time. I would get that feeling of GET OUT GET AWAY. Fight or flight type situation. Around this time is also when my sleep paralysis started and my thoughts of harm.
+
+I knew I needed to do something because he was getting stronger by the day. In the beginning it was just dreams then it started getting physical. That's when I drew the line. I told my mom I wanted to get baptised because I never was as I was in foster care and my bio parents were not Christian.
+
+Not to mention holy water would itch and sting whenever I would go to church and I would get pounding migraines at church.
+
+Then in 11th grade I got baptised and everything stopped. He did not appear out in public, my nightmares stopped, the scratches stopped, the vomiting after waking up stopped, everything stopped. Since then I have not touched anything paranormal. I just listen to the stories and stay away from the actual things. I know this sounds very impossible but this happened to me and is very personal and I don't ever joke around. 
+
+If I could tell people anything it would be do NOT get into these things they are very real and you will regret it if you ever succeed. And sometimes I do feel like he is lurking for me to have a weak point in my life again. But I am strong and rebuke him and his effects he had on me and I am a follower of Jesus and when I have that he cannot touch me EVER again. 
+
+A photo that was taken at the time and I have no recollection of ever taking that photo especially since it was on my mom's phone because I didn't have one at the time. My mom scolded me for going on her phone but I never did. The scariest thing ever to me. 
+
+Worse of all, now as a college student, I am not involved as I should be in my faith, and recently i have been getting those same scratches that burn but I still am a nail biter. But so far, no nightmares, sleep paralysis, or vomiting. Although, I am starting to get insomnia again which is one of the first symptoms I noticed when it first started...
+
+Thank you for reading about what happened to me.
+
+Many wishes,
+
+Sylvia <3

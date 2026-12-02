@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/9XLhGRHju8)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)
+[Previously](https://www.reddit.com/r/nosleep/s/9XLhGRHju8)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)| [Next](https://www.reddit.com/r/nosleep/s/HjvL3Ezza6)
 
 "Did Captain Jenkins say anything when you spoke to her?"
 

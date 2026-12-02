@@ -341,3 +341,5 @@ Elise> Have you seen my father?
 He is here now, watching me. I can feel him in the corner.
 
 Reddit I tried to fix things and I made them worse. Please Help.
+
+[\[Part 3\]](https://www.reddit.com/r/nosleep/s/g2Q8Apr9TR)
