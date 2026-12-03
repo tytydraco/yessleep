@@ -296,9 +296,7 @@ Then I saw him, but he looked different this time. There was not a single scratc
 
 He turned to look at me and slightly smiled. There was nothing off about it, and I didn't feel afraid. I wanted to smile back but I couldn't. I wanted to say so much to him, I wanted to apologize, I wanted to ask how he had followed me everywhere for months, I wanted to just talk to him again. But I couldn't.
 
-He walked towards me and crouched down on one knee to be eye level. It really felt like him, not whatever he was before. I didn't feel the presence of something bad, I just felt the presence of Josh as I knew him. For a moment he was silent and looked around my room. He did this a few times before a satisfied smile formed on his face. He looked up at me with a single tear in his eye and spoke to me.
-
-*"Thank you."*
+He walked towards me and crouched down on one knee to be eye level. It really felt like him, not whatever he was before. I didn't feel the presence of something bad, I just felt the presence of Josh as I knew him. For a moment he was silent and looked around my room. He did this a few times before a satisfied smile formed on his face. He looked up at me. For a few short seconds I thought he was going to say something, but he didn’t. He nodded at me appreciably.   
 
 Then he was gone, and that was the last time I ever saw him.
 

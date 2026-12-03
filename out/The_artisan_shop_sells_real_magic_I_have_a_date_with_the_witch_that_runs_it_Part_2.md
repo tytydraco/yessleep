@@ -251,3 +251,5 @@ I lowered the gun and “holstered” it. She turned away from me and started wa
 She eventually stopped in a wide clearing.
 
 “Let’s set up camp while I explain the plan.”
+
+[\[Final Part\]](https://www.reddit.com/r/nosleep/comments/1yb342a/the_artisan_shop_sells_real_magic_i_have_a_date/)

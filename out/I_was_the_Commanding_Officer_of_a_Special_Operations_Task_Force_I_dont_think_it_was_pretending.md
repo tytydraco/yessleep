@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/UadrDABgQw)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)
+[Previously](https://www.reddit.com/r/nosleep/s/UadrDABgQw)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/CfExWsDFvK)| [Next](https://www.reddit.com/r/nosleep/s/mn7aCky3fT)
 
 "Has anyone else seen that scar, sir?"
 

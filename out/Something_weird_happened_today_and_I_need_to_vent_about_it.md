@@ -1,6 +1,6 @@
 Didn't know which subreddit to use, so I chose this one.
 
-Hi Reddit, I'm a 16-year-old male, and this is my first time posting here, so I'll do my best to include all the info. 
+Hi Reddit, I'm a 16-year-old male, and this is my first time posting here, so I'll do my best to include all the info.
 
 I live with my mom; she and my dad separated when I was only five, and for most of my life it's been me, my older sister(who's in university in a different area), and my mom. I'm a very responsible individual, as my mom always likes to tell me, so she's always confident in leaving me alone whenever she has to leave town for work, as I'm pretty socially awkward and don't like being around people, so she doesn't have to worry about me throwing a party or all that cliché stuff you see in teenage movies.
 
@@ -15,3 +15,9 @@ A few hours went by, and now I'm in bed; I made sure to lock all the doors, incl
 Am I being paranoid, or am I being cautious? Anything will help, as I'm sure I won't be getting any sleep tonight because of this.
 
 Sorry for any spelling mistakes/gramma its late at night and I'm typing this in bed.
+
+
+
+Update:
+
+Hello everyone, I just wanted to say everything is fine. For the past 2 days, I haven't noticed anything suspicious going on in the house. Thank you for the comments telling me to stay safe and keep my phone close. Also, a huge thanks to the person who was concerned about the attic; I went up and checked just to be safe. There was nothing there; thank God! It's safe to say it was a false alarm, and I was just imagining the worst. I have to go to school now, I'm so grateful for all of you. Bye.
