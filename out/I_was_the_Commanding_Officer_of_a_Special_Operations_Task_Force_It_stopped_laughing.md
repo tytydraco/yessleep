@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/WmoXXwEMii)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/kTkTPFU7Lr)
+[Previously](https://www.reddit.com/r/nosleep/s/WmoXXwEMii)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/kTkTPFU7Lr)| [Next](https://www.reddit.com/r/nosleep/s/FkD9XhzUp9)
 
 "All the time?"
 

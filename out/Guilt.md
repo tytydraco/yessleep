@@ -288,15 +288,15 @@ I woke up. I couldn't move.
 
 My eyes widened, indescribable panic overtook me. It had been over a year since this had happened. How was it happening again? Something wasn't right, I thought this was over. I had to fight against it, this time I was motivated.
 
-Nothing happened for a few minutes, I felt completely alone this time. I couldn't feel his presence, but that still did nothing to calm my nerves. It even made it worse. When was he going to show up? Every second that went I felt I would see him standing in front of me, but he didn't appear. Something really wasn't right.
+Nothing happened for a few minutes, I felt completely alone this time. I couldn't feel his presence, but that still did nothing to calm my nerves. It even made it worse. When was he going to show up? Every second that went by I felt I would see him standing in front of me, but he didn't appear. Something really wasn't right.
 
 As I was trying to calm myself, out of nowhere my bedroom door fully opened. It was sudden and if I was able to speak I would have screamed.
 
-Then I saw him, but he looked different this time. There was not a single scratch on him, no ripped clothing and no terrifying blank stare. It was just Josh. Josh as I had last seen him the year before.
+Then I saw him, but he looked different this time. There was not a single scratch on him, no ripped clothing and no blank stare. It was just Josh. Josh as I had last seen him the year before.
 
 He turned to look at me and slightly smiled. There was nothing off about it, and I didn't feel afraid. I wanted to smile back but I couldn't. I wanted to say so much to him, I wanted to apologize, I wanted to ask how he had followed me everywhere for months, I wanted to just talk to him again. But I couldn't.
 
-He walked towards me and crouched down on one knee to be eye level. It really felt like him, not whatever he was before. I didn't feel the presence of something bad, I just felt the presence of Josh as I knew him. For a moment he was silent and looked around my room. He did this a few times before a satisfied smile formed on his face. He looked up at me. For a few short seconds I thought he was going to say something, but he didn’t. He nodded at me appreciably.   
+He walked towards me and crouched down on one knee to be eye level. It really felt like him, not whatever he was before. I didn't feel the presence of something bad, I just felt the presence of Josh as I knew him. For a moment he was silent and looked around my room. He did this a few times before a satisfied smile formed on his face. He looked up at me. For a few short seconds I thought he was going to say something, but he didn’t. He nodded at me in a reassuringly.
 
 Then he was gone, and that was the last time I ever saw him.
 

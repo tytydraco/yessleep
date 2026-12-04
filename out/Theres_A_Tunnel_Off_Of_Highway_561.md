@@ -1,4 +1,4 @@
-Vietnam, 1967, was hell. The dense jungle, with its persistent heat and moisture, along with the lack of any good, clean, gonorrhea-free pussy for miles would’ve been bad enough.  Throw in the constant attacks from mosquitoes and diseases that were almost as vicious as the VC, and now you had a real *problem*. Sometimes, if you're unlucky, they come to you. Thought you could take that smoke break just off base during your night watch? Sorry, Charlie decided it was the perfect night for your brains to exit the back of your head at the speed of sound instead. To say the least, me and the men of company A hated this shit hole.
+Vietnam, 1967, was hell. The dense jungle, with its persistent heat and moisture, along with the lack of any good, clean, gonorrhea-free pussy for miles would’ve been bad enough. Throw in the constant attacks from mosquitoes and diseases that were almost as vicious as the VC that waited for you in the thick foliage, and now you had a real fucking *problem*. Sometimes, if you're unlucky, they come to you instead and decide that your brain exiting the back of your head at the speed of sound was a better fit for your night than your off-base smoke break. To say the least, the men of company A and I hated this shit hole.
 
 ​It was the morning of July 2nd. Our company, along with Company B, was told to march up Highway 561 to take back control of this precious asphalt. It had been pretty routine, another tromp through horrid Vietnamese summer weather, until a few cracks were heard at the front of the column. They were Pop-shots from enemy snipers placed along the highway. I thanked whatever god there was that our company hadn’t been tasked with being the head of the column, as not too long after the first few sniper shots were fired, there was an eruption of small-arms fire, accompanied by mortar and light artillery, that came crashing into Company B.
 
@@ -50,15 +50,15 @@ Just as I was about to take a peek through the crude entrance, I heard the crunc
 
 ​“Yeah, to say the least, it hurts like hell,” I said while tentatively touching the fresh wounds. The portion of my head below the helmet seared with white-hot pain. My hands weren’t spared either when I threw the flaming helmet off me. I gingerly brushed my eyebrow and watched as little black motes of what was once hair, drifted by my eye and floated to the ground.
 
-“Who gives a fuck about your head, pansy? You’re alive and, more importantly, you can move, which is what we need to be doing.” King growled. I grimaced at him.
+“Who gives a fuck about your head, pansy? You’re alive and, more importantly, you can *move*, which is what we need to be doing.” King growled. I grimaced at him.
 
-​“Well, what are we supposed to do? VCs are gonna be watching that tunnel entrance for the next week! Or until they think we’ve starved!” McCammon cried.
+​“Well, what are we supposed to do? VCs are gonna be watching that tunnel entrance for the next *week*! Or until they think we’ve *starved*!” McCammon cried.
 
-​“Yeah, no shit,” King spat. “We need to see if there is another way out before those Viet Cong let their pals know to watch for five idiots stumbling out of the earth”
+​“Yeah, no *shit*,” King spat. “We need to see if there is another way out before those Viet Cong let their pals know to watch for five *idiots* stumbling out of the earth”
 
 ​“You need to cool it, King,” Crichton intervened. “But he does have a point; we need to move, and quickly if we want any guarantee of making it out alive”.
 
-​“Fuck this. This is bad, man. How are we supposed to find a way out before then? We don’t know where the fuck we’re going!” McCammon responded.
+​“Fuck this. This is *bad*, man. How are we supposed to find a way out before then? We don’t know where the fuck we’re going!” McCammon responded.
 
 ​“Ok, ok, we just need to calm down and start moving,” I said
 
@@ -120,7 +120,7 @@ This one was larger and had a thick wooden pole in the center to support the roo
 
 ​“Jesus Christ,” I said, now starting to feel my head spin with possibilities.
 
-​“Jesus Christ is right. I watched, no, I felt that kid die in my arms,” Crichton added.
+​“Jesus Christ is right. I watched, no, I *felt* that kid die in my arms,” Crichton added.
 
 ​“Well, clearly one of those goddamn V.C. dragged him into that tunnel,” King hissed.
 
@@ -150,7 +150,7 @@ We started crawling out of the tunnel one by one. “Pleased to meet you, fine g
 
 ​That happy varnish quickly washed away when he laid his eyes upon me and my scorched head. “Holy shit, y’all got an ambulatory?”
 
-“Yeah, the guy got blasted by a big scary Vietnamese dragon! Shit was a real hoot!” King said in a mocking voice. I could feel the anger reaching a boiling point.
+“Yeah, the guy got blasted by a big scary Vietnamese dragon! Shit was a real *hoot*!” King said in a mocking voice. I could feel the anger reaching a boiling point.
 
 “That’s hilarious, man,” Davis replied flatly. “Freeman, get that radio call goin’ so we can get him out of here sooner rather than later”
 
@@ -176,7 +176,7 @@ Crichton replied, “Well, we’re not entirely sure. We didn’t see or even he
 
 “Jesus Christ…” Davis whimpered. “Finish up that radio call, God dammit”, Freeman flicked his eyes at him mid-sentence, clearly annoyed.
 
-​We all waited on bated breath for Freeman to finish on the radio. We stood around and stared at him with pleading, intense eyes when I felt a chilling sensation of equally intense eyes digging into me. I quickly glanced at the treeline. There was nothing. While the V.C. were quite good at hiding in those thick jungle trees I had grown accustomed to, something told me this wasn’t the source of the strange anxiety I felt. No, I felt that there was a worse option for the gnawing fear, and I slowly turned to face the tunnel. It felt as if time slowed when I met the gaze of three yellow, bloodshot eyes. I felt my stomach drop. I watched in mental slow motion as the pairs of eyes ascended the tunnel, revealing hideously eager, toothy grins. Their faces were brown, scaly flesh with tufts of wispy hair that sparsely covered them. Their heavy brows and drooping jaws felt so familiar at that moment; Homo Erectus lost its humor. The skulls in the punji pit belonged to these creatures' ancestors.
+​We all waited on bated breath for Freeman to finish on the radio. We stood around and stared at him with pleading, intense eyes when I felt a chilling sensation of equally intense eyes digging into me. I quickly glanced at the treeline. There was nothing. While the V.C. were quite good at hiding in those thick jungle trees I had grown accustomed to, something told me this wasn’t the source of the strange anxiety I felt. No, I felt that there was a worse option for the gnawing fear, and I slowly turned to face the tunnel. It felt as if time slowed when I met the gaze of three pairs of yellow, bloodshot eyes. I felt my stomach drop. I watched in mental slow motion as the pairs of eyes ascended the tunnel, revealing hideously eager, toothy grins. Their faces were brown, scaly flesh with tufts of wispy hair that sparsely covered them. Their heavy brows and drooping jaws felt so familiar at that moment; Homo Erectus lost its humor. The skulls in the punji pit belonged to these creatures' ancestors.
 
 The slow motion broke. I hastily raised my rifle. The upper halves of the creatures were now exposed. My first shots went wild, veering left and right of the proto-humans. The angry beads of steel kicked the dirt around the tunnel entrance, and momentarily paused the apes’ advance. My comrades must’ve taken notice, as I saw more plumes in the dirt from frantic bullets. The apes broke from their initial shock, and the black pupils that swam in the bloody piss color of their eyes dilated in pure rage. They let out a horrible shriek and began their charge at us.
 
@@ -194,7 +194,7 @@ I was filled with a coolness. I knew that if I didn’t get my shooting straight
 
 After it was clear that Davis had gotten the message, the ape got off of his body, leaving the cross standing in the ruins of Davis’s left eye, the leather lace lazily dangling off the side of his bloodied face. It moved towards his feet and began dragging his limp body towards the center of the chamber. 
 
-I tracked the creature’s path across the chamber, and it led my eyes to a hulking mass of dark, writhing flesh embedded in the earth. I could see the edges of what I could only assume was the mouth of the inexplicable mass. Crowning the hole in the earth were huge, filthy teeth. The ape delightedly dragged his prize over the dark, veiny lump, and gave Davis’s body one final shove into the maw of the flesh pit. I heard one final weak and raspy scream from Davis as he slid into its mouth.
+I tracked the creature’s path across the chamber, and it led my eyes to a hulking mass of dark, writhing flesh embedded in the earth. I could see the edges of what I could only assume was the mouth of the inexplicable mass. Crowning the hole in the earth were huge, filthy teeth. The ape delightedly dragged his prize over the dark, veiny lump, and shoved Davis’s body into the maw of the flesh pit. I heard one final weak and raspy scream from Davis as he slid into its mouth.
 
 The pit contracted around his body, and as it did, a sickening wet crunch sounded throughout the chamber. The disgusting noise made me want to vomit, but it hurt too much to retch. It continued to chew its spoon-fed meal, and as it did, the cracks and pops of Davis’s body became softer as his body slowly turned into a digestible mush. 
 
@@ -204,7 +204,7 @@ My eyes again studied the previously dim tendrils holding up the chamber walls a
 
 I watched as the crowd of apes excitedly hobbled towards these fruits. Once the milky sacs were fully plump, an ape covered in a crude tapestry of human and animal skin tore them off the tendril. The ape shaman revealed a jagged stone from its grotesque and morbid cloak. The huddled apes approached this shaman in a semi-orderly fashion. Their hands held the top portions of skulls. Some skulls were those of animals, but a staggering majority appeared human, though some even held helmets.
 
-The shaman of the unearthly pit plunged the stone into the fruit* *and began rationing its contents to his hungry disciples. As each ape’s bowl was filled with the dribbling white substance, it would hurriedly rush off to some dark corner and impatiently devour its meal. The shaman soon ran dry of fruits to feed his followers, and the room started to dim ever so slightly. The apes stirred and became restless. The shaman, observing the growing distress of his flock, raised a thick bony finger at King. His congregation's heads all swiveled to face King, who still sat on the floor paralyzed with complete and agonizing terror.
+The shaman of the unearthly pit plunged the stone into the fruit and began rationing its contents to his hungry disciples. As each ape’s bowl was filled with the dribbling white substance, it would hurriedly rush off to some dark corner and impatiently devour its meal. The shaman soon ran dry of fruits to feed his followers, and the room started to dim ever so slightly. The apes stirred and became restless. The shaman, observing the growing distress of his flock, raised a thick bony finger at King. His congregation's heads all swiveled to face King, who still sat on the floor paralyzed with complete and agonizing terror.
 
 The creatures moved swiftly and closed the distance between them and King with a starving eagerness. However, King had broken from his paralysis and rose to his feet, clenching a combat knife in his hands. The first ape that attempted to grapple him to the ground, had the combat knife driven through the side of its skull. It fell limp as it died, but King, who had been blinded by primal instinct, had driven the blade hilt deep into the creature’s head. He now pried at the knife with both hands in a frantic attempt to free it from his victim. His trials were fruitless.
 
@@ -232,7 +232,7 @@ The hole began its first terrible crunch, but what should’ve been the loud wet
 
 We tried to move quickly, despite the intense assault on our senses. But Egan was slowing us, and the apes were coming back from the daze the creature and King had put them in. I gave Crichton only a look, but it told him all of my thoughts at that moment. He violently shook his head and began dragging Egan faster.
 
-A glance back revealed 4 of the hideous half-humans charging at us with pure bloodlust in those pissy eyes. I knew we had a scarce chance of outrunning them in perfect health, much less in our current condition. There was only one way out, Egan. Another sacrifice was needed to escape this place of many offerings. Crichton would obviously object to the plan that formed in my head, but he would have no choice but to either live or become another one of the flesh pit’s prizes.
+A glance back revealed four of the hideous half-humans charging at us with pure bloodlust in those pissy eyes. I knew we had a scarce chance of outrunning them in perfect health, much less in our current condition. There was only one way out. Egan. Another sacrifice was needed to escape this place of many offerings. Crichton would obviously object to the plan that formed in my head, but he would have no choice but to either live or become another one of the flesh pit’s prizes.
 
 I let Egan slip from my hands and watched the deeply disturbing form of horror and betrayal appear on Egan and Crichton’s faces.
 
@@ -254,7 +254,7 @@ A man from the helicopter approached me, “We thought you guys were goners with
 
 It was Crichton who had shoved me to the ground and now mercilessly slammed my face with the bare knuckles of his fist. He had a deep gash across the right side of his face. His optic nerve dangled from the open hole where his eye had been when I left him and tickled the bare bone that replaced the top of his cheek. He was ripped off me by the man from the helicopter, and my consciousness left me again.
 
-I awoke in a field hospital. A deep ache resounded across me, mostly around my deeply damaged face. Looking across my bandaged body I found a letter sitting on top of my chest. With shaky hands I grabbed it.
+I awoke in a field hospital. A deep ache resounded across me, mostly around my deeply damaged face. Looking across my bandaged body I found a letter sitting on top of my chest. With shaky hands I opened it.
 
 Inside the letter, only one sentence was jaggedly etched on the paper.
 

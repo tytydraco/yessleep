@@ -384,4 +384,4 @@ One of them will end up alone with me.
 
 And her father.
 
-[\[Part 4\]](https://www.reddit.com/r/TalesFromTheCreeps/s/yBXR7J9KWp)
+[\[Part 4\]](https://www.reddit.com/r/nosleep/s/pg7Yw2gYaw)
