@@ -1,6 +1,6 @@
 I’ve been working as a Transportation Security Officer in a small local airport for about five years now.
 
-Or rather, was working as one. 
+Or rather, was working as one.
 
 I worked the graveyard shift, when things start to get quiet in the early hours of the day which you couldn’t consider morning.
 
@@ -100,7 +100,7 @@ She screened his suitcase and her face went pale. Exactly how I must’ve looked
 
 She let the luggage pass. He took it and turned to leave.
 
-I breathed a sign of relief. She knew what to do.
+I breathed a sigh of relief. She knew what to do.
 
 I started to turn towards Kimberly when I heard a beeping noise.
 

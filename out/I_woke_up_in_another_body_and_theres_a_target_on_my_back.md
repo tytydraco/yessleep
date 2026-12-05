@@ -93,3 +93,6 @@ They put me on a bus when I walked out of there, and I spent the ride thinking a
 I don’t know why I’m posting this here. I’ve used this site as an amusement for years, and always wondered about the sad, lost souls who find themselves so low they have to beg for answers from people they’ll never know.
 
 So here’s hoping someone out there has a clue.
+
+  
+[\[Part 2\]](https://www.reddit.com/r/nosleep/comments/1ycyieh/i_woke_up_in_another_body_and_something_else_is/)
