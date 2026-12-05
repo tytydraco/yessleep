@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/qXFWTSUBsL)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/KWfEirg8jL)
+[Previously](https://www.reddit.com/r/nosleep/s/qXFWTSUBsL)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/KWfEirg8jL)| [Next](https://www.reddit.com/r/nosleep/s/djJTUNvbST)
 
 "What do you mean?"
 
