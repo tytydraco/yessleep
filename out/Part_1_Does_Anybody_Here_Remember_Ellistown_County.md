@@ -101,3 +101,5 @@ It’s strange looking back and realizing how wrong I was.  
 \[[Part 2](https://www.reddit.com/r/nosleep/comments/1y0vlif/part_2_does_anybody_here_remember_ellistown_county/)\]
 
 \[[Part 3](https://www.reddit.com/r/nosleep/comments/1y6yxi5/part_3_does_anybody_here_remember_ellistown_county/)\]
+
+[\[Part 4\]](https://www.reddit.com/r/nosleep/comments/1yecnws/part_4_does_anybody_here_remember_ellistown_county/)

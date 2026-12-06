@@ -116,5 +116,9 @@ And after that, my memories of Ellistown, fade down to a few snapshots and blurr
 
 [\[Part 1\]](https://www.reddit.com/r/nosleep/comments/1xttd6g/part_1_does_anybody_here_remember_ellistown_county/)
 
+
+
 \[[Part 3](https://www.reddit.com/r/nosleep/comments/1y6yxi5/part_3_does_anybody_here_remember_ellistown_county/)\]
 
+  
+[\[Part 4\]](https://www.reddit.com/r/nosleep/comments/1yecnws/part_4_does_anybody_here_remember_ellistown_county/)

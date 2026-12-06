@@ -8,7 +8,7 @@ In case you didn't grow up with a Baba, a domovoy is a house spirit. He's a litt
 
 When I was little and I wouldn't finish my soup, she'd lean down close and tell me there were two faces behind every stove. The one you feed, and the one you forget. I always finished my soup.
 
-My mom calls all of this "Baba's nonsense." But she's also never whistled indoors in her life.
+My mom calls all of this "Baba's nonsense." But she's also never once whistled indoors in her life.
 
 Baba passed away in March. She was eighty-nine and mean as a wasp right up until the end, and I miss her so much that some days I can't look at a jar of pickles (pickles were her favorite). The week before she died, she pulled me down by my sleeve in her hospital bed and pressed a recipe card into my hand. Then she said, in Russian so the nurse wouldn't understand, "Don't let your mother throw out the slipper."
 
@@ -44,13 +44,13 @@ My little Kotleta started sleeping on the kitchen floor in front of the fridge, 
 
 The milk was always still there in the morning, with a skin on it. That used to bother me when I was little, and Baba would laugh at me. "He doesn't drink it, Milochka. He's not a cat. He just likes to be remembered."
 
-On Baba's birthday in July, I cried so hard in bed that I made myself sick. Sometime after midnight, something patted me on the head. Twice. Warm and soft, like a fur mitten with a hand inside it. Kotleta was asleep on the dresser across the room.
+On Baba's birthday in July, I cried so hard in bed that I made myself sick. Sometime after midnight, something patted me on the head. Warm and soft, like a fur mitten with a hand inside it. Kotleta was asleep on the dresser across the room.
 
 I didn't scream. Instead, I said, "Thank you, Dedushka," into my pillow, and I slept better than I had since March.
 
 On the first day of school I slept through my alarm, and at 6:40 AM on the dot the smoke detector chirped once, very loudly. The battery was fine. And it never did it again.
 
-Then school started, and I fell apart the normal way. If you've never taught second grade, imagine being in charge of twenty-four tiny drunk people who all need to tell you something right now. I left the house at 6:30 AM and got home at 6:30 PM. I ate cereal for dinner. I cried in my car in the Target parking lot twice in one week, about nothing, sometimes about Baba.
+School continued, and I fell apart the normal way. If you've never taught second grade, imagine being in charge of twenty-four tiny drunk people who all need to tell you something right now. I left the house at 6:30 AM and got home at 6:30 PM. I ate cereal for dinner. I cried in my car in the Target parking lot twice in one week, sometimes about nothing, sometimes about Baba.
 
 I forgot the milk one night in September. Then I forgot it a few more times. By October I was remembering maybe once a week, usually at one in the morning, and I'd pour it with my eyes half shut and forget to say good night. The old milk turned. The saucer grew a gray skin and a cloud of fruit flies, and every time I saw it I thought, I'll deal with that tomorrow.
 
@@ -60,9 +60,9 @@ I was going to call her back on Sunday. She went into the hospital on Saturday.
 
 I lost my keys three times in October. My pothos started wilting. The kitchen faucet started dripping again, and Kotleta moved back to my bed. I didn't notice any of it as one thing. You don't hear the fridge hum until it stops.
 
-Halloween was a Saturday this year. I skipped Dani's party and had what she calls a stress clean, which is when you're too overwhelmed to do anything so you do absolutely everything. I scrubbed the grout and alphabetized my spices. Then I finally opened the boxes of Baba's things my mom had made me take and sorted them into donation bags, which I'd been avoiding for six months and did in one afternoon with a true crime podcast playing so I wouldn't have to think about it.
+Halloween was a Saturday this year. I skipped Dani's party and had what she calls a stress clean, which is when you're too overwhelmed to do anything so you do absolutely everything. I scrubbed the grout on my kitchen floor and alphabetized my spices. Then I finally opened the boxes of Baba's things my mom had made me take and sorted them into donation bags, which I'd been avoiding for six months and did in one afternoon with a true crime podcast playing so I wouldn't have to think about it.
 
-When I pulled the fridge out to clean behind it, there was the slipper, furry with dust. It smelled so much like Baba that I had to sit down on the floor.
+When I pulled the fridge out to clean behind it, there was the slipper, furry with dust. It smelled so much like Baba that I had to take a moment and sat down on the floor.
 
 I knew what the card said. But I put the slipper in the donation bag anyway. Baba was gone and her slipper was still here, and I couldn't stand to look at it anymore. I poured the sour milk down the sink and threw the saucer in the trash, and I dropped four bags off at Twice Loved Thrift on my way to buy more paper towels.
 

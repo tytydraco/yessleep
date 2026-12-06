@@ -981,3 +981,5 @@ If you ever get a black envelope embossed with a rabbit with red eyes, don't ope
 I know exactly what my wife is worth to me.
 
 I have absolutely no idea what I'm worth to her.
+
+[A Grandson's Story](https://www.reddit.com/r/nosleep/comments/1yeecj3/my_grandfather_drove_his_car_through_somebodys/)

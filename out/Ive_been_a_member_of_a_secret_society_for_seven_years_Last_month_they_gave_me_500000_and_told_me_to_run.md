@@ -1315,3 +1315,5 @@ They really, genuinely liked me.
 And this is what they were willing to do to somebody they liked.
 
 [Next: Another account of the Scarlet Rabbit Society](https://www.reddit.com/r/nosleep/comments/1ycs3oj/i_was_offered_five_million_dollars_to_kill_my/)
+
+[A Grandson's Story](https://www.reddit.com/r/nosleep/comments/1yeecj3/my_grandfather_drove_his_car_through_somebodys/)

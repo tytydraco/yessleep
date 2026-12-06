@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/SpFsXfKPWU)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)
+[Previously](https://www.reddit.com/r/nosleep/s/SpFsXfKPWU)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/CAiTdMphBj)
 
 "Do you think it'll start again if he comes back?"
 

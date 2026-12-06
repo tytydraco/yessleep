@@ -18,12 +18,7 @@ The next morning, as I was sitting inside and wondering if my mother was correct
 
  
 
-
-
 \*\*\* 
-
-  
-
 
 The next memory that is still vivid to me came to fruition a few days after the former, and concerned another girl in our trailer park, whom Isie was great friends with. Her name was Emma, and she was quite recognizable. Her hair was messy and uncut and black, and she wore a purple dress with randomly assorted spots constantly. I did not like her; I thought of her as a block between Isie and I, as Isie would occasionally turn down my visits to her trailer, if Emma was there. 
 
@@ -45,16 +40,10 @@ Over the next few days, Isie got even more panicked, and she showed me every ste
 
 Isie committed suicide a few years ago, though I don’t know why or how. I just know she’d already left Ellistown. I leave you with all this information, in hopes that it further helps solve the mystery of Ellistown County. That is all I can tell you. Thank you for reading. 
 
-
-
-
-
  \- Haruki 
 
-
-
-  
 \[[Part 1](https://www.reddit.com/r/nosleep/comments/1xttd6g/part_1_does_anybody_here_remember_ellistown_county/)\]
 
-  
 \[[Part 2](https://www.reddit.com/r/nosleep/comments/1y0vlif/part_2_does_anybody_here_remember_ellistown_county/)\]
+
+[\[Part 4\]](https://www.reddit.com/r/nosleep/comments/1yecnws/part_4_does_anybody_here_remember_ellistown_county/)
