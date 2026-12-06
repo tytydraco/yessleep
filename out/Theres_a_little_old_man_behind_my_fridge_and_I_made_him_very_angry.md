@@ -6,13 +6,13 @@ My grandmother, Baba Zoya, came over from a village outside Vologda, Russia in 1
 
 In case you didn't grow up with a Baba, a domovoy is a house spirit. He's a little old man who lives behind the stove and looks after the family, as long as the family looks after him. Baba never called him a domovoy, because to her that was like calling your grandpa "the elderly man." She called him Dedushka, which means Grandpa. She left him a saucer of milk every night of her life, and she'd whack you with a dish towel for whistling in the house.
 
-When I was little and wouldn't finish my soup, she'd lean down close and tell me there were two faces behind every stove. The one you feed, and the one you forget. I always finished my soup.
+When I was little and I wouldn't finish my soup, she'd lean down close and tell me there were two faces behind every stove. The one you feed, and the one you forget. I always finished my soup.
 
 My mom calls all of this "Baba's nonsense." But she's also never whistled indoors in her life.
 
-Baba passed away in March. She was eighty-nine and mean as a wasp right up to the end, and I miss her so much that some days I can't look at a jar of pickles (pickles were her favorite). The week before she died, she pulled me down by my sleeve in her hospital bed and pressed a recipe card into my hand. Then she said, in Russian so the nurse wouldn't understand, "Don't let your mother throw out the slipper."
+Baba passed away in March. She was eighty-nine and mean as a wasp right up until the end, and I miss her so much that some days I can't look at a jar of pickles (pickles were her favorite). The week before she died, she pulled me down by my sleeve in her hospital bed and pressed a recipe card into my hand. Then she said, in Russian so the nurse wouldn't understand, "Don't let your mother throw out the slipper."
 
-The slipper was gray felt, older than me, with a hole in the toe and a smell like Pond's cold cream and onions. It had lived behind her stove for as long as I could remember. In the village, they used an old bast shoe to carry a domovoy from one house to the next, but Baba used what she had.
+The slipper was gray felt, older than me, with a hole in the toe and a smell like Pond's cold cream and onions. It had lived behind Baba's stove for as long as I could remember. In the village, they used an old bast shoe to carry a domovoy from one house to the next, but Baba used what she had.
 
 The card said this, in Baba's blocky handwriting:
 
@@ -28,7 +28,7 @@ Milochka is what she called me. It means something like "sweet little Mila," whi
 
 In April I went to Baba's apartment to help my mom clean it out. While Mom was in the bedroom crying into Baba's church scarves, I took the slipper out from behind the stove, held it open, and said what Baba always said when she moved. "Dedushka-domovoy, poydyom so mnoy." Grandpa, come with me.
 
-Then I rode the 22 home with the slipper in my lap. A man across the aisle watched me the entire ride, which was fair, because I was crying and holding a slipper like a baby bird.
+Then I rode the 22 home with the slipper in my lap. A man across the aisle watched me the entire ride, which was reasonable, because I was crying and holding the slipper like a baby bird.
 
 My apartment doesn't have a real stove. It has an electric cooktop Baba would have spat on. So I tucked the slipper behind the fridge, where it's warm and it hums, and I let my cat walk into the kitchen first, because Baba always let the cat in first. My cat is named Kotleta, which means "cutlet," and she is shaped like one. I love her, and you should too.
 
@@ -36,11 +36,11 @@ Then I poured milk into a saucer, set it on the floor by the fridge, said "Good 
 
 The next night, I did it again.
 
-My summer was amazing. I stopped losing my keys and I am known to lose them professionally. I once locked them in my car with the engine running. That summer they were on the hook by the door every single morning, even on nights I was sure I'd left them in the lock.
+My summer was amazing. I stopped losing my keys and I am known to professionally lose them. I once locked them in my car with the engine running. That summer they were on the hook by the door every single morning, even on nights I was sure I'd left them in the lock.
 
-My plants lived. I have killed a succulent. As a matter of fact, I have killed a succulent that came in a mug that said YOU CAN'T KILL ME. That summer my pothos got so long I had to tape it to the curtain rod.
+My plants lived. I've killed a succulent. As a matter of fact, I've killed a succulent that came in a mug that said YOU CAN'T KILL ME. That summer my pothos got so long I had to tape it to the curtain rod.
 
-Kotleta started sleeping on the kitchen floor in front of the fridge, purring at it like it was telling her a goodnight story.
+My little Kotleta started sleeping on the kitchen floor in front of the fridge, purring at it like it was telling her a goodnight story.
 
 The milk was always still there in the morning, with a skin on it. That used to bother me when I was little, and Baba would laugh at me. "He doesn't drink it, Milochka. He's not a cat. He just likes to be remembered."
 
@@ -48,9 +48,9 @@ On Baba's birthday in July, I cried so hard in bed that I made myself sick. Some
 
 I didn't scream. Instead, I said, "Thank you, Dedushka," into my pillow, and I slept better than I had since March.
 
-On the first day of school I slept through my alarm, and at 6:40 on the dot the smoke detector chirped once, very loudly. The battery was fine. It never did it again.
+On the first day of school I slept through my alarm, and at 6:40 AM on the dot the smoke detector chirped once, very loudly. The battery was fine. And it never did it again.
 
-Then school started, and I fell apart the normal way. If you've never taught second grade, imagine being in charge of twenty-four tiny drunk people who all need to tell you something right now. I left the house at 6:30 AM and got home at 6:30 PM. I ate cereal for dinner. I cried in my car in the Target parking lot twice in one week, about nothing, about Baba.
+Then school started, and I fell apart the normal way. If you've never taught second grade, imagine being in charge of twenty-four tiny drunk people who all need to tell you something right now. I left the house at 6:30 AM and got home at 6:30 PM. I ate cereal for dinner. I cried in my car in the Target parking lot twice in one week, about nothing, sometimes about Baba.
 
 I forgot the milk one night in September. Then I forgot it a few more times. By October I was remembering maybe once a week, usually at one in the morning, and I'd pour it with my eyes half shut and forget to say good night. The old milk turned. The saucer grew a gray skin and a cloud of fruit flies, and every time I saw it I thought, I'll deal with that tomorrow.
 
@@ -60,11 +60,11 @@ I was going to call her back on Sunday. She went into the hospital on Saturday.
 
 I lost my keys three times in October. My pothos started wilting. The kitchen faucet started dripping again, and Kotleta moved back to my bed. I didn't notice any of it as one thing. You don't hear the fridge hum until it stops.
 
-Halloween was a Saturday this year. I skipped Dani's party and had what she calls a stress clean, which is when you're too overwhelmed to do anything so you do everything. I scrubbed the grout and alphabetized my spices. Then I finally opened the boxes of Baba's things my mom had made me take and sorted them into donation bags, which I'd been avoiding for six months and did in one afternoon with a true crime podcast playing so I wouldn't have to think about it.
+Halloween was a Saturday this year. I skipped Dani's party and had what she calls a stress clean, which is when you're too overwhelmed to do anything so you do absolutely everything. I scrubbed the grout and alphabetized my spices. Then I finally opened the boxes of Baba's things my mom had made me take and sorted them into donation bags, which I'd been avoiding for six months and did in one afternoon with a true crime podcast playing so I wouldn't have to think about it.
 
 When I pulled the fridge out to clean behind it, there was the slipper, furry with dust. It smelled so much like Baba that I had to sit down on the floor.
 
-I knew what the card said. But I put it in the donation bag anyway. Baba was gone and her slipper was still here, and I couldn't stand to look at it anymore. I poured the sour milk down the sink and threw the saucer in the trash, and I dropped four bags off at Twice Loved Thrift on my way to buy more paper towels.
+I knew what the card said. But I put the slipper in the donation bag anyway. Baba was gone and her slipper was still here, and I couldn't stand to look at it anymore. I poured the sour milk down the sink and threw the saucer in the trash, and I dropped four bags off at Twice Loved Thrift on my way to buy more paper towels.
 
 That night the temperature in my apartment was so low I could see my breath in the kitchen. The radiator was stone cold. My landlord swore the boiler was fine and everyone else had heat.
 
@@ -80,7 +80,7 @@ The pinches came next, little blue marks on the backs of my arms and the soft in
 
 At three in the morning on a Tuesday, somebody started whistling in my kitchen. One note, sliding up and sliding back down, like someone very bored waiting for a bus. I lay with the blanket over my mouth and listened to it for forty minutes. That Thursday my car got towed from the spot I've parked in for two years, and getting it back cost me $412.
 
-I knew what was happening, or I thought I did. Two faces behind every stove. I'd fed the good one for six months, and then I'd forgotten him and thrown his house in a donation bag, and now I was meeting the other face. Baba used to say a domovoy who's been insulted will make your life hell until you make it right.
+I knew what was happening, or at least I thought I did. Two faces behind every stove. I'd fed the good one for six months, and then I'd forgotten him and thrown his house in a donation bag, and now I was meeting the other face. Baba used to say a domovoy who's been insulted will make your life hell until you make it right.
 
 So I tried to make it right. I bought whole milk and a nice saucer with blue flowers on it. I got black bread from the Russian deli and salted a slice, the way you welcome an honored guest. I even bought a brand-new pair of slippers at Target and tucked them behind the fridge, which I now understand is like apologizing to your grandmother with a gift card. Every night I knelt on the kitchen floor and said, "Dedushka, I'm sorry. Please forgive me."
 
@@ -88,7 +88,7 @@ And every morning, the saucer was empty. Licked clean. The bread was gone too, e
 
 The first time, I cried with relief. He was taking it. He was forgiving me.
 
-But it got worse anyway.
+But things got worse anyway.
 
 That November I played Baba's voicemail every night, on speaker, on the pillow next to me, sometimes twenty times in a row until I fell asleep. One night a little after two, I'd just turned it off when, from the dark at the other end of the apartment, as clear as if she were standing at the stove, Baba said, "Milochka, it's Baba. I made too much soup." It was the voicemail. The exact words in the exact voice, with the same crackle at the front like a bad connection. Then the same long pause. Then, "Call me back."
 
@@ -104,7 +104,7 @@ The night it sat on me, I woke up because I couldn't breathe. Something was on m
 
 The room was dark and I couldn't see anything on top of me, but I could feel it settling in, the way Kotleta settles when she's decided she's staying. It didn't breathe. It smelled like sour milk and a flooded basement.
 
-The card said don't scream. So I didn't. I got enough air to whisper it. "K dobru ili k khudu?" To the good or to the bad?
+Baba's card said don't scream. So I didn't. I got enough air to whisper it. "K dobru ili k khudu?" To the good or to the bad?
 
 A hand touched my cheek. It was cold, and it was smooth like the inside of a peeled grape. There was no fur on it at all. It moved over my face slowly, the way a blind person might, and then a fingertip pushed between my lips. It touched one of my teeth, and then the next one, all the way along the top row and back along the bottom, like it was counting.
 
@@ -118,7 +118,7 @@ Dani has asked me more than once why I didn't call a priest, or at least come sl
 
 So I kept apologizing and pouring the milk, and the voice kept getting closer. It moved from the kitchen into the hallway, and then one night it was right outside my bedroom door.
 
-The night before Thanksgiving, I woke up at 3:15 and there was light in the hallway. The hall light was off, but the fridge door was standing open, and its cold white light came all the way down the hall and under my bedroom door in a thin stripe.
+The night before Thanksgiving, I woke up at 3:15 AM and there was light in the hallway. The hall light was off, but the fridge door was standing open, and its cold white light came all the way down the hall and under my bedroom door in a thin stripe.
 
 Something moved through the stripe.
 
@@ -140,7 +140,7 @@ There was writing on the back.
 
 I'd had that card for eight months. I'd read the front maybe a hundred times. It never once occurred to me to turn it over.
 
-It was Baba's handwriting, but smaller and shakier, like she'd written it later, in the hospital, once she'd figured out I was the kind of person who doesn't turn things over.
+It was Baba's handwriting, but smaller and shakier, like she'd written it later.
 
 1. If he leaves, something else comes to sit in his place.
 2. He never drinks the milk. It will.
@@ -229,12 +229,12 @@ If she ever hands you a slipper and tells you there's a little old man living in
 
 And for the love of God, turn the card over.
 
-It's almost midnight as I'm writing this. The milk is poured, and the radiator is ticking. A few minutes ago my doorbell camera sent me an alert, and I opened the live view. The hallway outside my door was empty. The little motion box was drawn around the bottom of my door, low to the ground, around nothing.
+It's almost midnight as I'm writing this. The milk is poured, and the radiator is ticking. A few minutes ago my doorbell camera sent me an alert on my phone, and I opened the live view. The hallway outside my door was empty. A little motion box was drawn around the bottom of my door, low to the ground, around nothing.
 
-The audio wasn't empty. It was Baba's voice, crackle and all. "Milochka, it's Baba. I made too much soup." Then the long pause. After, very softly, in my own voice, "Let me in."
+But the audio wasn't empty. It was Baba's voice, crackle and all. "Milochka, it's Baba. I made too much soup." Then the long pause. After, very softly, in my own voice, "Let me in."
 
 I didn't answer. Behind the fridge, Dedushka stamped once on the floor, hard. The motion box blinked off.
 
-Goodnight Dedushka.
+"Goodnight Dedushka," I said. 
 
 Then the speaker on my phone said, quieter, "I'll wait."
