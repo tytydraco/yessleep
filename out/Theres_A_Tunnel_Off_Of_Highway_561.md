@@ -134,7 +134,7 @@ This one was larger and had a thick wooden pole in the center to support the roo
 
 ​As the footsteps reached their crescendo at the edge of the hole, their creators soon to be revealed, our group reached an apogee of tension, with Egan visibly shaking. The footsteps stopped abruptly, and we could hear faint whispers. Neither the language nor the tone could be deciphered from our spot within the tunnel.
 
-​Then they spoke, and I had never been happier to hear the twang of a southern voice: “Hey, we saw y’all’s signal, and we got a radio, so as long as you ain’t a couple of charlies, we can give ya a hand”. Another voice chimed, “Yeah! Don’t y'all try anything tricky!” This voice was more colorful than the last.
+​Then they spoke, and I had never been happier to hear the heavy twang of a southern voice: “Hey, we saw y’all’s signal, and we got a radio, so as long as you ain’t a couple of charlies, we can give ya a hand”. Another voice chimed, “Yeah! Don’t y'all try anything tricky!” This voice had a lighter accent.
 
 ​“Nothing to worry about here, all of us here are as corn-fed as they come!” King shouted back, visibly excited.
 

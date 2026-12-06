@@ -89,3 +89,5 @@ When he reached for me, I juked clumsily, and it somehow worked. Seconds later I
 I got off at the next stop and spent the rest of the night lying low. I typed this up in spurts, wherever I could, and somewhere in there I took the time to look through the bag. It was filled with cash, old documents, and a bundle of ID cards going back to the 1920s.
 
 I haven’t had time to go through it all, but I’ll share more when I know more.
+
+[\[Post 3 | Finale\]](https://www.reddit.com/r/nosleep/comments/1ydrm1w/i_woke_up_in_another_body_and_im_getting_mine/)

@@ -175,3 +175,5 @@ To Sabrina, I'm happy I picked you.
 To Tiffany's pack, I'm sorry.
 
 I failed her most.
+
+[\[Part 5\]](https://www.reddit.com/r/nosleep/s/nZoHZGeMyJ)
