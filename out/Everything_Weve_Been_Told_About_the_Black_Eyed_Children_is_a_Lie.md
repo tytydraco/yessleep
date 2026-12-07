@@ -89,7 +89,7 @@ I snapped the curtains shut and went back to the door to ensure it was locked.
 “You are not welcome here!” I shouted. I wasn’t sure at this point if I was even dealing with a black eyed kid. But I didn’t want to risk it. 
 
 “Oh, Annie,” she sighed, walking around the porch. I heard her too loud steps stop in front of the back door. I felt a static sensation in my brain as I listened to her voice.  
- "Don't you see?” she continued in he too sweet voice. The status had gotten louder and vision began to blur. I was barely cognizant to hear what she said next,
+ "Don't you see?” she continued in her too sweet voice. The static had gotten louder and vision began to blur. I was barely cognizant to hear what she said next,
 
 “It is you who are unwelcome.”
 

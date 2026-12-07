@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/8sSjr45Fn7)| [Incident Index](https://www.reddit.com/r/nosleep/s/djJTUNvbST)
+[Previously](https://www.reddit.com/r/nosleep/s/8sSjr45Fn7)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/sLYiwxrYV9)| [Next](https://www.reddit.com/r/nosleep/s/MaTy7jR7wP)
 
 It was a horrible fucking sound. I'd never liked the giggling, but I think I'd have preferred it to what I was hearing then.
 
@@ -88,7 +88,7 @@ I touched it. It was soaking wet.
 
 "No, sir."
 
-I looked at the bottle of water I'd been drinking from. The cap was still on it. 
+I looked at the bottle of water I'd been drinking from. The cap was still on it.
 
 \*\*\*
 
@@ -330,7 +330,7 @@ He saluted and left.
 
 I spent the rest of the morning going through the statements. What bothered me was that Harris had only started hearing something after my shoulder began to hurt. Up until then, none of the men had experienced anything that'd been happening to me.
 
-I didn't know what had changed. I made sure to include that distinction in the report. 
+I didn't know what had changed. I made sure to include that distinction in the report.
 
 \*\*\*
 
@@ -422,7 +422,7 @@ He excused himself.
 
 "Oh, Richard."
 
-I laughed. I didn't tell Margaret about what'd happened the previous afternoon. I'd spent most of the morning talking about it, and I was enjoying the company of someone who wasn't asking me to describe what the fuck I'd heard. 
+I laughed. I didn't tell Margaret about what'd happened the previous afternoon. I'd spent most of the morning talking about it, and I was enjoying the company of someone who wasn't asking me to describe what the fuck I'd heard.
 
 \*\*\*
 
@@ -454,7 +454,7 @@ I read the paragraph several times. He hadn't mentioned any giggling. Nor had he
 
 I went back to the duty log. The sergeant had stayed with the CO for the remainder of the evening. Neither document contained any indication that the CO had told him why he couldn't get up.
 
-I wondered how many other men had found their commanding officers sitting somewhere in camp and simply assumed that they'd wanted some fresh air. 
+I wondered how many other men had found their commanding officers sitting somewhere in camp and simply assumed that they'd wanted some fresh air.
 
 \*\*\*
 
@@ -492,11 +492,11 @@ I thanked him and asked if I could keep the photographs.
 
 "Of course, sir."
 
-He left them on my desk. 
+He left them on my desk.
 
 \*\*\*
 
-I took my uniform off in my quarters that evening and checked my shoulder in the mirror. The bruises were already beginning to fade. I put my shirt back on. 
+I took my uniform off in my quarters that evening and checked my shoulder in the mirror. The bruises were already beginning to fade. I put my shirt back on.
 
 \*\*\*
 

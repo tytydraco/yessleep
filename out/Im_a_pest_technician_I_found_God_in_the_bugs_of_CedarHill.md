@@ -1,3 +1,7 @@
+They were always hard to get rid of. It was never as easy as ants or springtails or even bed bugs, and they required constant rotations of chemicals and bait monitoring. So, when my first work order of the day had "roaches in the kitchen" in the description box, I knew what to expect before even entering the home. 
+
+German cockroaches, or *Blattella germanica*, are the kind of bug you don't even think about. Not until they're scattering under your feet while you're trying to make a grilled cheese at midnight. And they go from bad to worse with alarming efficiency. If you see one, you already have hundreds hiding in your walls, appliances, and furniture. 
+
 The house was tucked away in a nook of Cedarhill Community, a neighborhood I frequently serviced, and it looked about the same as every other house in the cul-de-sac. Two-story, brick, with a cookie-cutter appearance—your typical suburban family home. 
 
 The yard was well-kept, with perfect mow lines as if the grass had just been cut. Near-pristine mulch beds displayed bountiful hedges and ornamental trees. The window shutters and front door looked as if they had just received a fresh coat of white paint. I assumed the customer had recently moved in.
