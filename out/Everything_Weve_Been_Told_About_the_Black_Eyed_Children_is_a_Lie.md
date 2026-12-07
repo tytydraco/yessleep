@@ -38,7 +38,7 @@ I stood up with her and turned to move back to the house when I finally caught a
 
 The voice was small, just above a whisper, and was spoken directly over my shoulder. I cursed. Spinning around half expecting to see an intruder in my home. 
 
-“What's the fuck!?” I blurted.
+“What the fuck!?” I blurted.
 
 But the room was empty. 
 
@@ -101,4 +101,3 @@ All at once, the static stopped and my clarity resumed. I looked back up through
 I spent the night in the woods that night and I’ve spent every night out here since. Watching that *thing* live MY life. Eat MY food, play with MY dog. Every night I try to get in and every night I am kept out. I got lucky today. Today while working in the garden her phone slipped out of her pocket. I grabbed it as soon as she went inside in an attempt to call for help. I thought about calling 911 at first, but what realistically would that accomplish? They know me, *that* me. Not this me. They would believe her words over my own in an instant. And if they took me away then I’d never be able to get back inside. I’m writing now to ask for help. Has anyone else been replaced like me? Everything in my gut tells me that I just need to get back inside. Get back inside and everything will be alright. 
 
 But I’m also writing this to warn you. These black eyed children are real and walk among us. But it’s not the kids you need to be wary of. It’s the adults who are warning you to keep us out. For ages we have had it wrong. For ages they have been quietly replacing each and everyone of us. I’ll try to hold onto this phone for as long as it holds a charge. Thanks in advance to any and all who listen.
-
