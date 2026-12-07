@@ -82,8 +82,6 @@ I waited for her to finish. Her breath caught at the top a couple times and she 
 
 "That thing nervous? Really?"
 
-
-
 "Of course he was. He didn't want his daughter meeting up with random men from the internet. But eventually he accepted it and agreed to help me find someone to spend time with. So I wouldn't be alone all the time. I mean by the time I downloaded that app, I hadn't left the house in over a year."
 
 “Those cards you brought on our date, did he help you write those?”
@@ -379,3 +377,5 @@ Reddit, I made it out of the darkness okay but now I'm trapped by an otherworldl
 Does anyone know how to stop a bard from hurting me or my family?
 
 She sent my mom VIP tickets to her next concert. Mom already RSVP'd.
+
+[\[Part 6\]](https://www.reddit.com/r/nosleep/s/WHQmgsEtTC)

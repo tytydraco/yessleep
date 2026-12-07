@@ -16,7 +16,7 @@ I made my way past shelves of statuettes, keychains and other junk to reach the 
 
 “Oh shit,” she said, swinging her legs off the counter and letting the chair’s front legs crash back down with an alarming crack. “That’s today?”
 
-She sprang to her feet and dusted off her college hoodie. She was surprisingly tall.
+She sprang to her feet and dusted off her hoodie. She was surprisingly tall.
 
 “May I offer you a spot of tea?” she asked in an exaggeratedly formal tone. “I do have coffee, but it won’t be up to your standards.”
 
