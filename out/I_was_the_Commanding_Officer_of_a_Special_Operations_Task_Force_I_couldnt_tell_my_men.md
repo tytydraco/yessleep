@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/Sjxz5BsKYb)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/WJy6VPxFD5)
+[Previously](https://www.reddit.com/r/nosleep/s/Sjxz5BsKYb)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/WJy6VPxFD5)| [Next](https://www.reddit.com/r/nosleep/s/yVWPmkmbvy)
 
 I stood in front of the altar for a little while longer. There wasn't much light on the rooftop, and from where I was standing, I couldn't see much of the space underneath the altar. I'd have had to get down on my hands and knees to have a proper look.
 
