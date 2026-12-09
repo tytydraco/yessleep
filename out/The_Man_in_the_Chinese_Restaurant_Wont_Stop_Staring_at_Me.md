@@ -157,8 +157,6 @@ An arctic breeze came through. The trees lined along the sidewalk, their branche
 
 “Uh… what was your major again?” my roommate asked.
 
-Candidly, I despised the free offering of this piece of information. The burden of the expectation of knowledge on a particular subject was too much. I preferred a vague obfuscation that prevented further prodding into the specifics.
-
 “It is under the umbrella of the liberal arts,” I responded.
 
 “A lot of reading?”
@@ -199,7 +197,7 @@ She was violating me with her perception. I didn’t like it.  
 
 No time to waste, I was late for class, no time for a change of clothes or to *eat efficiently,* or brush my teeth even, my classmates would have to deal with this wonderful concoction of aromas (not wonderful). It was a chilly day, typical for fall. The sky was endlessly blue, not a cloud in sight. Inauspicious. I sped, the people who I walked by glimpsed at me a beat too long, their eyes lingering on me. A man and his girlfriend stopped and stared at me and tracked me with their heads. 
 
-I crashed into– calmly entered – the lecture hall. Everyone, all one hundred students (you’ll forgive the estimation) all two hundred students turned and looked at me in their seats. The professor was not lecturing, a violation of his contract I’d guess, because he found me so interesting apparently that he was looking at me too. I brushed past the legs of students to get to a chair near the center of the room. In perfect unison they followed me. I swiveled, sat down, stood up, sat down, stood up again. I marched indignantly back to the entrance. 
+I crashed into– calmly entered – the lecture hall. Everyone, all one hundred students (you’ll forgive the estimation) all two hundred students turned and looked at me in their seats. The professor was not lecturing, because he found me so interesting apparently that he was looking at me too. I brushed past the legs of students to get to a chair near the center of the room. In perfect unison they followed me. I swiveled, sat down, stood up, sat down, stood up again. I marched indignantly back to the entrance. 
 
 “Yeah, take a look.” I had a cracky  – a confident and assured — voice. “What! What is it!” I snapped my fingers. “What is it you people want from me?! What! Just stop it! Stop!”
 

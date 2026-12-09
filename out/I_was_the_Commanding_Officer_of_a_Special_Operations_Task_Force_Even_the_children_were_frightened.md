@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/yRkRWEJjqs)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)|
+[Previously](https://www.reddit.com/r/nosleep/s/yRkRWEJjqs)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/FG3QCatpgn)
 
 I was having lunch with the OC of Charlie Company when I spotted Margaret outside the cookhouse. It was a hot afternoon, and the ceiling fans weren't doing much to keep the place cool. Most of the lads had elected to sit near the open windows.
 
@@ -24,7 +24,7 @@ The lads burst out laughing.
 
 "Fucking take him, then."
 
-Margaret laughed. The OC was doing a poor job of pretending he hadn't heard any of that. I finished going through a couple of things with him before getting up to get Margaret a Coke. 
+Margaret laughed. The OC was doing a poor job of pretending he hadn't heard any of that. I finished going through a couple of things with him before getting up to get Margaret a Coke.
 
 By the time I got back, she was sitting with some of the men. One of them had an impressive sunburn on the back of his neck, and Margaret was examining it.
 
@@ -76,7 +76,7 @@ She took a sip of her Coke. "Actually, I was wondering whether you might come wi
 
 "I'm not entirely sure, darling."
 
-I looked at her. 
+I looked at her.
 
 "We're talking about the children in the rules, aren't we?"
 
@@ -84,7 +84,7 @@ I looked at her.
 
 "Right."
 
-She gave my hand a squeeze. 
+She gave my hand a squeeze.
 
 "I'd rather appreciate the help, Richard."
 
