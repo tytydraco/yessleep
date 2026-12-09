@@ -635,3 +635,5 @@ I LOOK LIKE A FUCKING VOODOO DOLL!
 I have yet to find out who brought me here. I woke up in some kind of morgue.
 
 My phone is dying.
+
+[\[Part 7\]](https://www.reddit.com/r/nosleep/s/xpyijfTpiN)
