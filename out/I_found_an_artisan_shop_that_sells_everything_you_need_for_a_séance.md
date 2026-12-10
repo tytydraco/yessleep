@@ -186,7 +186,7 @@ The other me nodded slowly.
 
 A vile laugh pounded in my skull.
 
-“Ah, yes, poor little Catherine always needs her big sister. She’ll go to any lengths to get her sister to shoulder her burdens, even digging up her corpse.”
+“Ah, yes, poor little Catherine always needs her big sister. She’ll go to any lengths to get Sarah to shoulder her burdens, even digging up her corpse to beg it for absolution.”
 
 “That’s not it.”
 
@@ -212,11 +212,11 @@ One of us froze while the other placed a hand on the seated woman’s shoulder a
 
 “Oh, don’t worry. I don’t think either of us can truly leave until the other does too. You’ll probably be watching from the other side, waiting for us to move on together. In the meantime, you’ll finally get to watch Justin make love to us instead of just listening in from my guest room.”
 
-“Just stop!” our voice pleaded.
+“Just stop!” we voice pleaded out loud.
 
 The other Catherine smiled.
 
-“Oh, I’m comfortable with my life. I don’t need a man. But I’m happy for you,” a mockery of our voice recited.
+“Oh, I’m comfortable with my life. I don’t need a man. But I’m happy for you,” a mockery of our voice recited in our mind.
 
 “So what if I do love Justin?” I said.
 
