@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/smMc4mn9VX)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)|
+[Previously](https://www.reddit.com/r/nosleep/s/smMc4mn9VX)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/iSc2m8Zj7V)
 
 "Put that down, Patty."
 
@@ -48,7 +48,7 @@ I leant back in my chair. We'd had variations of this conversation on several oc
 
 "What about my safety?"
 
-She didn't answer quite as quickly. 
+She didn't answer quite as quickly.
 
 "Nothing that I believe you would be better off knowing, sir."
 
