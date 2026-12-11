@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/FG3QCatpgn)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)|
+[Previously](https://www.reddit.com/r/nosleep/s/FG3QCatpgn)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/7KLQ2pc26M)
 
 It'd been about a month since the incident with Foster. The lad had returned to most of his usual duties, although his OC was still keeping an eye on him. Headquarters were arranging for the remains we'd recovered to be examined, but I still couldn't tell you who any of them belonged to.
 
