@@ -322,3 +322,5 @@ Reddit,
 Tonight I go to save anyone who is left.
 
 Wish me luck.
+
+[\[Part 9\]](https://www.reddit.com/r/nosleep/s/bno4ZYaF6P)

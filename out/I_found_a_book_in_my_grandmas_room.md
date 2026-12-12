@@ -1,0 +1,45 @@
+My grandmother has always been a book worm, she wasn't tied down to one genre, if you looked on her bookshelf you'd find all kinds of topics; Science fiction, dystopian, even comics that she saved from my dad and his siblings. I feel like I've read all of them at least once growing up, my family always joked that I inherited the love from grandma. One weekend I was staying the night and I asked her if she had any new books she finished.
+
+"I do, but I don't know if you'd like this one hon' it's different from the others I have." She said with a sure smile. I insisted on wanting to read it because I was looking for something different anyway, she told me to go to her room and grab the chest at the foot of her bed. My face beamed and walked to her room, now I haven't been to my grandma's house in over two years(I was too busy with college) and realized that she had moved the room around. The bed that had once been on the far side of the room facing the door was now under the window. On the floor was the chest she had mentioned I grabbed the chest and walked back to her in the living room 
+
+"I found it!" I exclaimed placing the chest on the ground. Grandma grabbed her necklace and took it off, it had a weird key shape on it. She handed me the key and began to explain where she had gotten the book from. See Grandma, in her youth of course, was always a very social person one of her friends Ms. Allegra, loved to travel and would always bring her a book from the respective country she visited, a year before she died Ms. Allegra went to greece, it was her last trip, she told my grandma that the book she gave her was from a local bookstore the clerk told her that the book was really old but no library wanted to keep it in their catalogs it had been written by an English author who lived in greece.
+
+"When we were kids Allegra was always a curious girl, she spread that curiosity to me as well, so when she brought this old dusty book and told me what the clerk said, I immediately wanted to read it!" She said feigning the excitement she felt before receiving the book. She would also admit that when she did see the book it gave her a weird feeling, a heavy presence of dread and happiness.
+
+"What do you mean?" I asked with a puzzled look. She began to explain "Well when I first laid my eyes on the cover I felt a pit in my stomach and lump in my throat for a mere moment. When Allegra handed the book to me and I felt the rough chalky material on it." She paused and took a drink of water.
+
+"I felt flushed with excitement and happiness, that's the best way to explain it" she stopped and slouched into her chair. Beginning to fall asleep she told me to sit on the couch, book in hand I sat down and examined the book cover, it was a picture of two puppet looking characters they both wore masks that looked like those weird smiling and frowning masks in theater, what were they call again? Comedy and Tragedy? The comedy character had strings attached to their arms and shoulders while the tragedy character had chains stuck to the stage floor.
+
+What caught my attention was the lines on the masks of the characters, the ones that trailed from their eyes looked like tears, you'd expect that kind of thing to only be on tragedy's mask, the lines that looked like tears also trailed off each of the mouths. I opened the book and began to read.
+
+*Comedy peeked behind the curtain to watch as the crowd pooled into the auditorium her excitement barely able to be contained, she giggled and retreated fully behind the counter  running through the back of the stage.*
+
+*"Tragedy, oh Tragedy!" She exclaimed jumping onto her colleague, Tragedy caught her and looked at the mask that smiled at her "Yes Comedy, what is it that has you so excited?" Tragedy questioned, her time was reserved almost quiet. Comedy bounced around further  "The crowd dear! The crowd is plentiful this evening!"  Comedy cheered which was met with a scoff from Tragedy. "Our shows are always plentiful Comedy, we've done this so many times I don't understand how you're so excited every evening" Tragedy crossed her arms, Comedy stopped her bouncing she put her hands on her hips "always such a sourpuss aren't you?"* 
+
+*Tragedy didn't answer, a few of the lights around the two flickered catching both of their attention. "Comedy I'm not too sure about this new performance." The restless actress fidgeted with her fingers "but we had a deal with the old playwright, we do this show and we get our fame back" Tragedy tightened her arms around herself refusing to stare at her fellow actress, a silence fell upon the two until it was broken by the stage owner.*
+
+*"I'm happy to introduce you ladies and gentlemen to a show of which I've never even seen before, you may have seen these two from their previous roles in england!" The man proclaimed pacing on the stage. The crowd roared with a fierce yell as the man called the actresses to center stage,  Comedy and Tragedy gathered into their respective places as the curtains split away and the lights shined across the two, the crowd grew louder.*
+
+*Tragedy tried not to shake, thoughts pouring into the poor lady's head they had done the routine plenty of times but something felt wrong about the coming events. The pianist on the side began to play a sweet somber sound that filled the room comedy twirled and slid towards Tragedy being sure to keep facing towards the crowd.*
+
+*"Tragedy my dear what has you so somber this evening?" Comedy began, as always her lines were said in an innocent cheery tone. "Oh sweet comedy, I feel as though my body isn't my own, I may have fallen ill." Tragedy replied, her voice shook as she fell down on the level of Comedy's knees, Comedy put her hand on the mouth of the mask and gasped dramatically "Oh my that's awful how could I help?"* 
+
+*Both actresses were shaking at this point, is this the play that would put their names back into the minds of their fans? It was horrible but the words of the playwright "You mustn't stray from the play at all, if you do there will be considerable consequences for you both"*  
+
+*Tragedy began to feel as though they were both being made a joke, but not wanting to disappoint Comedy she continued with the play. "I'll need a bit of sadness to make me feel like myself again"*
+
+As I kept reading a that weird feeling my grandma mentioned hit, me at first was the dread, reading over the foreboding words of the playwright made my stomach fall and lump form into my throat for moment it was hard to swallow when suddenly I was feeling happy, I wanted to bounce around the walls like a 5 year who was high off a piece of candy.
+
+The more I read the more my emotions changed, happy then sad, sad then happy it was bothering me a bit but I couldn't stop reading. 
+
+*The more the play continued more angry Tragedy got until she grew tired of this mediocrity, she moved away from Comedy and shouted towards the audience "I can't do this anymore!" Comedy jumped back and Tragedy began to breathe heavily, the room felt like it was closing in. Her anxiety turned into fear as she felt a sharp pain pierce her arms, a collective gasp filled the room. Poor Tragedy looked down at her right arm, a rusted black spike poked out the other side she screamed in pain while two more spikes pierced her calves. Her screams turned to cries all the while Comedy tried to run and give her aid before she could reach Tragedy long strings tightened around her arms and pulled her back.*
+
+*The crowd looked on in confusion and fear the two actresses struggling to get away from their bindings, each time Comedy pulled from the strings they tightened further until her arms began to tear and bleed. Tragedy had lost all feeling in her limbs and wanted to let herself fall but was unable to. She bled out and the chains began to move her corpse around. Comedy began to cry out for her friend before a string wrapped around her neck and each string rose up choking comedy until her last breath*
+
+*The two actresses had gotten what they wanted. Their names still get whispers and mentions, the owner of the building was investigated and tried even though he didn't know about the strings or chains.*
+
+*No one knew who the playwright was.*
+
+I hurriedly closed the book and put it back in the case. After a few hours my grandma woke up and asked how I enjoyed the book I lied and said it was a great read and asked if she knew you wrote it, she told me his name was Ernest Hemmings.
+
+When I went back to my dorm out of state I looked up Ernest Hemmings, not much is known about him just that the book my grandma had was his only one and that he went missing for four years after writing the book. He was found in his home cellar chains stuck to his limbs and a rope around his neck, the book sat in a spot of dried blood on the floor.
