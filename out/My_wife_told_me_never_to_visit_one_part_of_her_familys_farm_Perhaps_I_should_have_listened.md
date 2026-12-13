@@ -30,13 +30,13 @@ I pulled up to the gate and was immediately approached by a large, straggly-hair
 
 I’d never seen him before, but he definitely knew who I was.
 
-“You shouldn’t be up here, boy! Get back to the farm!” He yelled out at me. 
+“You shouldn’t be up here, boy! Get back to the farm!” He yelled out at me.
 
 I explained that we had a serious issue with one of the cultivators and that I needed to speak to my father-in-law urgently.
 
 He cut me off before I could finish.
 
-“I’ll let him know. Now get out of here!” 
+“I’ll let him know. Now get out of here!”
 
 I wasn’t particularly happy about being spoken to like that, but there wasn’t much I could do.
 
@@ -196,9 +196,9 @@ How long had this been going on?
 
 How could they possibly be involved?
 
-I was about to leave, but a folder caught my eye. 
+I was about to leave, but a folder caught my eye.
 
-It lay face down on the desk. 
+It lay face down on the desk.
 
 I flipped it over.
 
@@ -222,7 +222,7 @@ I read it again, and again. Then again.
 
 What the hell did that mean?
 
-I closed the file, and slammed it back on the desk. 
+I closed the file, and slammed it back on the desk.
 
 I knew in that moment that I should’ve left. Every instinct in my body was telling me to get out of there, but I couldn’t walk away without finding out what was happening in those barns.
 
@@ -258,7 +258,7 @@ I didn’t stay long.
 
 I made my way towards the second barn, briefly stopping behind the small cabin for cover.
 
-One of the men had left the fire and was heading straight towards me. I shuffled to the other side of the cabin as he stumbled past. 
+One of the men had left the fire and was heading straight towards me. I shuffled to the other side of the cabin as he stumbled past.
 
 He then shouted out “oh!”
 
@@ -268,7 +268,7 @@ I was expecting the worst.
 
 He then continued “Sweet home Alabama!”
 
-I exhaled, I was sure so had been caught.
+I exhaled, I was sure I had been caught.
 
 I composed myself and approached the second barn.
 
@@ -358,12 +358,12 @@ And if they checked those recordings, they would know exactly who.
 
 I didn’t go back to the house.
 
-I drove straight to my storage shed, collected the go bag I’d prepared weeks earlier and grabbed three jerry cans of petrol.
+I drove straight to my storage shed, collected the go bag I’d prepared weeks earlier and grabbed three jerry cans of gas.
 
 I left that night.
 
-I haven’t been back since.  
-   
+I haven’t been back since.
+
 Well, here I am, I’ve traveled roughly 1,100 miles and it still doesn’t feel far enough. I am writing this from a friend’s computer.
 
 I’ve ditched my phone and anything else that could easily link me to my previous life. I’ve been living off a few thousand dollars I’d managed to save, but I know that won’t last forever.
@@ -386,7 +386,7 @@ I read those files.
 
 Whatever is happening on that at that farm, it’s real.
 
-I just hope that by putting this out there, someone might be able to find out more. Especially considering the number of people who go missing every year. Trust me, look into it! 
+I just hope that by putting this out there, someone might be able to find out more. Especially considering the number of people who go missing every year. Trust me, look into it!
 
 I don’t know what my next move is, and I honestly don’t know how much time I have left.
 

@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/WtvxUZdbDc)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)|
+[Previously](https://www.reddit.com/r/nosleep/s/WtvxUZdbDc)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/JP7mvmuAeq)
 
 I'd been trying to get the OCs to give their men more flexibility with their training programmes. Some of the lads were preparing for assessments which would determine whether they'd be eligible for promotion, and it seemed silly to have them spend their afternoons doing things they'd already demonstrated they were perfectly capable of doing.
 

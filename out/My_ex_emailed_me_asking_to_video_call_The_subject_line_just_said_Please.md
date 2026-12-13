@@ -10,7 +10,7 @@ In the summer of 2018 I was twenty-four and a first-year PhD student in astrophy
 
 I met Luuk at *Cool Stars*, a conference in Boston where solar physicists and stellar astronomers get together every two years to argue about magnetic fields. I'm five-eleven before the boots. I was in black, because I'm always in black: black lace, black lipstick, black nails, platform boots with thirty-two eyelets each. My hair is black too, and it goes to my waist, because my grandmother never let anyone cut it.
 
-Luuk was the first man I ever had to look up at. He was a third-year from Sneek, a town in Friesland that he informed me is pronounced "snake." He was two meters and one centimeter tall, and he said it exactly like that, like the centimeter mattered. His hair was so blond it looked white in photos, already thinning at twenty-seven, and his eyes were the gray-blue of a lake in winter. He wore white linen and pastel shirts with tiny embroidered whales. Standing next to him, I looked like someone had parked a hearse at a wedding.
+Luuk was the first man I ever had to look up at. He was a third-year from Sneek, a town in Friesland that he informed me is pronounced "snake." He was two meters and one centimeter tall. His hair was so blond it looked white in photos, already thinning at twenty-seven, and his eyes were the gray-blue of a lake in winter. He wore white linen and pastel shirts with tiny embroidered whales. Standing next to him, I looked like someone had parked a hearse at a wedding.
 
 He was also the happiest person I had ever met. He laughed with his whole body, loud enough that people across the room turned around and started smiling without knowing why. He said good morning to dogs. He thanked bus drivers and meant it. 
 
@@ -26,7 +26,7 @@ He studied the Sun's corona, the most beautiful part of the Sun, which you can o
 
 Then he explained eclipsing binaries to me, at my eclipsing binaries poster, for nine minutes. I let him, because he was beautiful and nobody had ever stayed at my poster that long. After that, he gave me advice like a big brother. Which postdocs to aim for. How to talk to my advisor without crying. I wrote it all down. 
 
-He practiced my name all week, because Dutch doesn't do the double L the way Spanish does, and by the last day he said it better than some of my cousins. He never called me anything else. He said it was the prettiest word he knew.
+He practiced my name all week, because Dutch doesn't do the double L the way Spanish does, and by the last day he said it better than some of my cousins. He said it was the prettiest word he knew.
 
 At the closing barbecue, everybody sat in the sun. I sat in the shadow of a building. He came and found me.
 
@@ -70,11 +70,11 @@ Well, that's a story for another sub.
 
 All you need to know is that he liked it that way.
 
-Then March 2020 happened. We turned into two faces on two screens nine hours apart, and we fought more that year than we ever had, about time zones, about nothing. So we started writing letters, real ones, on paper, because he said FaceTime made me look like a hostage. Every letter he sent ended with the same little drawing, a black circle with a ring of light around it. A total eclipse. He said it was us. The corona only shows up when something gets in front of the Sun, he wrote, so technically I was the one who made him beautiful.
+Then March 2020 happened. We turned into two faces on two screens nine hours apart, and we fought more that year than we ever had. So we started writing letters, real ones, on paper, because he said Zoom made me look like a hostage. Every letter he sent ended with the same little drawing, a black circle with a ring of light around it. A total eclipse. He said it was us. The corona only shows up when something gets in front of the Sun, he wrote, so technically I was the one who made him beautiful.
 
 My grandmother died that August, alone in a hospital, like so many grandmothers that year. Luuk sent sunflowers to the funeral. She'd hated sunflowers. She used to say they turn their backs on you the second the sun moves. I loved him for sending them anyway.
 
-That summer the Netherlands started letting partners in long-distance relationships visit despite the travel ban, if they could prove the relationship was real. You both signed a declaration. You brought evidence. So I made a photo album with a matte black cover: our Boston badges, the Tokyo hotel receipt, screenshots of FaceTime calls at 3 a.m. my time, and every one of his letters, eclipses and all. Luuk signed the declaration in Friesland, and I signed it in Tucson, both of us swearing to the Dutch government that we were real. In June 2021, a border officer at Schiphol turned every page while I tried not to cry. Then he smiled and stamped my passport.
+That summer the Netherlands started letting partners in long-distance relationships visit despite the travel ban, if they could prove the relationship was real. You brought evidence. So I made a photo album with a matte black cover: our Boston badges, the Tokyo hotel receipt, screenshots of Zoom calls at 3 a.m. my time, and every one of his letters, eclipses and all. Luuk signed the declaration in Friesland, and I signed it in Tucson, both of us swearing to the Dutch government that we were real. In June 2021, a border officer at Schiphol Airport turned every page while I tried not to cry. Then he smiled and stamped my passport.
 
 Luuk was waiting outside arrivals holding a sunflower.
 
@@ -82,7 +82,7 @@ We spent three weeks at his dad's summer house on the Sneekermeer. Dutch summer 
 
 "You flew nine thousand kilometers to sit in the shade," he said.
 
-It was the first time I saw him really annoyed with me, and it was over a tree. "It's like dating a vampire," he told his dad, in English, so I'd hear. Then he carried his beer over and sulked next to me in the shade anyway.
+It was the first time I saw him really annoyed with me. "It's like dating a vampire," he told his dad, in English, so I'd hear. Then he carried his beer over and sulked next to me in the shade anyway.
 
 The only time I came out of the shade that whole trip was June 10, for a partial solar eclipse. My grandmother's first rule said to stay inside, but she was gone, and my boyfriend studied the Sun, so I went out.
 
@@ -92,9 +92,7 @@ Luuk poked a hole in a sheet of printer paper with a sewing needle and held it u
 
 "It doesn't count. Something's eating it."
 
-Luuk shivered. "Did a cloud go over?"
-
-There wasn't a cloud anywhere. For the first time all trip, I was warm.
+For the first time all trip, I was warm.
 
 That December we went to Mexico City. At the anthropology museum, he stood in front of the Sun Stone for forty-five minutes like he was in church. I wandered into a dark room full of things with teeth, where a tour guide was telling a group of schoolkids about the tzitzimime, the star women.
 
@@ -114,7 +112,7 @@ He defended his dissertation on Tuesday, October 25, 2022. He picked the date hi
 
 I flew overnight from Tucson. I'd been secretly doing Duolingo for four hundred and thirty-one days, and I had a toast memorized in Dutch for his party. It was going to be my surprise.
 
-I wore a long black dress from San Antonino, in Oaxaca, with bright flowers embroidered across the chest and a band of tiny embroidered people holding hands around the yoke. The women there call that stitch "make me if you can." I braided my hair down my back the way my grandmother used to. His mom said I looked like a painting.
+I wore a long black dress from Oaxaca, with bright flowers embroidered across the chest and a band of tiny embroidered people holding hands around the yoke. The women there call that stitch "make me if you can." I braided my hair down my back the way my grandmother used to. His mom said I looked like a painting.
 
 A Dutch PhD defense looks like a trial held in a church, all dark wood and dead professors in ruffs glaring down from the walls. The committee marches in behind the pedel, a man with a silver staff, all of them in black robes and velvet caps like judges. Luuk stood at the lectern in white tie and tails like a groom from 1910. I have never loved anyone so much.
 
@@ -212,7 +210,7 @@ They went up the front of the canal house the way water climbs a paper towel. I 
 
 They brought him down to me the way a cat brings you a bird.
 
-They laid him out on the cobblestones at my feet, and my grandmother knelt on his chest. She can't have weighed anything, because his ribs never moved under her, and he still couldn't get up. He was talking. Of course he was talking. "Estrella, what is this, what are they, tell them to stop, Estrella, I'm sorry, I'm so sorry, please."
+They laid him out on the cobblestones at my feet, and my grandmother knelt on his chest. She can't have weighed anything, because his ribs never moved under her, and, still, he couldn't get up. He was talking. Of course he was talking. "Estrella, what is this, what are they, tell them to stop, Estrella, I'm sorry, I'm so sorry, please."
 
 My grandmother looked down at him for a long time. Then she looked up at me.
 
@@ -224,13 +222,13 @@ My grandmother always told me the ones up there can hear you. She never said the
 
 She waited. I don't know what my face did. Whatever it was, she nodded.
 
-Luuk started screaming my name, the way he'd practiced it all week in Boston, and he got as far as "Estre" when her hand came down over his mouth. Softly. The way mine used to.
+Luuk started screaming my name, and he got as far as "Estre" when her hand came down over his mouth. Softly. The way mine used to.
 
 Hora est.
 
 He went still the way he always went still. His eyes found mine over her fingers, and I watched him recognize it.
 
-I didn't say anything. I couldn't have if I'd tried. Under her hand, his scream changed. It got thinner and higher, like it was being pulled through something very narrow. Then I saw where it was going. Her hand was lit from inside like the rest of her, and his voice was going into her palm as light. I watched it travel up through the bones of her wrist and her arm, a little bright smear, the way you can watch a drink go up a straw, and I could hear it the whole way. It was still saying the first half of my name. It got smaller as it climbed. By her shoulder it was the size of a firefly and sounded like someone shouting at the bottom of a well. It settled behind her ribs and hung there, glowing, saying it over and over.
+I didn't say anything. Under her hand, his scream changed. It got thinner and higher, like it was being pulled through something very narrow. Then I saw where it was going. Her hand was lit from inside like the rest of her, and his voice was going into her palm as light. I watched it travel up through the bones of her wrist and her arm, a little bright smear, the way you can watch a drink go up a straw, and I could hear it the whole way. It was still saying the first half of my name. It got smaller as it climbed. By her shoulder it was the size of a firefly and sounded like someone shouting at the bottom of a well. It settled behind her ribs and hung there, glowing, saying it over and over.
 
 She took her hand away.
 
@@ -264,7 +262,7 @@ There have been eight solar eclipses since that night. I looked it up.
 
 He stood up and unbuttoned his shirt.
 
-His skin was thin as rice paper and lit from inside, the way their bones had been. There was nothing in him, no ribs and no heart. His chest was a window, and on the other side of it was night, the deep kind you could fall into, full of stars. Down in that dark, very far away and very small, there were women in skirts made of sky, bent over something, eating slowly. One of them looked up at the camera. I saw a glint of gold, top left.
+His skin was thin as rice paper and lit from inside, the way their bones had been. There was nothing in him, no ribs and no heart. His chest was a window, and on the other side of it was night, the deep kind you could fall into, full of stars. Down in that dark, very far away and very small, there were women in skirts made of sky, bent over something, eating slowly. One of them looked up at the camera. I saw a glint of gold.
 
 Something pressed out against the inside of his stomach, long and thin, like a finger testing the wall of a tent.
 
@@ -276,7 +274,7 @@ Two taps. Stop.
 
 I could have told him that two taps only ever worked on me, and that I couldn't stop this if I tried. Instead, I thought about my black silk scarf, and how he used to look up at me over it, so happy he could cry.
 
-I laughed. He always did like it that way.
+He always did like it that way.
 
 I laughed until he started crying, and even that didn't make a sound. Then I said, "Hora est," and left the meeting.
 

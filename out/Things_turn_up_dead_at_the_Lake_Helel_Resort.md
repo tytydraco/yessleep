@@ -58,7 +58,7 @@ Fear flashed in his eyes, but he was a stubborn man; in his mind, his point was 
 
 “Look, man, I don't have time for this. I'm trying to sell this place. Do you understand how bad it looks to have dead animals around what is supposed to be a luxury resort?”
 
-Nathan inherited this land from his dead grandfather years ago after his sister, an old friend of mine, declined inheriting the land. He created the resort and had success at the beginning, but in the last year or so, there has been a massive decline. The weather of the mountain worsened significantly, along with the natural pests like mosquitoes, gnats, and flies, refusing to lessen their siege on the resort.
+Nathan was bequeathed this land from his dead grandfather years ago after his sister, an old friend of mine, declined inheriting the land. He created the resort and had success at the beginning, but in the last year or so, there has been a massive decline. The weather of the mountain worsened significantly, along with the natural pests like mosquitoes, gnats, and flies, refusing to lessen their siege on the resort.
 
 “I'm spending more money on a place that hasn’t made me jack in almost nine months,” he waved desperately at the electric fence.
 
@@ -122,7 +122,7 @@ The painting of her.
 
 A week after the incident, a town meeting was called up by the community. The residents had completely forgotten about the nocturnal storm and its aftermath. Nathan’s bizarre death was all that mattered to them. They wanted anything that could bleed through the cracks.
 
-The town hall was a large church-like building that resided in the middle of town. It wasn't the only one of its kind. The bible belt has held a sanctimonious hold on this community since its inception. There wasn’t a door in town that didn’t have a crucified Jesus on it. 
+The town hall was a large church-like building that resided in the middle of town. It wasn't the only one of its kind. The Bible Belt has held a sanctimonious hold on this community since its inception. Almost every door in town had a crucified Christ on its entrance.
 
 Our town had four central figures that were seen as community leaders because of their age: Betty, Ann, Abigail, and Elizabeth. These four elderly women are the most obnoxious, pompous bitches that I’ve had the displeasure of being acquainted with.
 
@@ -228,7 +228,7 @@ In the department, we had a discarded copy of a transcript of the trial buried i
 
 When Cassie was arrested, she was found in the forest eating cockroaches; her teeth were brown and teeming with the limbs of dying roaches. The men of the town were on her trail because the inconsolable wife of a lumberjack affirmed that she had seen Cassie naked, dragging the headless, squirming body of her husband to the lake.
 
-“I saw her in the hours of the devil! She did something to him, that silver-tongued whore! She hath bewitched him; his head was gone, but he was still moving! She carries the devil within her!” the lumberjack's widow screamed desperately.
+“I saw her in the hours of the Devil! She did something to him, that silver-tongued whore! She hath bewitched him; his head was gone, but he was still moving! She carries the Devil within her!” the lumberjack's widow screamed desperately.
 
 They promptly made their way to the lake and took her into custody.
 
@@ -252,7 +252,7 @@ Thorne was visibly perturbed, outraged by her gleeful confession. The jury gaspe
 
 "Woman, thou hast no desire for repentance?"
 
-"Do the birds lament their song, or the dog its bite? Its nature. Nature does not seek repentance."
+"Do the birds lament their song, or the dog its bite? It's nature. Nature does not seek repentance."
 
 "You wench for your sins; you will die. Your black soul will burn eternally in a lake of fire where there is weeping and gnashing of teeth. You will find no respite, for the fire is never quenched, and the worm will dieth not."
 
@@ -286,17 +286,13 @@ I parked at the resort. Courtney clutched the armrests of my cruiser so tightly 
 
 "Are you still afraid of the basement?" she asked despondently.
 
-A shiver ran up my spine. My heart rate rose from steady to pounding in a second. It rang in my ears like the flapping wings of a moth. I didn’t want to look at Courtney. I knew I’d see her in her face. The same features. That same smile that looked down on me when I was twelve.
+A shiver ran up my spine. My heart rate rose from steady to pounding in a second. It buffeted in my ears like the flapping wings of a moth. I didn’t want to look at Courtney. I knew I’d see her in her face. The same features. That same smile that looked down on me when I was twelve.
 
 *Memento* *Mo—*
 
 Suddenly, Courtney dug her fingernails into my shoulder, piercing the skin. She rose from her seat, getting eye-to-eye with me. Her eyes were crazed and unrecognizable, her green pupils constricted and danced maniacally.
 
-"She has been tormenting me since I came back. I can't sleep or eat. I feel sick to my bones."
-
-"The dragonflies whisper to me at night. They stick to the windows. They tell me every breath I take is a mistake."
-
-"An atavistic urge invades me. They want—no—she wants me to kill myself for her. This urge burrows in me like little ants feeling for a way under my skin. I don't want to be here, but I can't leave. She won't let me."
+"She has been tormenting me since I came back. I can't sleep or eat. I feel sick to my bones. The dragonflies whisper to me at night. They stick to the windows. They tell me every breath I take is a mistake. An atavistic urge invades me. They want—no—she wants me to kill myself for her. This urge burrows in me like little ants feeling for a way under my skin. I don't want to be here, but I can't leave. She won't let me."
 
 Her skin turned a ghostly white. The veins on her neck stretched and bulged. Courtney’s hair was wet from perspiration, and it stuck to her eyes and mouth. Her breath smelled like the lake: rancid, nauseating, putrid.
 
@@ -304,7 +300,7 @@ She suddenly pulled away and scrambled for the door. Her outburst kept me paraly
 
 "I'm sorry; I don't know what got over me," she mumbled as she left.
 
-She staggered into her home, leaving me petrified. Her eyes were iridescent. They were turning iridescent, just like hers.
+She staggered into her home, leaving me petrified. Her eyes were iridescent. They were turning polychromatic, just like Hers.
 
 For the rest of that week I holed myself up in my home, feeling ill and afraid.
 
@@ -340,7 +336,7 @@ There was already a cruiser parked at the resort when I got there. A mob was sta
 
 "Captain, what is going on? Why do you have her detained?" I asked.
 
-"She is detained under suspicion of witchcraft," he answered blatantly.
+"She is detained under suspicion of witchcraft," he answered callously.
 
 I stared into the sunken eyes of the captain. His eyes were those of a dead bird: cloudy, emotionless, rimmed black and purple. Empty. He was devoid of humanity. Paranoia was short-circuiting his brain.
 
@@ -358,7 +354,7 @@ I wordlessly guided the procession of common folk and nasty hillbillies. The cap
 
 I stared at the black earth; my skin trembled at how cold the afternoon felt. The sky was ashen gray with sorrow. I was making Courtney pay the price for my freedom by feeding her to the lions. The dragonflies buzzed in my ear as I remembered the night that led to my current cowardice.
 
-It was a cold October night. Courtney invited me over for a sleepover. I was wary of her grandpa. All the kids were afraid of the borderline geriatric old man, but I accepted, not wanting to hurt her feelings. I was no stranger to her home; I’d been there many times before, but never at night.
+It was a cold October night. Courtney invited me over for a sleepover. I was wary of her grandpa. All the kids were afraid of the borderline biblical man, but I accepted, not wanting to hurt her feelings. I was no stranger to her home; I’d been there many times before, but never at night.
 
 Usually, when I was over, we’d do our homework and play games with Nathan. That night was different. Courtney had a fixation she wasn’t willing to relinquish. She wanted to sneak into the basement.
 
@@ -418,7 +414,7 @@ Her predatory gaze was on me; her pupils were constricted like a cat's eye. Drag
 
 I ran. She pleaded, wanting to know what I had seen, but I wasn’t listening. Fleeing was the only thought in my mind. I needed to escape from her gaze.
 
-Courtney suffered alone, and now she was paying the price for me. Watching her dig up Cassie’s grave was the final betrayal. She finally hit something; a dull thud silenced the mob that was abusing her. The captain and I jumped down to open the ancient coffin. Calling it a coffin was a stretch; it was a rectangular-shaped box. A body would barely fit if a body were put in it at all.
+Courtney suffered alone, and now she was paying the price for me. Watching her dig up Cassie’s grave was the final betrayal. She finally hit something; a dull thud silenced the mob that was abusing her. The captain and I jumped down to open the ancient coffin. Calling it a coffin was a stretch; it was a rectangular-shaped box. A body would barely fit if a corpse were put in it at all.
 
 It was empty; no remains were located inside. No skull, no bones.
 
