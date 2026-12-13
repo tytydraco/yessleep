@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/aEmBWbaHj4)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)|
+[Previously](https://www.reddit.com/r/nosleep/s/aEmBWbaHj4)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/g8EFSrpej4)| [Next](https://www.reddit.com/r/nosleep/s/JYEUQpxvem)
 
 It took the lads nearly two weeks to sort through everything we'd moved out of the records room. I'd given them one of the rooms in the building we used for our administrative briefings. It was a fair bit larger than the old one, although whoever had decided where to put the electrical sockets had clearly never had to do any work in there. My adjutant had spent most of the morning trying to get hold of extension cables. I'd also asked him to get the engineers to put in another light above the shelves at the back of the room.
 

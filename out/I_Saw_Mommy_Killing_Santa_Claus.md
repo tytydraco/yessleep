@@ -2,7 +2,7 @@ I was eight years old the Christmas I decided to stay up to catch Santa Claus.
 
 Dad had died that spring, and our house had grown so quiet that even the radiators sounded lonely. Mom still hung the paper stars in the windows and set a little candle beside Dad’s photograph, but she didn’t sing while she decorated the tree. She used to sing all the time.
 
-Outside, snow covered our little Finnish town. It piled against the porch steps and turned the \pine trees into white, hunched shapes. By evening, the sky was black, and the cold made the windows creak.
+Outside, snow covered our little Finnish town. It piled against the porch steps and turned the pine trees into white, hunched shapes. By evening, the sky was black, and the cold made the windows creak.
 
 That afternoon, Mom and I had gone to the cemetery to light a candle at Dad’s grave. Hundreds of little flames flickered among the snow-covered headstones. Mom stood there for a long time without saying anything.
 
@@ -14,7 +14,7 @@ I set out some gingerbread, a glass of milk, and a carrot for his reindeer. I ev
 
 “Santa will be pleased,” Mom said, brushing crumbs from my sleeve.
 
-“Do you think he knows about Dad?” I asked.
+“Do you think he knows about Isä dying?” I asked.
 
 Her hand stopped moving.
 
@@ -44,7 +44,7 @@ For one wonderful second, I forgot everything sad that had happened that year.
 
 He jerked upright.
 
-I hurried toward him, smiling. I wanted to tell him I’d been a good girl. I’d helped Mom carry firewood. I’d stopped fighting with the boy who said Dad was never coming back. I had so many things to tell him.
+I hurried toward him, smiling. I wanted to tell him I’d been a good girl. I’d helped Mom carry firewood. I’d stopped fighting with the boy at school who said Dad was never coming back. I had so many things to tell him.
 
 Then I noticed the crowbar in his hand.
 
@@ -58,7 +58,7 @@ His voice was flat and strange. He smelled of wet wool and something sour. On th
 
 I took one step backward.
 
-“Kielo!”
+“Kielo! Get away from him!”
 
 Mom stood in the hallway in her nightdress, holding a kitchen knife with both hands. I had never seen her look so frightened.
 
@@ -88,11 +88,11 @@ Mom was breathing hard. Her hands shook so badly that she almost dropped the kni
 
 She let the knife fall and gathered me against her. I could feel her heart pounding through her clothes.
 
-“That wasn’t Santa,” she whispered into my hair. “That wasn’t Santa. I’ve got you, Kielo.”
+“That wasn’t Santa,” she whispered into my ear. 
 
----
+“That wasn’t Santa. I’ve got you, Kielo.”
 
-When the police arrived, I sat on the sofa wrapped in Dad’s old blanket. Someone covered the man with a sheet, but one black boot still stuck out underneath.
+￼When the police arrived, I sat on the sofa wrapped in Dad’s old blanket. Someone covered the man with a sheet, but one black boot still stuck out underneath.
 
 I kept staring at it, waiting for it to move.
 

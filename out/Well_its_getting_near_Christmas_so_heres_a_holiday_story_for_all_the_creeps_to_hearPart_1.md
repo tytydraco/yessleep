@@ -145,3 +145,4 @@ When I got home, she wasn't there. I wasn't sure where she went yet. Maybe to th
 Out in the snow, the geese were still sitting in their circle, and the duck. I looked closer, because their feathers looked a little too real.
 
 They were real. They were frozen too.
+[Part 2 😉](https://www.reddit.com/r/Nonsleep/s/ucuU9bHUeh)
