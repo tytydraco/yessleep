@@ -1,6 +1,5 @@
 [Original Post](https://www.reddit.com/r/nosleep/s/rDTyym2vRx) \~ [Part List](https://www.reddit.com/u/Ink_Wielder/s/QNTzgxpim9)
 
-  
 I backed away from the woman bound in rot and roots, casting what little I could make of her back into shadow. The contour of the light across the parts of her bony figure that still stretched just far enough to make the cut made her look even more haunting and fiendish, especially with the way her rotting teeth glinted, still curled up in her smile.
 
 “There’s no need to be afraid,” she rasped, “I’m not nearly as feral as the other company you met, and clearly, I’m not able to do you much harm.”
@@ -256,3 +255,5 @@ Adeline smiled at me, her radiant blues barely visible beneath her curtain of ha
 And with that, Adeline jerked her body across the rest of the floor, slowly adopting an animalistic movement that became more natural as she went. By the time she reached the exit, she skulked like a fox on all fours; her pale, gaunt body sly, lithe, and cunning as she ventured away.
 
 “You’re going to regret the day you crossed us, too,” I promised under my breath, both to the witch, and to myself, if not to convince my mind that we weren’t entirely doomed.
+
+[{Next Chapter}](https://www.reddit.com/r/nosleep/s/JLTUA3b7Ku)
