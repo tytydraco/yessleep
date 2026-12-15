@@ -74,7 +74,7 @@ Then March 2020 happened. We turned into two faces on two screens nine hours apa
 
 My grandmother died that August, alone in a hospital, like so many grandmothers that year. Luuk sent sunflowers to the funeral. She'd hated sunflowers. She used to say they turn their backs on you the second the sun moves. I loved him for sending them anyway.
 
-That summer the Netherlands started letting partners in long-distance relationships visit despite the travel ban, if they could prove the relationship was real. You brought evidence. So I made a photo album with a matte black cover: our Boston badges, the Tokyo hotel receipt, screenshots of Zoom calls at 3 a.m. my time, and every one of his letters, eclipses and all. Luuk signed the declaration in Friesland, and I signed it in Tucson, both of us swearing to the Dutch government that we were real. In June 2021, a border officer at Schiphol Airport turned every page while I tried not to cry. Then he smiled and stamped my passport.
+That summer the Netherlands started letting partners in long-distance relationships visit despite the travel ban, if they could prove the relationship was real. You brought evidence. So I made a photo album with a matte black cover: our Boston badges, the Tokyo hotel receipt, screenshots of Zoom calls at 3 a.m. my time, and every one of his letters, eclipses and all. Luuk signed the declaration in Friesland, and I signed it in Tucson, both of us swearing to the Dutch government that we were real. In June 2021, a border officer at Schiphol Airport turned every page while I held my breath. Then he smiled and stamped my passport.
 
 Luuk was waiting outside arrivals holding a sunflower.
 

@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/qiWcrA9HJ9)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/X5qZ2Dz34j)
+[Previously](https://www.reddit.com/r/nosleep/s/qiWcrA9HJ9)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/X5qZ2Dz34j)| [Next](https://www.reddit.com/r/nosleep/s/KcxXQDwDmx)
 
 I'd written to Lieutenant Colonel Mercer a few days after Bennett returned from the hospital. I'd found his address in some of the old correspondence and thought the man might be able to help me with a few questions I had about the barracks in Echo Company. I told him when I'd taken over command of the Task Force and mentioned that I'd been going through his old reports.
 

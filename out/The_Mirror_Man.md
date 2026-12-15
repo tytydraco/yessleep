@@ -1,71 +1,147 @@
-Jasper Moreau is a man in his late thirties, an otherwise unremarkable figure who blends into crowds and leads a life that many might consider routine: a quiet office job, a modest apartment in a mid-range neighborhood, and a few close friends who mostly only see him at social gatherings. He’s the kind of person who could easily be forgotten in a room full of people, but there’s something unsettling about him that few can pinpoint.
+This is kind of an older story, but some nights it still keeps me spinning my wheels thinking on it. Especially as of late, when tucking in my daughter for “night-night”. 
 
-Jasper’s real obsession is with mirrors. It started innocuously enough, as a curious habit—pulling strange faces in front of mirrors. A furrowed brow here, a dramatic sneer there. He thought it was funny at first, a way to amuse himself, but over time, the behavior became more compulsive. Jasper began spending hours in front of any reflective surface he could find—bathroom mirrors, storefront windows, even the polished chrome of a subway pole. Every time he caught his reflection, he would distort his face, as if trying to see something different, something hidden behind his normal appearance.
+When I was a kid, my Grandmother had a strange mirror in the upstairs bedroom. I think she bought it at a yard sale, or got it from another relative, I’m not sure, that part is not really important. It was set back in a mildly ornate frame. High Quality pine varnished wood-work that curled into spirals in the corners and bezels on the tips. It wasn’t a museum piece, but it had style and character. It was distinct. 
 
-At first, he experimented with exaggerated expressions—grinning maniacally, pulling his eyelids wide, making faces that would make a child laugh. But soon, the faces grew darker. He started to notice a shift in his own reactions. Sometimes, he would stare at his reflection, deeply entranced by the distortions he was making. He wasn’t laughing anymore. The faces became unsettling, grotesque—an exercise in pushing the limits of what a human face could express. He found himself unable to look away, lost in the tension between his normal features and the contorted versions he could summon.
+Anyway, she kept that old mirror in the upstairs bedroom that no one slept in. The other upstairs bedroom was where me and my sister slept when we visited. My parents slept downstairs. I can’t remember anyone specifically avoiding the mirror bedroom when I was growing up, but looking back on it, maybe I just wasn’t paying enough attention. Because I definitely don’t remember anyone sleeping in there, and I really don’t remember people spending much time in there at all. The bed was dressed with a sickly pink flower pattern on the duvet, the curtains too. With loose fabric shears that would wiggle and dance when the a/c unit clicked on. The carpet… had a weird sort of smell to it. 
 
-There was a sensation he couldn’t shake—a feeling that when he made these faces, he wasn’t just distorting his physical features. It was as if he were unraveling something about himself, a self that existed only in those brief, strange moments. He even started to feel that someone else might be looking back at him from the mirror—someone he couldn’t quite recognize, but whose expressions seemed to resonate with a deep sense of… truth. This person in the reflection, distorted and wild, seemed to know something about Jasper that he himself didn’t.
+Sometimes my sister and I would run around in there to play. With it being mostly unused, the eaves were full of “seasonal” supplies and kids toys. On one end: Christmas ornaments, tree lights; paper pumpkins, and turkeys and skeletons; Easter eggs and new year’s hats. On the other: Puzzles, games, jump-ropes, side-walk chalk, Lincoln logs and hobby horses. I’m willing to bet some of these items might be alien to you. Before everyone held all of human entertainment in their right hand, we had to make do with what we had. And what we had was a bunch of well-trod time-wasters. 
 
-Over time, the obsession deepened. He would stop by the same mirror at different times of the day, testing how his reflection changed based on his mood—his face would look different if he was tired or anxious, or even after a long day of work. There was a feeling of power, and simultaneously, a sense of horror, in this ongoing exploration of his reflection. Jasper began to feel like his real self was slipping away, slowly replaced by these exaggerated faces. He wasn’t sure if he was starting to lose his identity or if he was discovering something darker within himself, something he had long buried beneath the monotony of his daily life.
+The Puzzles we solved four times over, the jump ropes, frayed and on the verge of collapse, the logs… well I couldn’t remember a time before they were smooth and a little sticky with accumulated hand-grease.
 
-The strange part? No one else seemed to notice. He was just another person lost in their own little world. His friends had stopped commenting on his odd behaviors, chalking them up to his quirks. Even his family dismissed the bizarre habit as something harmless, a childhood phase that had lingered too long into adulthood.
+Basically we had exhausted most of these toys for their entertainment value. So when we needed something to do, we had to get creative. On this particular Saturday afternoon, I remember our cousin was over at Grandma’s house also. He was a little older than me or my sister. I want to say we were something like 10, 8, and 6, with me squarely in the middle. 
 
-But Jasper was increasingly alone with his reflections. He would go home at night, close the curtains, and sit in front of the mirror in his bedroom, sometimes for hours, pulling faces, sometimes laughing at the absurdity, sometimes crying in a strange, emotional release that he couldn’t understand.
+The adults were downstairs playing spades, hooting and hollering and smoking cigarettes. At this point in history, people were starting to catch on to how bad cigarettes were. Not enough to quit smoking them, mind you, but enough to send the kids out of the room while the adults would play.
 
-It’s as if, for Jasper, the mirror became a portal—a gateway into understanding who he truly was and a way to confront parts of himself he had never wanted to face. In his twisted experimentation with his own image, he thought he might be coming closer to a kind of truth. Yet, the more he stared, the more he feared what might eventually emerge from that dark reflection, what could happen if he pulled one face too many.
+“Take your cousin upstairs and go solve that puzzle again.”
 
-It’s a cold, dreary evening when Justin finds himself standing in front of a mirror in his small apartment. He’s been at it for hours—pulling faces, one after the other. His reflection is becoming an ever-evolving gallery of grotesque distortions: gaping, angry sneers, wild-eyed expressions of confusion, exaggerated smiles that crack and stretch unnaturally. With each new expression, he feels a mix of fascination and dread, as though the face in the mirror is no longer just his own. He’s no longer simply playing with his features; he’s pulling at something deeper.
+Or 
 
-Tonight, something feels different. There’s an intensity in the air, something heavier. The silence of the apartment seems to press in on him as he stands before the bathroom mirror, eyes wide, staring into his own face with growing tension.
+“Go play outside with that bucket of sidewalk chalk.” 
 
-Justin exhales slowly, a nervous energy creeping up his spine. He starts with the usual—a wide, mocking grin, then a grimace, followed by a fake pout. But none of them feel right tonight. Each expression seems more hollow than the last, and he can’t shake the feeling that he’s being watched.
+Or 
 
-The room seems to narrow around him. He suddenly feels trapped, caught between the image of himself in the glass and the flicker of discomfort growing in his gut. He stares harder at the reflection, searching for the right expression to satisfy whatever dark urge is driving him tonight. His own face—normally familiar, comforting even—starts to feel foreign.
+“Take some B.B. guns and go find a squirrel.”
 
-Then, it happens.
+But today was a dreary, rainy, Saturday. All grey skies and distant thunder. So instead it was a “go upstairs, and do something for 2 hours” type of day. And so we did. Right up to the room with the weird mirror and the smelly carpet, and the toys living in the eaves. 
 
-Without thinking, his face contorts into something he’s never seen before, something new. His jaw drops impossibly wide, and his lips curl up at the edges in a sickening grin, one that stretches too far, too sharply, pulling at the skin around his mouth like it’s made of rubber. His eyes bulge unnaturally, not in surprise, but in a distorted exaggeration of terror. They are wild, frantic—like they’ve been frozen in the midst of an agonizing scream, but the scream never comes.
+“Wanna do the princess puzzle?” My sister asked.
 
-His face seems to tear itself apart, muscles twitching in ways that shouldn’t be possible. He can feel his cheeks quiver, his eyes watering, but he can’t stop—he’s locked into the reflection. It’s as if his skin is splitting, stretching thin over the raw, exposed horror beneath. The face in the mirror doesn’t just look grotesque; it looks wrong, like something other—not a human expression, but a raw, primal thing that shouldn’t exist.
+“No.” Cousin David replied.
 
-For a split second, Justin feels as though his reflection is alive. His own body seems detached from the grotesque figure in the glass, as if the reflection is mocking him, pulling at the core of who he is. He’s no longer looking at himself, but something darker, more primal—something twisted and distorted.
+“Lincoln Logs?”
 
-He freezes. The seconds stretch out. He can’t look away, but now, he doesn’t want to.
+“Been there.”
 
-Then, an unsettling thought creeps into his mind: What if this isn’t just a face? What if this is the real me? The thought sends a shiver down his spine.
+“Cowboys and Indians?”
 
-The grotesque face in the mirror suddenly seems to move. It shifts slightly, as if responding to his thoughts. The grin widens just a little more. The eyes narrow, and for the briefest moment, Justin feels as though the reflection knows him better than he knows himself.
+“Done that.”
 
-With a gasp, Justin steps back from the mirror, blinking rapidly as the image dissipates. His heart races. He rubs his eyes, trying to convince himself it was just a trick of the light, a distortion caused by his own tension.
+“Parcheesi?”
 
-But the image lingers. It’s still there, haunting the edges of his vision, like a shadow clinging to his thoughts.
+“Pass.”
 
-For the first time, Justin feels a deep, unsettling fear—a fear of what he’s been unlocking with each new face he pulls, and where it might lead. What if, just maybe, there’s something inside him—something he’s been hiding—that even he hasn’t wanted to see?
+Cousin David was the one shooting down every suggestion, but we were all sort of in agreement. We were tired of these old games. Looking for something new. 
 
-The air in the apartment is suffocatingly thick, heavy with the weight of the moment. His pulse still races from the horrific reflection he just witnessed—the grotesque face, the unblinking stare that felt almost alive… And then the sickening realization that maybe it was him all along. His hands are shaking as he stands in front of the bathroom mirror, his breath shallow, his chest tight. The cracks of the distorted expression linger in his mind, as though they’ve carved themselves into his very being.
+“I know.” David said, as a devilish grin took hold of him, “We’ll talk to the mirror man.”
 
-He looks at the mirror again, trying to process what he’s just seen, but the reflection that stares back at him feels alien. He doesn’t recognize the eyes, the jawline, the face. It feels as if the reflection is mocking him, as if it’s showing him something that was always hidden, something unspeakable inside him that he didn’t want to admit.
+“Who?” 
 
-His hands curl into fists, and the frustration grows like a pressure cooker inside his chest. How could this happen? How could this one moment, this one disgusting face, shatter his sense of self?
+“The mirror man, I only met him once. He was kind of spooky. He only comes out when the room is dark and you’re all alone.”
 
-He steps closer to the mirror, almost as if drawn to it, his eyes locked on his reflection, filled with an almost uncontrollable rage. His chest heaves with the struggle to keep his composure, but the tension is unbearable. Every inch of him feels wrong, every breath coming out jagged, every thought spiraling.
+“That sounds scary.” My sister said.
 
-Why is it like this? He wonders. Why do I feel like I’m losing my mind?
+“Only if you’re a baby.”
 
-He doesn’t know when it happens. One moment, he’s just staring, his eyes wide with growing anxiety and confusion. The next, he’s lunging forward, fist raised high, and then—the punch.
+My sister was the perfect age where there could be no more heinous a slur. To be called a “baby” was to be called the lowest thing you could be. Babies cried all day. Babies couldn’t go to the bathroom on their own. Babies were annoying and a burden on those around them.
 
-The impact is sudden, violent, a sharp crack as his fist collides with the glass. The mirror shatters instantly, the sharp, jagged edges of the glass splintering outward in a spiderweb of cracks, like a cascade of broken promises. Justin stumbles back as shards of glass fall to the ground, the sharp edges glinting in the dim light. His knuckles burn from the blow, the pain immediate, raw—but it feels good. It feels like a release. His reflection is gone, shattered into a thousand tiny pieces, and with it, the part of him that had been staring back at him so unsettlingly.
+“I’m not a baby.” She said
 
-But even as the glass falls to the floor, Justin’s heart races faster. The satisfaction of breaking the mirror doesn’t last. He looks at his hand—blood trickling from the knuckles where the glass had cut him. The stinging sensation is oddly calming at first, but then it hits him: the mirror is gone, but the feeling lingers. The oppressive, suffocating feeling that something dark still watches him from the shards scattered across the floor.
+“Prove it.”
 
-He bends down, his fingers brushing over the broken glass, as if looking for something. For what? An answer? A sign? He doesn’t know. The pieces of the shattered mirror reflect not just his bloodied hand, but also his disheveled face, now fractured into multiple versions of himself—each one reflecting a piece of the chaos inside him.
+So she volunteered to go first. It still makes me a little guilty. I feel like should’ve stepped in. Told David to “shut up”, told my sister she didn’t need to scare herself. But we were siblings. Siblings always bully each other a little, even when they lie and say they don’t. 
 
-For a moment, he’s motionless. His breath is shallow, uneven. The sense of release that the punch had promised is quickly evaporating, replaced by something else. The mirror’s destruction had been a violent way to rid himself of the face he’d seen—but now, it feels like he’s only left with fragments of himself, broken and scattered on the floor.
+“First we need a candle.” David pulled one from the nativity scene stored in the eaves. 
 
-The voice in his head grows louder.
+“Then we need a match.” 
 
-You thought destroying it would fix you? You thought breaking the mirror would make it go away?
+I snuck down and grabbed one from the kitchen, Mom, Dad, uncle Greg, and Grandma, were still loudly laughing and playing in the living room. 
 
-He steps back, his chest heaving as the enormity of what he’s done begins to settle in. The blood on his hand, the shattered pieces of glass—all of it suddenly feels meaningless, futile.
+David positioned the candle square in front of the mirror. With the lights off and the curtains drawn. The room took on a new aura. Soft thunder rolled miles away, as if on cue, the A/C unit cut off, and an oppressive silence settled on the three of us. 
 
-The mirror was just the surface. What if the real crack, the real shattering, was inside him all along?
+With a level of appropriate gravitas, David lit the candle, and ushered me out of the room.
+
+“I don’t think I wanna.” My sister said weakly, the weight of it setting in on her.
+
+“So you wanna be a baby?” David asked.
+
+She sullenly shook her head. David quickly slammed the door shut and we stood in the hallway. 
+
+After a few seconds, we heard a soft knock from inside. 
+
+“I don’t wanna.” My sister said through the door “It’s scary.”
+
+“So say you’re a baby then.” David replied, leaning his weight the other way so she couldn’t pull it open.
+
+“No…” she replied weakly
+
+While I had been a gleeful participant up until now, that defeated “no” made my heart sink.
+
+“Alright, David let her out,” I said
+
+He held his fingers up to his lips and urged me to shush.
+
+“What do I do?” My sister asked, sounding like she was on the verge of tears. 
+
+“You don’t have to do anything,” David said, “Just look into the mirror. And tell us what you see.”
+
+“Ok.” She stepped away from the door towards the center of the room.
+
+The silence was oppressive. Like the crackling seconds on a tape recorder before someone starts talking. 
+
+“It’s just a candle,” she said, “I don’t think—“
+
+She shrieked and slammed into the door.
+
+“LET ME OUT. LET ME OUT. LET ME OUT.”
+
+David held the door closed, guffawing. She pulled at it frantically, but he held it closed.
+
+“Enough David!” I yelled, pulling at his shoulder, “Let her out!”
+
+But he was taller than me, stronger than me, a good bit heavier than me. He rolled his shoulder and held firm.
+
+“One more minute,” he said, giggling.
+
+She screamed again. Suddenly we heard several pairs of feet thundering up the stairs, which to me was scarier than whatever was happening in the room. My Mom and Uncle Greg rounded the corner in a flash.
+
+“What the hell is goin on?!” Greg yelled. 
+
+David immediately released the door and slumped against the wall with a shrug when the parents appeared. 
+
+“Just playing a game,” he said sheepishly.
+
+The door flew open and my sister sprinted directly into my mother’s arms as she cradled and caressed her and murmured calming words to her while she started to walk her back downstairs. Cigarette still hanging out of her lip.
+
+Uncle Greg grabbed David by the wrist and yanked him into the other bedroom. Where I could hear berating turn to spanking after a minute or two. 
+
+I still stood in the hallway, a bit stunned after the whirlwind of action. Then I thought I should probably blow out the candle. I walked in without even thinking.
+
+Looking at the candle in front of the mirror, I froze. My eyes tracing the flower patterned duvet up to the dancing shears. There, crouched on the far side of the bed, was a mess of matted black hair and two beady eyes. And though I could only really see the top of its head, I swear, the eyes were smiling.
+
+I don’t know whether I blew out a gust of air or I just screamed the candle out, but I was now the one sprinting into the hallway confronted with a confused Greg and sullen David. 
+
+Through garbled panic, I explained there was a man in the room, hiding behind the bed. Uncle Greg of course marched in. Threw on the lights. Peeled back the curtains and even looked under the bed before he was satisfied. 
+
+“It’s nothing, kid,” he said patting me on the head while he walked back downstairs. 
+
+For the next month, my sister and I slept in the same room and with the lights on. Frustrating and confounding our parents, but we insisted, refused all other compromise.  (I’m pretty sure my dad snuck in after we fell asleep to cut the lights, he was never gonna let us run up the electricity bill like that)
+
+I’ve never been completely sure whether it was an overactive imagination or a genuine apparition. As genuine as an apparition can be for someone who doesn’t believe in ghosts. 
+
+But to me and my sister it was all too real. And to this day I can get her to slap her hand across my mouth if I bring up the “mirror man” when we get together for thanksgiving or Christmas dinner. 
+
+Also, I want to say in defense of David, he wasn’t that bad a kid. This was a “one-off”. Though these days he works as a Salesman at a car dealership, so, make of that what you will.
+
+And this all came fresh, back to the nape of my mind; because the other night, when I was tucking in my little girl, and plugging in the nightlight on the far corner of the room, she insisted that I turn the mirror on her plastic pink princess vanity away from her. When I asked her why, she said “the scary man kept me up last night.”
+
+That night, I slept with the lights on for the first time in 20 years.  
