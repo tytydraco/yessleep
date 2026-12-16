@@ -62,7 +62,7 @@ His shirt was perfectly cut down the middle and spread out on either side of him
 
 
 
-This was not the most disturbing part of the scene however. His eyes were missing, but not in the same fashion as the internal organs. They seemed clawed, almost as if they were scratched out while he was still alive, blood smeared around his face.. Supporting this theory is the fact that his mouth was stretched in a silent scream, as if he was in pain throughout this ordeal.
+This was not the most disturbing part of the scene however. His eyes were missing, but not in the same fashion as the internal organs. They seemed clawed, almost as if they were scratched out while he was still alive, blood smeared around his face.. Supporting this theory is the fact that his mouth was stretched in a silent scream, as if he was in pain throughout this ordeal. #
 
 
 
@@ -108,4 +108,5 @@ I abandoned the campsite and hit the highway.
 
 
 
-Sometimes, late at night, I think I hear those claws scraping outside my window. I don’t know if it’s still following me. And honestly… I’m not sure I want to find out. Some things from that night are better left alone.
+Sometimes, late at night, I think I hear those claws scraping outside my window. I don’t know if it’s still following me. And honestly… I’m not sure I want to find out. Some Things from that night are better left alone.
+

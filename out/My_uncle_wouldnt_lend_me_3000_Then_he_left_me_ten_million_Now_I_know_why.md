@@ -111,3 +111,7 @@ And the last is from my mom, 6:29 AM:
 It's hard to text with broken fingers.
 
 *sorry mom. it's not mine to lend.*
+
+&nbsp;
+
+[X](https://www.reddit.com/r/MotelTeeth/)

@@ -99,3 +99,5 @@ I'm still on the porch. The light's on. Hand in it. I'm watching the dark betwee
 He waves first.
 
 Wave back no matter how close he's standing.
+
+[Part 2 😉](https://www.reddit.com/r/nosleep/s/vGecQEf2Uy)

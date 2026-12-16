@@ -6,7 +6,7 @@ The second rule was that you never cry under an open sky, because the ones up th
 
 I asked her once who the ones up there were. She said, "The grandmothers," and turned her telenovela back up. 
 
-In the summer of 2018 I was twenty-four and a first-year PhD student in astrophysics at the University of Arizona. I study eclipsing binaries, pairs of stars that orbit each other edge-on to us, so that every so often one slides in front of the other and blocks its light. You learn the most about them in the moment one of them disappears.
+In the summer of 2018 I was twenty-three and a first-year PhD student in astrophysics at the University of Arizona. I study eclipsing binaries, pairs of stars that orbit each other edge-on to us, so that every so often one slides in front of the other and blocks its light. You learn the most about them in the moment one of them disappears.
 
 I met Luuk at *Cool Stars*, a conference in Boston where solar physicists and stellar astronomers get together every two years to argue about magnetic fields. I'm five-eleven before the boots. I was in black, because I'm always in black: black lace, black lipstick, black nails, platform boots with thirty-two eyelets each. My hair is black too, and it goes to my waist, because my grandmother never let anyone cut it.
 
@@ -152,7 +152,7 @@ Back at his apartment, he fell asleep in his tailcoat. His laptop was synced to 
 
 In his photos, under People, there was a face he'd named Zonnetje, with a little sun emoji. It's Dutch for little sun. My face was in there too, under "Add Name." He'd had four years.
 
-The Sun, for the record, is just a star that happens to be close.
+The Sun, for the record, is just a star that happens to be nearby.
 
 Her name, according to his department's website, was Giulia. She was a postdoc there, and the first time I saw her face, I thought someone had made a copy of me and left it in the Netherlands. She was almost as tall as me. Same dark eyes, same black lipstick. Her hair was dyed black and cut to her chin, and looking at her was like catching my own reflection in a dark window when I wasn't expecting it.
 
