@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/aeyg3vJQL7)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/SYBXBBAjFt)
+[Previously](https://www.reddit.com/r/nosleep/s/aeyg3vJQL7)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/SYBXBBAjFt)| [Next](https://www.reddit.com/r/nosleep/s/zp9kBrX66g)
 
 I used to wonder how the poor bastard on the rooftop was getting on whenever it rained. We'd had a couple of days of awful weather since I'd gone to see Mercer, and on my next visit I found that some of the leaves which had blown across the roof had stuck to his back. There was one caught between two of his fingers. I was tempted to take it off for him, although the last time I'd knelt beside him he'd made it abundantly clear what he thought of my help.
 

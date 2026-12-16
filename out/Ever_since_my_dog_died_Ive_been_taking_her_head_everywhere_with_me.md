@@ -1,80 +1,81 @@
-Before the accident, Nouki and I were inseparable. She was the sweetest, smartest dog I'd ever known. I'd never felt that kind of bond with anyone else, not even my wife. That golden Labrador wasn't just a pet—she was a part of me.  
-And then, one night, some reckless asshole behind the wheel took her from me.  
-I saw the whole thing. It was the middle of the night, and I was standing on the curb, holding her leash while she did her business in the gutter.  
-It all happened so fast I couldn't even react. I heard the roar of an engine, and before I could turn around, the car was right on top of her, sweeping her away like she weighed nothing.  
-There was a wet tearing sound, a sickening squelch that turned my stomach, and then the car vanished as quickly as it had appeared.  
-When I looked down, Nouki's head was still dangling from the leash, her collar somehow still in place, while her mangled body was lying in the road a few yards away.  
-For a second, I thought I was going to collapse onto the snow-covered pavement. Instead, I gently unclipped the leash from her collar and cradled her still-warm head in my arms like a newborn baby.  
-Right then, I knew her soul hadn't died. She was still there, alive behind those big yellow eyes staring up at me in the dark.  
-When I got home, Margaret found me sitting in the hallway, my clothes soaked in blood. She rushed over, convinced I'd been hit by a car. Then she saw what I was holding, and she burst into tears.  
-She helped me undress, ran me a hot bath, and spent the rest of the night sitting beside me on the couch, holding my hand.  
-The following morning, after she'd gone back to retrieve the rest of Nouki's body from the road, she suggested burying her in the backyard, beneath the cherry tree where she loved to take her naps. She even wanted to order a little wooden plaque engraved with her name and the dates of her birth and death.  
-I thought that was pretty insensitive of her.  
-How could she be in such a hurry to get rid of her?  
-Ever since that day, I've never gone anywhere without Nouki's head. I had it stuffed, of course, because it was starting to smell pretty bad. A friend of my wife's cousin did the job—he does taxidermy on the side.  
-He found my request pretty unusual, but when he saw how determined I was, he realized I wasn't going to back down. Besides, I think he's got a thing for Margaret. He couldn't stop looking at her the whole time I was trying to convince him.  
-Poor man. If only he knew her the way I do!  
-The taxidermist did a wonderful job, though. She's still got that same mischievous look in her eyes, that soft golden fur, and that slightly open mouth, like she's about to let out a little bark.  
-That's my Nouki, all right.  
-So I take her everywhere.  
-At work, I settle her on a little blanket beside my computer. My coworkers haven't been coming over to ask me questions nearly as often lately. Fine by me. It's a nice break.  
-Speaking of which, my boss called me into his office last week. He told me he understood what I was going through, that some of my coworkers were worried about me, and that perhaps I should take a few days off.  
-Of course, I said yes. Nouki and I will get to spend more time together.  
-On public transit, Nouki is always on her best behavior, and people respect her silence by keeping their distance.  
-Restaurants are a different story, though.  
-Last Sunday, a waiter refused to bring her a bowl of water. He claimed her presence was making the other customers uncomfortable.  
-I pointed out that Nouki was probably the best-behaved customer in his entire restaurant. She didn't bark, didn't beg for food, and wasn't even likely to make a mess on the hardwood floor.  
-He wouldn't listen.  
-Margaret paid the bill before we'd even finished our meals. Once we were in the car, she burst into tears. She told me she didn't know how to help me anymore, that she felt like she was losing her husband.  
-“Come on, Margaret, what are you talking about?” I said, squeezing her hand firmly. “Don't say things like that in front of Nouki. You'll scare her!”  
-She cried even harder, like a spoiled child. Her ridiculous tantrums are really starting to get on my nerves.  
-At night, Nouki sleeps at the foot of our bed, where she used to sleep when she was alive. Margaret won't let me bring her under the covers with us.  
-How selfish of her!  
-Sometimes, in the middle of the night, I feel Nouki licking my toes. Other times, I hear her whimpering, just like she used to when she had nightmares. So I quietly get up without waking Margaret (not that I care how well she sleeps, but she'd probably ask me what the hell I was doing, and I don't feel like explaining myself). I cradle Nouki's head in my arms, stroke her, and tell her what a good girl she is.  
-Then I go back to bed and sleep like a baby.  
-Last night, it was Margaret who woke me up. She was screaming like a banshee, accusing me of biting her.  
-“I bit you?” I mumbled. “What the hell are you talking about? I was asleep!”  
-“Oh, yeah? Then what's this?”  
-She turned on the light and stuck her foot out. There was a bright red bite mark on her ankle.  
-I raised my eyebrows.  
-“I didn't bite you. Nouki did! You must've kicked her when you rolled over, and she defended herself. That's perfectly natural. You've never really liked her anyway, have you? Dogs can sense these things, you know.”  
-She stared at me, her eyes wide, like I'd completely lost my mind.  
-“Are you seriously telling me that your dead dog's stuffed head bit me?”  
-“Why are you getting so worked up?”  
-“Just look at my ankle, Edgar! Look at the shape of the teeth marks!”  
-I leaned forward to get a better look.  
-“What about the teeth marks? They don't look anything like mine. Look!”  
-I grabbed her ankle and opened my mouth wide to show her that my teeth didn't match the bite at all. But she yanked her foot away like she was being attacked by a rabid animal.  
-“Don't touch me, you sick freak!”  
-As she backed away, her heel struck Nouki's head, sending it rolling across the floor like a soccer ball until it hit the wall.  
-“NOUKI!” I screamed, rushing toward her.  
-I gently picked her up and made sure she wasn't hurt. Stroking her fur and giving her little kisses, I told her Mommy didn't mean to kick her.  
-When I turned around, Margaret was sitting on the edge of the bed.  
-She was trembling.  
-“I'm scared of you, Edgar.”  
-I sighed.  
-“Oh, come on…”  
-“No, listen to me. Ever since the accident, I've tried to understand you. I've tried to help you. I even talked to the taxidermist to find out if he'd ever seen anyone else react this way after losing a pet. But I don't know what to do anymore. I'm exhausted, Edgar. I can't even sleep when you're lying next to me.”  
-She buried her face in her hands.  
-“I'm begging you. Please get some help.”  
-“Help? From whom?”  
-“I don't fucking know! Go see a therapist, a priest, or even a fucking life coach, but until you get your shit together, I want you to sleep on the couch. And take that goddamn head with you.”  
-I couldn't believe what she'd just said. I covered Nouki's ears, and the two of us left the bedroom with our tails between our legs. No pun intended.  
-I unfolded the sofa bed in the living room and slipped beneath the sheets, Nouki's head nestled in my arms. I stroked her for a long time, and just as I was beginning to drift off, I felt her warm breath against my chest.  
-Then she started panting, which is a sign of stress.  
-“Don't worry, Nouki,” I told her. “Daddy loves you. Mommy's very mean, but you're nothing like her. You have a good heart. You're sweeter than she is, kinder than she is, and… more faithful, too!”  
-I know Margaret is cheating on me. Whenever she comes home late after a supposedly long day at the office, her clothes are covered in hair.  
-Animal hair.  
-She's fucking the taxidermist.  
-Bad Mommy. Very bad Mommy…  
-When I woke up this morning, Nouki was no longer under the covers.  
-I jumped out of bed in a panic, calling her name and searching every room in the house until I reached the bedroom.  
-There, I found Margaret lying dead in bed, her eyes open and glazed over, her throat torn apart as though she'd been mauled by a wild animal, the sheets soaked in blood.  
-At the foot of the bed, Nouki's head was facing me. She stared at me through her artificial eyes, with the look of a loyal, obedient dog waiting for her master's approval.  
-If she still had a tail, I'm sure she would've been wagging it.  
-I can't blame her, not after what Margaret said to us last night. She didn't believe Nouki was still alive. She thought I was making it all up. That's what she got for not believing me.  
-I'm posting this from the living room because I honestly don't know what to do next. I need to clean up the bedroom before Margaret's mother comes over later (I really don't feel like dealing with my mother-in-law first thing in the morning), but every time I try to go back into the bedroom, Nouki starts growling at me.  
-She's never done that before.  
-I'm starting to think she's finally snapped. What if she turns on me next?  
-I'm too scared to go back in there.  
-What a mess.
+Avant l'accident, Nouki et moi étions inséparables. C'était la chienne la plus douce et la plus intelligente que j'aie jamais connue. Je n'avais jamais ressenti un tel lien avec quiconque d'autre, même pas avec ma femme. Ce Labrador doré n'était pas qu'un animal de compagnie—elle faisait partie de moi.  
+Et puis, une nuit, un abruti imprudent au volant me l'a enlevée.  
+J'ai tout vu. C'était au beau milieu de la nuit, et j'étais debout sur le trottoir, tenant sa laisse pendant qu'elle faisait ses besoins dans le caniveau.  
+Tout s'est passé si vite que je n'ai même pas pu réagir. J'ai entendu le rugissement d'un moteur, et avant que je ne puisse me retourner, la voiture était juste au-dessus d'elle, l'emportant comme si elle ne pesait rien.  
+Il y a eu un bruit de déchirement, un bruit dégoûtant qui m'a retourné l'estomac, et puis la voiture a disparu aussi vite qu'elle était venue.  
+Quand j'ai regardé en bas, la tête de Nouki pendait encore de la laisse, son collier d'une manière ou d'une autre toujours en place, tandis que son corps mutilé était allongé sur la route à quelques mètres de là.  
+Une seconde, j'ai pensé que j'allais m'effondrer sur le pavement recouvert de neige. Au lieu de ça, je lui ai doucement détaché la laisse de son collier et j'ai bercé sa tête encore chaude dans mes bras comme un nouveau-né.  
+À ce moment-là, j'ai su que son âme n'était pas morte. Elle était encore là, vivante derrière ses grands yeux jaunes qui me regardaient dans le noir.  
+Quand je suis rentré chez moi, Margaret m'a trouvé assis dans le couloir, mes vêtements trempés de sang. Elle s'est précipitée, convaincue que j'avais été renversé par une voiture. Puis elle a vu ce que je tenais, et elle s'est mis à pleurer.  
+Elle m'a aidé à me déshabiller, m'a préparé un bain chaud, et a passé le reste de la nuit assise à mes côtés sur le canapé, me tenant la main.  
+Le lendemain matin, après être revenue pour récupérer le reste du corps de Nouki sur la route, elle a suggéré de l'enterrer dans le jardin, sous le cerisier où elle adorait faire ses siestes. Elle voulait même commander une petite plaque en bois gravée avec son nom et les dates de sa naissance et de sa mort.  
+J'ai trouvé ça plutôt insensible de sa part.  
+Comment pouvait-elle être si pressée de se débarrasser d'elle ?  
+Depuis ce jour, je ne suis jamais allé nulle part sans la tête de Nouki. Je l'ai fait empailler, bien sûr, parce qu'elle commençait à sentir mauvais. Un ami du cousin de ma femme a fait le travail—il fait de la taxidermie à ses heures perdues.  
+Il a trouvé ma demande assez inhabituelle, mais quand il a vu à quel point j'étais déterminé, il a réalisé que je n'allais pas reculer. De plus, je pense qu'il a un faible pour Margaret. Il n'arrêtait pas de la regarder pendant que j'essayais de le convaincre.  
+Pauvre homme. S'il savait à quel point je la connais !  
+Le taxidermiste a fait un travail merveilleux, pourtant. Elle a toujours ce même regard espiègle dans les yeux, ce doux pelage doré, et cette bouche légèrement ouverte, comme si elle allait laisser échapper un petit aboiement.  
+C'est bien ma Nouki.  
+Alors je l'emmène partout.  
+Au travail, je la pose sur une petite couverture à côté de mon ordinateur. Mes collègues ne viennent plus me poser des questions aussi souvent ces derniers temps. Ça me va. C'est une belle pause.  
+À propos, mon patron m'a convoqué dans son bureau la semaine dernière. Il m'a dit qu'il comprenait ce que je traversais, que certains de mes collègues s'inquiétaient pour moi, et qu'il serait peut-être bien que je prenne quelques jours de congé.  
+Bien sûr, j'ai dit oui. Nouki et moi allons passer plus de temps ensemble.  
+Dans les transports en commun, Nouki se comporte toujours bien, et les gens respectent son silence en gardant leurs distances.  
+Les restaurants, en revanche, c'est une autre histoire.  
+Dimanche dernier, un serveur a refusé de lui apporter un bol d'eau. Il a dit que sa présence mettait les autres clients mal à l'aise.  
+Je lui ai fait remarquer que Nouki était probablement la cliente la mieux élevée de tout son restaurant. Elle n'aboyait pas, ne quémandait pas de la nourriture, et il était même peu probable qu'elle fasse des dégâts sur le parquet.  
+Il n'a pas voulu écouter.  
+Margaret a payé l'addition avant même que nous ayons terminé nos repas. Une fois dans la voiture, elle s'est mise à pleurer. Elle m'a dit qu'elle ne savait plus comment m'aider, qu'elle avait l'impression de perdre son mari.  
+"Allez, Margaret, de quoi parles-tu ?" dis-je, lui serrant la main fermement. "Ne dis pas des choses comme ça devant Nouki. Tu vas l'effrayer !"  
+Elle a pleuré encore plus fort, comme un enfant gâté. Ses caprices ridicules commencent vraiment à me taper sur les nerfs.  
+La nuit, Nouki dort au pied de notre lit, là où elle avait l'habitude de dormir quand elle était vivante. Margaret ne veut pas que je l'amène sous les couvertures avec nous.  
+Comme c'est égoïste de sa part !  
+Parfois, au milieu de la nuit, je sens Nouki lécher mes orteils. D'autres fois, je l'entends gémir, comme elle le faisait quand elle avait des cauchemars. Donc je me lève doucement sans réveiller Margaret (pas que ça me préoccupe qu'elle dorme bien, mais elle me demanderait probablement ce que je faisais, et je n'ai pas envie de m'expliquer). Je berce la tête de Nouki dans mes bras, je la caresse et je lui dis quelle bonne fille elle est.  
+Puis je retourne au lit et dors comme un bébé.  
+La nuit dernière, c'était Margaret qui m'a réveillé. Elle hurlait comme une furie, m'accusant de l'avoir mordu.  
+"Je t'ai mordu ?" balbutiai-je. "De quoi tu parles ? Je dormais !"  
+"Oh, oui ? Alors qu'est-ce que c'est ?"  
+Elle a allumé la lumière et a tendu son pied. Il y avait une marque de morsure rouge vif sur sa cheville.  
+J'ai levé les sourcils.  
+"Je ne t'ai pas mordu. C'est Nouki qui l'a fait ! Tu as dû la frapper quand tu t'es retournée, et elle s'est défendue. C'est parfaitement naturel. Tu n'as jamais vraiment aimé elle de toute façon, n'est-ce pas ? Les chiens peuvent sentir ces choses, tu sais."  
+Elle me dévisageait, les yeux écarquillés, comme si j'étais complètement devenu fou.  
+"Tu es sérieux en me disant que la tête empaillée de ton chien mort m'a mordu ?"  
+"Pourquoi tu t'énerves comme ça ?"  
+"Regarde juste ma cheville, Edgar ! Regarde la forme des marques de dents !"  
+Je me suis penché en avant pour mieux voir.  
+"Qu'est-ce qu'il y a avec les marques de dents ? Elles ne ressemblent à rien de ce que je fais. Regarde !"  
+J'ai attrapé sa cheville et ouvert ma bouche largement pour lui montrer que mes dents ne correspondaient pas du tout à la morsure. Mais elle a retiré son pied comme si elle était attaquée par un animal enragé.  
+"Ne me touche pas, espèce de malade !"  
+Alors qu'elle reculait, son talon a frappé la tête de Nouki, l'envoyant rouler sur le sol comme un ballon de foot jusqu'à ce qu'elle frappe le mur.  
+"NOUKI !" criai-je, courant vers elle.  
+Je l'ai doucement ramassée et m'assurai qu'elle n'était pas blessée. En caressant son pelage et en lui donnant de petits baisers, je lui ai dit que Maman ne voulait pas la frapper.  
+Quand je me suis retourné, Margaret était assise au bord du lit.  
+Elle tremblait.  
+"J'ai peur de toi, Edgar."  
+Je soupirai.  
+"Oh, allez..."  
+"Non, écoute-moi. Depuis l'accident, j'ai essayé de te comprendre. J'ai essayé de t'aider. J'ai même parlé au taxidermiste pour savoir s'il avait déjà vu quelqu'un d'autre réagir de cette façon après avoir perdu un animal de compagnie. Mais je ne sais plus quoi faire. Je suis épuisée, Edgar. Je ne peux même pas dormir quand tu es à côté de moi."  
+Elle a enfoui son visage dans ses mains.  
+"Je t'implore. S'il te plaît, va chercher de l'aide."  
+"De l'aide ? De qui ?"  
+"Je ne sais foutrement pas ! Va voir un thérapeute, un prêtre, ou même un coach de vie, mais tant que tu n'as pas mis de l'ordre dans ta vie, je veux que tu dormes sur le canapé. Et prends cette putain de tête avec toi."  
+Je ne pouvais pas croire ce qu'elle venait de dire. J'ai couvert les oreilles de Nouki, et nous avons quitté la chambre avec la queue entre les jambes. Pas de jeu de mots.  
+J'ai déplié le canapé-lit dans le salon et me suis glissé sous les draps, la tête de Nouki blottie dans mes bras. Je l'ai caressée longtemps, et juste au moment où je commençais à m'endormir, j'ai senti son souffle chaud contre ma poitrine.  
+Puis elle a commencé à haleter, ce qui est un signe de stress.  
+"Ne t'inquiète pas, Nouki," lui ai-je dit. "Papa t'aime. Maman est très méchante, mais tu n'es rien comme elle. Tu as un bon cœur. Tu es plus douce qu'elle, plus gentille qu'elle, et... plus fidèle aussi !"  
+Je sais que Margaret me trompe. Chaque fois qu'elle rentre tard après une soi-disant longue journée au bureau, ses vêtements sont couverts de poils.  
+Des poils d'animaux.  
+Elle couche avec le taxidermiste.  
+Mauvaise Maman. Très mauvaise Maman...  
+Quand je me suis réveillé ce matin, Nouki n'était plus sous les couvertures.  
+J'ai sauté du lit en panique, en appelant son nom et en fouillant chaque pièce de la maison jusqu'à atteindre la chambre.  
+Là, j'ai trouvé Margaret allongée morte dans le lit, les yeux ouverts et vitreux, la gorge déchiquetée comme si elle avait été attaquée par un animal sauvage, les draps trempés de sang.  
+Au pied du lit, la tête de Nouki était tournée vers moi. Elle me regardait à travers ses yeux artificiels, avec le regard d'un chien loyal et obéissant attendant l'approbation de son maître.  
+Si elle avait encore une queue, je suis sûr qu'elle l'aurait remuée.  
+Je ne peux pas lui en vouloir, pas après ce que Margaret nous a dit la nuit dernière. Elle ne croyait pas que Nouki était encore vivante. Elle pensait que j'inventais tout. C'est ce qu'elle a eu pour ne pas me croire.  
+Je poste ceci depuis le salon parce que je ne sais honnêtement pas quoi faire ensuite. Je dois nettoyer la chambre avant que la mère de Margaret vienne plus tard (je n'ai vraiment pas envie d'affronter ma belle-mère dès le matin), mais chaque fois que j'essaie de retourner dans la chambre, Nouki commence à grogner après moi.  
+Elle ne l'a jamais fait auparavant.  
+Je commence à penser qu'elle a finalement pété les plombs. Et si elle se retournait contre moi ensuite ?  
+J'ai trop peur de retourner là-dedans.  
+Quel bordel.   
+[Part 2](https://www.reddit.com/r/nosleep/s/6kZLoFmyfE)
