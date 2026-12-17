@@ -168,4 +168,4 @@ While out for groceries, I decided to walk down old Main Street, something I did
 
 While on this stroll, I saw an old truck roll slowly up the street, its driver looking directly at me. It was a familiar model, a throwback to a different time. Its body was old and rusted, with familiar dents in the front and side. I froze. My heart began to race, my body tensing.
 
-The driver was Chris. He simply waved his hand and kept driving.
+The driver was Chris. He simply waved his hand and kept driving, stopping for a young man holding out his thumb up the road.

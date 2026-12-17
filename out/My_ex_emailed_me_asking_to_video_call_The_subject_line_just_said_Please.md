@@ -220,7 +220,7 @@ Those were my words. I had only ever said them in bed.
 
 My grandmother always told me the ones up there can hear you. She never said they only listened when you cried.
 
-She waited. I don't know what my face did. Whatever it was, she nodded.
+She waited. I was so scared I couldn't feel my face. I don't know what it did. Whatever it was, she nodded.
 
 Luuk started screaming my name, and he got as far as "Estre" when her hand came down over his mouth. Softly. The way mine used to.
 
@@ -248,6 +248,8 @@ His sister messaged me a lot that year. She said he lay there until the sky star
 
 I still observe at Kitt Peak a few nights a month. On the clearest nights, when the dome is open and the wind dies down, I can hear it coming in through the slit. It's very faint and very far up. A man's voice, saying the first half of my name over and over, like he's still trying to finish it.
 
+When that happens, I close the dome and write "clouds" in the log. Then I sit in the control room and wait for the sun to come up.
+
 Last year he took a postdoc at the National Astronomical Observatory of Japan, in Mitaka, on the west side of Tokyo, working on data from a solar satellite called Hinode. Hinode means sunrise. He works nights. His colleagues think he's shy.
 
 Three weeks ago he emailed me asking to Zoom. The subject line was "Please." He said he'd type.
@@ -267,6 +269,8 @@ His skin was thin as rice paper and lit from inside, the way their bones had bee
 Something pressed out against the inside of his stomach, long and thin, like a finger testing the wall of a tent.
 
 He sat back down and opened his mouth like he was going to try my name again. A black moth crawled out between his lips. Under the wind sound, very faintly, through my laptop speakers, I could hear chewing.
+
+I had both hands pressed over my own mouth.
 
 He looked into the camera and tapped twice on the desk.
 
