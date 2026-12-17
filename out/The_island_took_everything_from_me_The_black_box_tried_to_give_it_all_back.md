@@ -704,7 +704,7 @@ I know I have to check. 
 
 I have to see if I bleed black. 
 
-I don’t know they did this to me. To us. 
+I don’t know why they did this to me. To us. 
 
 But I can’t bear the thought 
 
