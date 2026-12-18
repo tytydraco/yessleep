@@ -522,3 +522,5 @@ I took the carrot and hid it under my pillow before my next shift.
 I replied somewhat angrily. “I have been waiting for you to tell me your plans for God knows how long. It can wait until I wake up.”
 
 “It can’t!” He frantically whispered into my ear. The rest of his plan. It was brilliant, dangerous, and if it worked, spectacular.
+
+([Link to The Final Chapter](https://www.reddit.com/r/nosleep/s/HwsqJhz7HA))

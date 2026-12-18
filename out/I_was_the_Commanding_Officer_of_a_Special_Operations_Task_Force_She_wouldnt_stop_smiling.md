@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/UXZap8LWi4)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/SwF52cRDqb)
+[Previously](https://www.reddit.com/r/nosleep/s/UXZap8LWi4)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/SwF52cRDqb)| [Next](https://www.reddit.com/r/nosleep/s/AeZDn4jGFP)
 
 I'd been informed by headquarters that one of their Lieutenant Colonels would be coming down to see how we were getting on with training. I'd had similar visits at my previous unit and, for the most part, they'd been useful. There were things that were a lot easier to get sorted out if the bloke approving the expenditure had actually been down to see what you needed the money for. I didn't know how much the Lieutenant Colonel in question knew about the Task Force, though. I'd asked Patty if he'd ever been down here before.
 
