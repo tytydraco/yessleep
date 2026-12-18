@@ -2,8 +2,6 @@
 
 [\[Part 2\]](https://www.reddit.com/r/nosleep/comments/1yc2xb8/there_are_headlights_on_at_the_corner_of_shadow/)
 
-
-
 It’s Wednesday where I am, the leaves have just started to change and my yard is already flooded with oranges and crisp browns. I’ve locked myself in my office for the day, my wife has gone out with her mother and I have the house to myself. It’s been a bit of time since I’ve come back to writing but if I’m being honest, I simply haven’t felt any pull or draw to do so.
 
 Some of you may remember that my ramblings were interrupted by a sudden phone call. I’m not quite sure why I even bothered to mention it, perhaps subconsciously I was fearful of who was on the other end and simply wanted to let the world know what had happened in case I was never heard from again. Or, as my wife called it, I had experienced a Freudian Slip of some sorts and had revealed something unwittingly. 
@@ -219,7 +217,7 @@ We were told to wait in a small room and I watched as the older man wept over th
 
 The man looked up and I was sure he was trying to decide how much to tell us. He sighed and lowered himself into a chair, leaning forward with his hands folded. His gray and thinning hair combed over his shiny scalp and with our new close proximity I could count the lines on his face like rings in a tree. Tired brown eyes inspected our expressions and I shrunk under his watchful gaze, wary of what he might uncover.
 
-“Thankfully you boys got him here just in time, any more blood loss and he might have been in trouble. For now though, he’s stable.” A collective sigh of relief escaped us, but it was short lived. 
+“Thankfully you boys got him here just in time, any more blood loss and he might have been in trouble. For now though, he’s stable.” A collective sigh of relief escaped us, but it was short lived.
 
 “However, he did extensive damage to his mouth and tongue and is going to need extensive surgery. There’s going to be quite a bit of scarring and perhaps even some form of speech impediment. Your friend is going to look different and sound different and he’ll need your support to make sure he can get better and live a life without shame. Do you think you can do that?”
 
@@ -267,6 +265,9 @@ Over and over he screamed, I leapt to my feet and snagged the red button, pressi
 I’m not sure for how long I ran, or how I was even able to get out of the hospital. Voices chased after me, calling my name, but I could only focus on what was in front of me. The sterile walls turned into the warm summer evening and I charged ahead without thinking. The trees to my sides were blurs, the only thing I could focus on was the pavement beneath my shoes as I made sure not to trip. No matter how hard I tried however I could not outrun my own body and as my vision began to blur I was forced to slow down. 
 
 My hands dug into my legs, grabbing clumps of malleable flesh and squeezing hard enough to bruise. I took great gasping inhales, doing all I could to calm myself before I took stock of my surroundings. A sign post greeted me, the corner of Shadow and Evergreen, I had somehow made it all the way home without realizing. I stared at the names and they stared back unblinkingly.  
-And then, I cried. I cried for my friend who would never be the same, I cried for my helplessness and inability to do anything. I cried for his father who was surely on the streets, vengeance in his heart and most of all I cried for myself. For the foolish little boy that Chris had saved, the one too afraid to speak up and do something. Who had watched him walk into the mouth of darkness and had run the opposite direction. I cried so hard and so profoundly that I collapsed to my knees, grasping at the air as though someone might take my hand.  
-But there was nothing.
 
+
+And then, I cried. I cried for my friend who would never be the same, I cried for my helplessness and inability to do anything. I cried for his father who was surely on the streets, vengeance in his heart and most of all I cried for myself. For the foolish little boy that Chris had saved, the one too afraid to speak up and do something. Who had watched him walk into the mouth of darkness and had run the opposite direction. I cried so hard and so profoundly that I collapsed to my knees, grasping at the air as though someone might take my hand.  
+
+
+But there was nothing.
