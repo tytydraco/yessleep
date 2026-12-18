@@ -1,91 +1,37 @@
-Washington state greeted me with gray skies and a biting chill that crept through my uniform no matter how many layers I wore. My first duty station: a naval base tucked deep into the trees near Puget Sound. It was remote. Quiet. Important.
+This happened a few years ago, during the COVID restrictions. I'm a man, and I lived alone in a third-floor apartment. For the most part, I'd never had any particular reason to feel unsafe in my own home. My apartment was always cozy, a little sanctuary offering protection from the outside world. Nothing could touch me once I stepped inside and closed the door. Right?
 
-Our job was to guard the submarines. Not just any subs—nuclear ones. The kind that could end the world a few times over if given the chance. That reality weighed on me, but we didn’t talk about it. We just patrolled.
+It was December 30th. I was in the kitchen, doing some cleaning in preparation for New Year's Eve, when I suddenly had that uncomfortable feeling that someone was watching me. You know the feeling.
 
-The base was massive, but one place stood out above the rest: the pier.
+My kitchen has a door leading to an open balcony, which was open at the time to let some fresh air in. I glanced outside, towards the street, and noticed a man standing on the pedestrian crossing in front of my building. Completely motionless. He was wearing a mask, as most people still did at the time. Nothing particularly unusual about that. What was unusual was that he was looking directly at me.
 
-A steel giant that jutted out into the bay, bristling with cranes, lights, and mooring gear. It was a vital artery of the base. But something about it always felt wrong, especially when night fell. Like it was watching us
+I live on the third floor, so it wasn't as though we were standing face to face. Nevertheless, there was something unmistakable about his gaze. He wasn't just looking in the general direction of the building. He was looking at me. A car honked at him as it approached the crossing, but he didn't move. He just stood there, staring upwards. The car drove around him, and he continued staring at me.
 
-At first, the pier seemed like any other part of the base—just more concrete, more noise. During the day, it was chaos. Civilian contractors bustled around in hard hats and reflective vests. Forklifts beeped as they carted supplies. Sparks flew from welders. Boats groaned as they were loaded and unloaded. There was a rhythm to it all, a predictable hum.
+I found it strange, but I found it even stranger to keep making eye contact with a complete stranger from my kitchen. I took a few steps back and went to get some clothes from the washing machine. I probably spent another ten minutes doing chores around the apartment before curiosity got the better of me. It was like an itch in my brain. Was he still there?
 
-But once the sun dipped below the horizon, everything changed.
+I cautiously approached the balcony door to check. He wasn't. Oh, dear God, I thought. I'm so stupid. I remember feeling relieved and telling myself that I simply read too much horror and that my mind was making up scenarios. I walked towards the balcony door to close it, and my heart just stopped.
 
-The workers vanished like they were never there. The machinery fell silent. And the only sound left was the distant lapping of water against the pilings. The lights overhead buzzed faintly, barely strong enough to push back the thick fog that rolled in from the bay.
+The man was still there, but he had crossed the road. He was now standing near the corner, his head tilted upwards, looking directly at me once again. I immediately shut the balcony door and stepped back.
 
-That’s when the pier revealed its true self.
+At this point, I was getting genuinely uncomfortable. I needed to do some shopping for New Year's Eve, but I couldn't stop thinking about the possibility of running into this man. There was something about him that reminded me of those uncanny valley figures that look almost human, but not quite. I was absolutely certain that, behind the mask, his face was split from ear to ear in an unnatural smile. I tried to distract myself with more household chores, but my thoughts kept drifting back to him.
 
-I hated drawing night duty out there. The silence wasn’t peaceful—it was oppressive. It pressed in on you, made your heart beat louder, your senses sharper. You’d catch yourself turning around suddenly, sure you’d heard footsteps or whispers. But there was never anyone there.
+Some twenty minutes later, I decided to check once again. This time, I thought it wiser to look from my bedroom window instead. I slowly pulled the curtain aside and looked down. He was still there. Only now, he had moved further up the street and was standing directly across from my bedroom window.
 
+I can't describe how unsettling that was. I was in my own supposedly safe home, on the third floor, and this stranger seemed to have followed me from one window to another. Perhaps there was an innocent explanation. Maybe he was waiting for someone, or simply standing around. But at the same time, who the hell just stands in the middle of the street, staring up at someone's windows?
 
+No matter how hard I tried to calm myself down, deep down I knew he was watching me. I pulled the curtains shut and decided not to look outside again for a while.
 
-I’d only been at the base a few weeks when they brought it up. We were sitting in the back of a Humvee, killing time between shifts. The team leader leaned in with a grin.
+Several hours passed. It got dark, and I eventually gathered enough courage to check the street one last time. This time, he wasn't there.
 
-“You heard about the tunnels under the pier?”
+I don't know why, but his absence was somehow even more terrifying. I still needed to go shopping, but I abandoned the idea and decided to stay home. The man could be out there, somewhere in the dark, waiting. I imagined myself walking down the street, only to hear hurried footsteps behind me. And when I'd finally turn around, he'd be standing there, much closer than before, his eyes fixed on mine.
 
-I shook my head.
+Later that night, at around 3 AM, I woke up suddenly. I was certain someone was trying my front door. I got out of bed and walked towards the hallway. I didn't turn on any lights (I always complain when people in horror movies don't turn on those damn lights), and in the darkness of my hallway, I could see light coming through the peephole from the communal corridor. The corridor light was activated by a motion sensor, so someone must have been out there.
 
-He exchanged a look with the other guy—Corporal Reyes. “It’s tradition. Every new guy goes down there and writes his name on the wall. Right of passage.”
+I slowly approached the door and looked through the peephole. There was nobody there. The light eventually went out, and I jumped back, half-expecting it to switch on again and reveal something staring straight back at me.
 
-I didn’t ask questions. You don’t when you’re the new guy. You just nod and play along.
+I went to the kitchen and grabbed the biggest knife I had. I looked through the peephole once again. It was still dark outside. I unlocked the door and opened it cautiously. The light came on again, illuminating an empty corridor. Nothing. No footsteps, no sign of anyone.
 
-That night, around 0200, we parked the Humvee near the far edge of the pier—where the concrete cracked and weeds pushed through the seams. The others moved with practiced ease, brushing aside an old tarp covering a rusted manhole cover.
+I went back inside, locked the door and put the knife under my pillow. That's how I spent the rest of the night, with a knife within arm's reach.
 
-Reyes grabbed a crowbar and popped it open with a grunt. Cold air whooshed up from the dark.
+For the following days, I tried to come up with logical explanations for what had happened, but no matter how hard I tried, I couldn't forget the feeling I had when our eyes met. For a couple of weeks, I dreaded going outside. Whenever I had to leave the apartment, especially at night, I made sure to carry something sharp in my pocket.
 
-“Ready?” he asked, handing me a flashlight and a Sharpie.
-
-Not really. But I nodded anyway.
-
-The ladder groaned under our weight as we climbed down, one by one, into the narrow shaft. The air grew colder with every rung. Damp. Heavy. It smelled like rust and rot, oil and old seawater.
-
-The tunnel at the bottom was barely tall enough to stand in. Pipes ran along the ceiling, dripping occasionally. Stray wires dangled in places, and a series of yellowed bulbs lined the corridor—most of them dead, a few barely flickering.
-
-Our footsteps echoed far too loud. Water puddled underfoot. The deeper we went, the less I could hear from above. The surface world seemed to vanish, replaced by this buried underworld of concrete and silence.
-
-Finally, we reached a section where the tunnel opened slightly—a wall ahead covered in layers of names. Dozens of them. Some scratched in with knives, others written with markers, faded by time and water.
-
-The guys laughed and pointed out old buddies’ names. I crouched near an empty corner of the wall and uncapped my marker.
-
-That’s when I saw him.
-
-
-A figure stood at the far end of the tunnel.
-
-Half in shadow. Still. Watching.
-
-He wore a reflective vest and a hard hat. A civilian worker, it seemed. But something felt off. His clothes looked wrong—too clean. Too still. Like they weren’t affected by the cold draft that was brushing against my own skin.
-
-I stared at him for what felt like a full minute. He didn’t move. Didn’t speak. Just stood there, motionless, like a statue.
-
-“Do you guys see that?” I whispered.
-
-The laughter stopped. I turned and saw that my seniors were still facing the wall, oblivious.
-
-When I looked back, he was gone.
-
-I blinked. Scanned the darkness. Nothing. Just a stretch of tunnel and the flicker of a dying light.
-
-I scribbled my name quickly, heart hammering in my chest, and followed the others back toward the ladder.
-
-
-Back in the vehicle, I couldn’t stop thinking about it.
-
-The silence. The way he just stood there. 
-
-I waited until we were driving off before I asked. “Hey… I thought nobody was allowed in the tunnels?”
-
-Reyes gave me a confused look. “They’re sealed off. Only way in is that manhole.”
-
-I hesitated. “Then… who was the guy watching us?”
-
-He didn’t answer. The team leader turned in his seat slowly. His expression was blank, pale.
-
-“You saw him too?” he asked quietly.
-
-I nodded.
-
-The Humvee was dead silent for the rest of the ride.
-
-Later, I heard rumors. About a civilian who fell during construction. Crushed by a pipe. Another who drowned when the pump system failed. Nothing official. Nothing confirmed. But people talked—quietly, always at night.
-
-I never went near that manhole again.
+I never saw that man again. Five years have passed since then, and I sincerely hope I'll never see him again. But sometimes, when I look out of the window, I still find myself scanning the street below, almost expecting to see him standing there. And somewhere in the back of my mind, I wonder how many times I’ve looked down the street and didn’t notice him.
