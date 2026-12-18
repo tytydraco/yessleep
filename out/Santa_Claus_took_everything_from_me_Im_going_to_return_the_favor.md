@@ -665,7 +665,7 @@ Benoit didn’t flinch.
 
 My chest tightened. Maya’s fingers found mine under the table and locked on.
 
-I shook my head. “The fuck can you do about it? What are you? FBI? CIA? Some Men in Black knockoff with worse suits?”
+I shook my head. “The fuck can you do about it? What are you? FBI? CIA? Some bargain-bin Men in Black with worse suits?”
 
 She smirked at my jab, then reached into her blazer slowly, deliberately, as if she didn’t want us to think she was pulling a weapon. She flipped open a leather badge wallet and slid it across the table.
 
@@ -677,7 +677,7 @@ The seal was real. The badge was heavy. Government ugly. No flair.
 
 “North American Aerospace Defense Command,” she explained. “Officially, we track airspace. Missiles. Unidentified aircraft. Anything that crosses borders where it shouldn’t.”
 
-“What the hell does fucking NORAD want with us?” I demanded.
+“What the hell does NORAD want with us?” I demanded.
 
 Benoit didn’t flinch. She just stated, “I’m here to offer you a choice.”
 
