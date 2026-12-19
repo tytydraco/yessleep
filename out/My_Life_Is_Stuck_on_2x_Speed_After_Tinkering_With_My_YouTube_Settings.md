@@ -14,7 +14,7 @@ Family and friends would sometimes see me watching sped up media, and voice thei
 
 To this I would always scoff and say that I don’t have time for that, before mentioning some fact I recalled from the video in question to prove that I wasn’t missing out.
 
-If only I’d grasped just how time I’d really* *had then, vs what I have now.
+If only I’d grasped just how time I’d really had then, vs what I have now.
 
 After a while of watching my favourite YouTubers’ video essays, TV show clip reels and more on music compilations on 2x speed, real life always felt slower to me. 2x speed should have been fast enough for me—but I was stupidly curious if I could make my media buzz by even faster. Save even more time. Make my loved ones even more impressed.
 
