@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/BJseDaUfUH)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/PG7m3LJd7i)|
+[Previously](https://www.reddit.com/r/nosleep/s/BJseDaUfUH)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/PG7m3LJd7i)| [Next](https://www.reddit.com/r/nosleep/s/KKymyQysPC)
 
 "Of course, ma'am."
 

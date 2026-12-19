@@ -56,7 +56,7 @@ She smiled and kissed me on my cheek. “Be careful, baby. It might rain today.�
 
 I slipped out the door to my beat-up truck, not bothering to grab anything for breakfast. I was too nervous to eat anyway. The drive was easy; I listened to the radio and belted out whatever song I knew the lyrics to. There was no bad traffic, but I did see dark clouds overhead.
 
-When I reached the secluded cemetery, I followed the gravel road to a small, gravel parking lot. I patted the letter in my coat pocket to make sure I still had it, and I stepped out of my truck.
+When I reached the secluded cemetery, I followed the dirt road to a small, gravel parking lot. I patted the letter in my coat pocket to make sure I still had it, and I stepped out of my truck.
 
 The cemetery was carefully hidden beneath the long branches of southern oaks. Each grave rested comfortably, overlooking a small pond in the distance. Flashes of memories speckled through my mind. My dad had taken me down to the pond to feed the ducks after my mother’s funeral, hoping it would take my mind off it.
 
