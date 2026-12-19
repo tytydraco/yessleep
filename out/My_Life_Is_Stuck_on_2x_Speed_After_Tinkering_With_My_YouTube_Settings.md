@@ -14,11 +14,11 @@ Family and friends would sometimes see me watching sped up media, and voice thei
 
 To this I would always scoff and say that I don’t have time for that, before mentioning some fact I recalled from the video in question to prove that I wasn’t missing out.
 
-If only I’d grasped just how time I’d really had then, vs what I have now.
+If only I’d grasped just how much time I’d really had then, vs what I have now.
 
 After a while of watching my favourite YouTubers’ video essays, TV show clip reels and more on music compilations on 2x speed, real life always felt slower to me. 2x speed should have been fast enough for me—but I was stupidly curious if I could make my media buzz by even faster. Save even more time. Make my loved ones even more impressed.
 
-One evening before bed, I opened up my YouTube settings and started clicking around to see if I could set a custom speed. There, in the video display’s settings bar, I saw a toggle button that said “Internal or External”. Next to it was also a little buttle saying that it was a “New” feature. Neato.
+One evening before bed, I opened up my YouTube settings and started clicking around to see if I could set a custom speed. There, in the video display’s settings bar, I saw a toggle button that said “Internal or External”. Next to it was also a little button saying that it was a “New” feature. Neato.
 
 Unthinkingly, I clicked the toggle button, and a disclaimer message popped up. Of course, as I always did to save time, I didn’t read it and just closed it. All I cared about was my disappointment that there was no 3x speed to choose. Not yet aware of what I’d actually done by clicking it, I instead fell asleep watching more 2x YouTube recounts about various horrible fates and tragedies befalling people in history. 
 
