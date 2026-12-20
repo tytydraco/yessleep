@@ -115,7 +115,7 @@ A loud knocking came from the door.
 
 “Just a moment,” my grandfather called out. he whispered to me, “Hide. You have to hide.
 
-I ran up into my grandfather’s room and dived towards a large wooden chest he used to keep winter blankets inside. I dove underneath the large wooden bedsheets and prayed they wouldn't find me. My chest was beaten so hard I could barely breathe.
+I ran up into my grandfather’s room and dived towards a large wooden chest he used to keep winter blankets inside. I dove underneath the large woven bedsheets and prayed they wouldn't find me. My chest was beaten so hard I could barely breathe.
 
 As my grandfather opened the door, I could just about hear their conversation.
 
