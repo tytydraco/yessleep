@@ -253,7 +253,7 @@ Suddenly he put on the earmuffs that he was wearing before.
 “Do you really want to put me in this position, asshole?” He yelled.  
 “Lloyd, don’t be stupid. You kill me, you kill yourself. You said it yourself with Pablo. If I die by something else, nothing changes for you.”  
 He froze and considered this. He put his knife down.  
-“Oh yeah, I’m the stupid one. Sure.” He said sarcastically. “You’re the one who’s basically signing both our death warrants. Well maybe he won’t kill you. But I will cause a great deal of pain onto you if you don’t do exactly as I say. Better yet, why don’t I keep you here with me. I bet your job isn’t going to be too happy that one of their employees hasn’t come into work in a while.”  
+“Oh yeah, I’m the stupid one. Sure.” He said sarcastically. “You’re the one who’s basically signing both our death warrants. Well maybe I won’t kill you. But I will cause a great deal of pain onto you if you don’t do exactly as I say. Better yet, why don’t I keep you here with me. I bet your job isn’t going to be too happy that one of their employees hasn’t come into work in a while.”  
 “Lloyd, what happened to you? How did it get to this?”  
 He softened and shrugged.  
 “I have no choice,” He replied. He then regained composure and grabbed a keyboard off his coffee table.
