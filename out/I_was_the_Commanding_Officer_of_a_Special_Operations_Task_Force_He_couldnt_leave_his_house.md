@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/HrTYJtAVfd)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/rwQ4UN9qP2)
+[Previously](https://www.reddit.com/r/nosleep/s/HrTYJtAVfd)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/rwQ4UN9qP2)| [Next](https://www.reddit.com/r/nosleep/s/LTN4yAJMKi)
 
 I got the envelope out of my drawer whilst I was still on the phone with Ward. There were eight coins in it. I counted them, put them back in the envelope and asked him what he'd done with the money he'd found in his jacket.
 
