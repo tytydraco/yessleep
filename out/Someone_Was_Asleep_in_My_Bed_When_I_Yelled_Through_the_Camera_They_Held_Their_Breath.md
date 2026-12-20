@@ -18,7 +18,7 @@ Something was wrong here, and I was getting scared too. I figured somebody had b
 
 I also wondered at the time if my landlord had snuck into my bedroom to do God knows what.
 
-I rented that apartment after I graduated from college earlier this year. I’d moved down to southern China and found a job there. The place wasn’t very big, just a bedroom and a living room, but it was plenty for me. I didn’t want roommates. I’d rather pay a little more and have the place to myself. It’s just easier living on your own.
+I rented that apartment after I graduated from college earlier this year. I’d moved down south and found a job there. The place wasn’t very big, just a bedroom and a living room, but it was plenty for me. I didn’t want roommates. I’d rather pay a little more and have the place to myself. It’s just easier living on your own.
 
 It was one of those older apartments, you know. Not like I could’ve afforded one of the nice new ones anyway. All I really had in the bedroom was a bed, a nightstand and a wardrobe. Well, I did have a computer desk at least, so when I got home from work I could sit there and mess around on my computer.
 
