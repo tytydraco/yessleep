@@ -18,7 +18,7 @@ On the third day, we reached the foothill by noon. There was a good, clear lake 
 
 You get strange thoughts like that out there.
 
-So, refreshed and tired from playing around, we crawled onto the grassy shore and layout down, the mountain at the edges of our vision. The sun was still high up, and Pema suggested that we explore the area around the foothill a bit, and find a new place to set up camp. I had no objection. So dressed up, went through a trail to our right, and trekked for an hour or more. Struggling over a pebbly ridge, we set eyes upon a great green valley.
+So, refreshed and tired from playing around, we crawled onto the grassy shore and flopped down, the mountain at the edges of our vision. The sun was still high up, and Pema suggested that we explore the area around the foothill a bit, and find a new place to set up camp. I had no objection. So dressed up, went through a trail to our right, and trekked for an hour or more. Struggling over a pebbly ridge, we set eyes upon a great green valley.
 
 The Tibetans have stories about 'beyuls', which are valleys hidden by their guru Rinpoche around 15 centuries ago. They're supposed to glisten like gems, the grass emerald ,the water sapphire, the sunshine pure gold, the flowers ruby and topaz and all sorts of things we don't know about. Seeing this place in the slanted rays of the setting sun really made us feel like we were there, and any moment tall, radiant divine beings could come and extend their hands to us and let us join them in their mysterious dances to ethereal music.
 
