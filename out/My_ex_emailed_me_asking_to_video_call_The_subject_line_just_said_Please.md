@@ -224,8 +224,6 @@ She waited. I was so scared I couldn't feel my face. I don't know what it did. W
 
 Luuk started screaming my name, and he got as far as "Estre" when her hand came down over his mouth. Softly. The way mine used to.
 
-Hora est.
-
 He went still the way he always went still. His eyes found mine over her fingers, and I watched him recognize it.
 
 I didn't say anything. Under her hand, his scream changed. It got thinner and higher, like it was being pulled through something very narrow. Then I saw where it was going. Her hand was lit from inside like the rest of her, and his voice was going into her palm as light. I watched it travel up through the bones of her wrist and her arm, a little bright smear, the way you can watch a drink go up a straw, and I could hear it the whole way. It was still saying the first half of my name. It got smaller as it climbed. By her shoulder it was the size of a firefly and sounded like someone shouting at the bottom of a well. It settled behind her ribs and hung there, glowing, saying it over and over.

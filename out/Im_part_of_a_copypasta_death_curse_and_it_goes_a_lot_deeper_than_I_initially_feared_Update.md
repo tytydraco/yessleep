@@ -332,10 +332,10 @@ They would suffer the same fate that I suffered the first time. I knew that thes
 
 By this point Lloyd and I had seen enough. He walked over and untied me.  
 “We did it. We’re saved!” He exclaimed.  
-As the ropes came off my other wrist, I rubbed and moved it around to get the feeling back. I didn’t bother fighting Lloyd, or try to escape from his apartment; I didn’t even argue with him. There wasn’t really any point. The damage had already been done, and their fates were sealed.
+As the ropes came off my other wrist, I rubbed and moved it around to get the feeling back. I didn’t bother fighting Lloyd, or try to escape from his home; I didn’t even argue with him. There wasn’t really any point. The damage had already been done, and their fates were sealed.
 
 As I made my way to the door, we didn’t even speak. It was something that, deep down, I knew needed to be done. Better to stay alive and gain experience than to become a statistic with nothing to offer.  
-Lloyd pulled up his giant ring of keys to unlock the multiple doors. I headed straight toward the door before turning around. As weird as it sounds, we shared something, something unique; and, under better circumstances, we might’ve known each other, acquaintances.
+Lloyd pulled up his giant ring of keys to unlock the door. I headed straight toward the it before turning around. As weird as it sounds, we shared something, something unique; and, under better circumstances, we might’ve known each other, acquaintances.
 
 “For better or for worse,” He told me with a half smile. “I hope we never see each other again.”  
 He raised his right hand. I shook it.  

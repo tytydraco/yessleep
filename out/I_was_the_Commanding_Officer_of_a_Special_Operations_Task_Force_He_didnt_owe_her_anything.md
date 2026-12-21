@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/P5sRC9pFpU)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/9Th8MHMVnz)
+[Previously](https://www.reddit.com/r/nosleep/s/P5sRC9pFpU)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/9Th8MHMVnz)| [Next](https://www.reddit.com/r/nosleep/s/PDzp3icTaj)
 
 I got a call from the lady at the hairdresser's the following morning. Her landlord was happy to get in touch with Mr Bell for me, although he wanted to know what it was I needed to speak to the man about. I told her I was hoping to buy something off him that he'd had in his shop some years ago. Mr Bell rang me himself before lunch.
 

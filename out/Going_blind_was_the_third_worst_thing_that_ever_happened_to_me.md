@@ -12,8 +12,6 @@ Despite being in the middle of a parking garage at rush hour, no one saw the ass
 
 "Was everyone there blind as well?" I asked, laughing miserably.
 
-A detective said that if I had a higher nose bridge, perhaps my nose would have protected my right eye. I joked that it sounded vaguely racist, and he replied, "I'm also Asian." Terrific. I couldn't even recognize my own people now.
-
 Two surgeries later, my eyes were sutured and left sitting in my head like useless decorations. I hid them behind sunglasses.
 
 Preoccupied with the rush of police reports, ER, and surgeries, I didn't expect the immense loneliness once the noise died down. I could no longer work as a hotel receptionist, read a smile across the lobby, feel at home in my own house, or even know the mood of the sky. When your eyesight is stolen from you, you quickly learn who your true friends are, if you have any, and regret every call you never returned.
