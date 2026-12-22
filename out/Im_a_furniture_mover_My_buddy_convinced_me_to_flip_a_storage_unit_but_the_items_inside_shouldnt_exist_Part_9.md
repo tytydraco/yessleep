@@ -14,6 +14,8 @@
 
 [\[Part 8\]](https://www.reddit.com/r/nosleep/comments/1xfwrqb/im_a_furniture_mover_my_buddy_convinced_me_to/)
 
+[\[Part 10\]](https://www.reddit.com/r/nosleep/comments/1yqyujh/im_a_furniture_mover_my_buddy_convinced_me_to/)
+
 I called Rebecca the whole way back. Every unanswered ring brought another possibility: she'd been hurt, or she'd ended up somewhere dark where nobody could hear her. Inside the house, I tried her number once more. This time I heard the ringing coming from the kitchen, a thin, cheerful tune. Her phone was face-up on the counter beside a half-peeled orange.
 
 Toby sat on the couch beside the technician, his rabbit in his lap. He'd woken to people searching the house and watched me approach with wide, anxious eyes.

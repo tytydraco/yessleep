@@ -4,13 +4,13 @@ Since my last post, I’ve discovered more journals and information that I shall
 
 ——————————————————————
 
-It had been two weeks since I first learned of the Grey Lord. Two weeks of utter madness. Two weeks since I dreamed of the Grey One’s terrifying majesty. Two weeks since His Presence filled my mind and every waking thought. Fuck. I can’t think straight. Not even the drugs work anymore.
+It had been two weeks since I first learned of the Grey Lord. Two weeks of utter madness. Two weeks since I dreamed of the Grey One’s terrifying majesty. Two weeks since Its Presence filled my mind and every waking thought. Fuck. I can’t think straight. Not even the drugs work anymore.
 
-My room had become my dungeon. Dusty papers littered the floor, strewn between piles of dirty clothes. My desk was a mess of fast food wrappers and old cups, with bits of ash all over. Sitting amongst the litter, a computer, dusty and caked with years’ worth of grime. It’s glow provided the only light to the room. I had lost myself, all that mattered to me was the Grey One.
+In this madness, my  room had become my dungeon. Dusty papers littered the floor, strewn between piles of dirty clothes. My desk was a mess of fast food wrappers and old cups, with bits of ash all over. Sitting amongst the litter, a computer, dusty and caked with years’ worth of grime. It’s glow provided the only light to the room. I had lost myself, all that mattered to me was the Grey One.
 
-It felt like my mind was splitting in two and the little sanity I had would come pouring out. I was hanging on by a haggard thread, and that damnable thread led back to the Grey Lord. The more I learned of Him, the tighter I pulled that thread; ‘twas only a matter of time till it snapped.
+It felt like my mind was splitting in two and the little sanity I had would come pouring out. I was hanging on by a haggard thread, and that damnable thread led back to the Grey Lord. The more I learned of Him, the tighter that thread was  pulled; ‘twas only a matter of time till it snapped.
 
-My looming insanity drove my search for Him, consuming my every waking moment. Even when I had lost my job, I would not give up; If anything, my madness drove me. The few discoveries I had made only added fuel to my fire.
+My looming insanity drove my search for Him, consuming my every waking moment. Even when I had lost my job, I would not give up; If anything, my madness drove me.
 
 All I desired was to find the Grey Lord. My obsession had yielded me little results; a few excerpts of manuscripts and a passage from a grimoire on rituals and mythology. It wasn’t much, I had thought, but it was a start.
 

@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/5fyomsNvcb)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/NpRivjFEEk)
+[Previously](https://www.reddit.com/r/nosleep/s/5fyomsNvcb)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/NpRivjFEEk)| [Next](https://www.reddit.com/r/nosleep/s/LU2WBpCzcu)
 
 "Good evening, sir!"
 
