@@ -112,7 +112,7 @@ For a few weeks, things returned to normal. My grandmother's recovery cheered me
 
 On a Saturday afternoon in February, Dan clipped the leash onto the dog and stood in the doorway in his big green parka. "Sorry, I'll be quick." He always apologized for leaving, even for twenty minutes. I told him, "No more sorrys," without looking up from my book.
 
-An hour later, I heard scratching at the front door. It was the dog, alone, soaked through and shaking. Her leash trailed behind her, frozen stiff.
+An hour later, I heard scratching at the front door. It was the dog, soaked through and shaking. She was alone. Her leash trailed behind her, frozen stiff. 
 
 Police found Dan that evening in the pond at the end of our street, floating face down in a hole in the ice near the reeds. A woman walking by told them she'd seen the dog take off after some geese and then a man chasing after her onto the ice. The officer who came to the door that night stood on my porch with his hat in his hands and said:
 

@@ -60,13 +60,13 @@ I wasn't a fool. I knew whatever this was, it was beyond reason. But I didn't ca
 
 He was gone when I woke the next morning, which left an ache in my chest. But from that night onward, he came back. Never when anyone else was around, not when my sister dropped off groceries, not once while I was on the phone with Maria. Only when I was alone, and never past dawn.
 
-Harry was helpful and playful. He would fetch me food and water. Sometimes he would bring me things I hadn't even asked for. At first they were sweet, almost thoughtful: a sock I'd lost under the bed, my cane when I'd left it by the door. Then they got stranger. A bottle cap. A twist tie. Once, something cold and limp on my pillow that I swept into the trash without letting my fingers linger on it. Little boys bring their parents gross things. Harry once gave his mother a slug.
+Harry was helpful and playful. He would fetch me food and water. Sometimes he would bring me things I hadn't even asked for. At first they were kind of sweet. I got back a sock I'd lost under the bed, and my cane turned up after I left it out by the door. After that they got weirder, things like a bottle cap or a twist tie. Once there was something cold and limp on my pillow, and I just knocked it into the trash without looking too closely.
 
 Then one night he pressed a soft scrap of flannel into my palm, frayed along one edge. "Harry, what's this for?" I asked.
 
 He didn't answer, of course. He never answered. No matter. I talked enough for both of us. I tucked the flannel into my pocket as a good luck charm.
 
-Only once did he show anything like anger. I was telling him about Maria, how kind she was, how she was helping me put myself back together, when I heard a glass slide off the counter and shatter on the tile. He didn't come back for three days. After that, I never spoke her name when he was around. I told myself he was jealous. Every child is, when a parent lets someone new in.
+Only once did he show anything like anger. I was telling him about Maria, how kind she was, how she was helping me put myself back together, when I heard a glass slide off the counter and shatter on the tile. He didn't come back for three days. After that I stopped bringing her up when he was around. I figured he was just jealous, the way kids usually get when a parent starts seeing someone new.
 
 Now Maria wanted to move in together. I wanted nothing more than for her to meet him and him to meet her, nothing more than a family again. Yet I couldn't risk losing him, and I couldn't risk losing her.
 
@@ -96,7 +96,7 @@ There was the familiar wobble of my kitchen window being raised. A cool breeze r
 
 "Cute." I felt along the kitchen counter and reached into the cabinet above for two wine glasses. "While you wrestle with the light bulbs, I'll pour us some wine. Pick a bottle for us. They're on the bottom shelf."
 
-A few hours and four fresh bulbs later, I felt myself relaxing with her in the house, which I was sure had been her plan all along. We drank and kissed and talked. Maria was a brilliant woman. I could listen to her for hours. I knew her by her laugh, by the way she tapped her wineglass with a fingernail when she was thinking, by how she said my name like a question she already knew the answer to. I was madly in love.
+A few hours and four fresh bulbs later, I felt myself relaxing with her in the house, which I was sure had been her plan all along. We drank and kissed and talked. Maria was a brilliant woman. I could listen to her for hours. She had this habit of clicking a fingernail against her wineglass when she was mulling something. And I'd recognize her laugh anywhere. I was madly in love.
 
 But of course, I was distracted too.
 
@@ -196,7 +196,7 @@ A sound tore through the house. A tangle of screams, one from Maria and one from
 
 "Maria," I shouted. "Are you alright?"
 
-I pulled my jeans on and struggled to my feet. Something like vertigo came over me as the room rushed at me, every edge too sharp, every surface too close. Dust stirred in shafts of streetlight cutting between the blinds, a thousand tiny shadows trembling within the carpet. Bathroom tiles glinted in a doorway. Out of habit, my hand reached for the wall.
+I pulled my jeans on and struggled to my feet. Something like vertigo came over me. The room was cramped and off-kilter, the walls too close. Streetlight came through the blinds and caught the dust turning in midair. Bathroom tiles glinted in a doorway. Out of habit, my hand reached for the wall.
 
 I made my way downstairs, my other senses competing with my starved eyes. For a fleeting second, I marveled at the once familiar wood grain and the worn tread under my bare feet. A shadow shifting at the base of the stairs stopped me.
 
