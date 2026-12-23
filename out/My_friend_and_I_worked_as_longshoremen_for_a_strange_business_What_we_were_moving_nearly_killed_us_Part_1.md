@@ -4,9 +4,9 @@ I called Jake as soon as I found out about it, and after enduring several nautic
 
 The next morning I woke up to the sound of Jake honking the horn outside. He was already waiting for me in the van. I threw my clothes on and rushed out to meet him.
 
-As soon as I got closer, he threw the door open and greeted me with the insufferable grin he always wore before we started a new job. 
+As soon as I got closer, he threw the door open and greeted me with the insufferable grin he always wore before we started a new job.
 
-“Good morning, hop on in; the water's fine!” 
+“Good morning, hop on in; the water's fine!”
 
 He chuckled, and I braced myself for the rest of the day, hoping he would get all the nautical jokes out of his system and not just move on to talking like a pirate.
 
@@ -18,7 +18,7 @@ Jake nodded his head and peeled out of the driveway and down the road. It was ea
 
 As we drove on, I considered the job. I hoped, like I always did before starting, that this one would be normal. After all, nothing could be weirder than what we had seen already. Hauling some containers and working with sailors couldn't be too crazy…could it?
 
-We arrived at a modest shipping yard near the pier. We drove towards the place and parked close to a faded sign indicating we had arrived at “Siren’s Crest”. 
+We arrived at a modest shipping yard near the pier. We drove towards the place and parked close to a faded sign indicating we had arrived at “Siren’s Crest”.
 
 I took a better look at the place, and it looked pretty small compared to the larger industrial operations near bigger port cities. I wondered how much traffic they saw and how much freight they actually handled.
 
@@ -48,27 +48,27 @@ The area was compact and had tracks covering a loading area that looked like it 
 
 “I will mostly need you boys on call for bigger shipments; it's slow today, but we have some, well, let's just say rather odd shipment times, and I don't tend to keep nine-to-fivers on staff.” He chuckled and continued, “That being said, I do pay well even for staggered shifts; part of that pay is for a little…discretion.” He grinned again, and Jake and I both understood why he was interested in hiring us and why the hours were strange.
 
-“Nothing illegal, mind you,” Roger quickly continued. “Just things that clients and businesses don't want too many questions asked about at the main docks and things that certain customs officers might cause a stink about. But I don't take business from human or narco traffickers, so don't worry; even an old pirate has standards.” 
+“Nothing illegal, mind you,” Roger quickly continued. “Just things that clients and businesses don't want too many questions asked about at the main docks and things that certain customs officers might cause a stink about. But I don't take business from human or narco traffickers, so don't worry; even an old pirate has standards.”
 
 He let out a rumbling belly laugh, and Jake and I both nervously joined in, both of our ears perking up at how he had referred to himself as “An old pirate.”
 
-Roger continued, 
+Roger continued,
 
 “So the main thing I’ll be needing is some strong hands. Unloading the ships and loading the trucks, and if you know how to drive a forklift, that could help too. We just need to offload the goods quickly, quietly, and without questions asked. If you boys are willing to do it, I will pay you nearly double what the union guys working out of the main dock get, and for less than half the hours. What do ya say?”
 
-As usual, I hesitated while considering the offer, and Jake barely acknowledged me with a sidelong glance before responding, 
+As usual, I hesitated while considering the offer, and Jake barely acknowledged me with a sidelong glance before responding,
 
 “Yes, sir, sounds good. When do we start?” I was annoyed but realized we didn’t have many options; I shrugged and nodded,
 
-“Sure, I’m in too.” Roger smiled again and clapped his hands together. 
+“Sure, I’m in too.” Roger smiled again and clapped his hands together.
 
 “Good choice. Welcome to my crew. I’ll call you fellas later; we are supposed to have a shipment coming in later this evening; it should be a good chance to get yer feet wet and see how things go.” He waved us off and returned to his smoky office, and we waved a halfhearted goodbye. Still a little confused about why we had to come in the morning when he needed us later that evening.
 
-We started back for the van and decided to get something to eat. We had a few hours to kill till it got dark. I was mulling over the prospect of working for a former pirate who was likely going to have us handling at least some…questionably legal product, but I was also broke, so despite my misgivings I tried to let my concern go. Jake was utterly unfazed and just turned to me, asking, 
+We started back for the van and decided to get something to eat. We had a few hours to kill till it got dark. I was mulling over the prospect of working for a former pirate who was likely going to have us handling at least some…questionably legal product, but I was also broke, so despite my misgivings I tried to let my concern go. Jake was utterly unfazed and just turned to me, asking,
 
-“Do you think he has an actual Jolly Roger? You know, the flag? Like he was a legit pirate.” I sighed before responding, 
+“Do you think he has an actual Jolly Roger? You know, the flag? Like he was a legit pirate.” I sighed before responding,
 
-“No, I think modern pirates don't go sailing around with the skull and crossbones; I think it's a bit more subtle, unlike you.” I rolled my eyes at Jake, and he just shrugged. 
+“No, I think modern pirates don't go sailing around with the skull and crossbones; I think it's a bit more subtle, unlike you.” I rolled my eyes at Jake, and he just shrugged.
 
 “Ah, come on, I just wear my heart on my sleeve; you know I’m the fun one.” He grinned again, and I just moved on toward the van. Trying to ready myself for what the night had in store for us.
 
@@ -94,13 +94,13 @@ Jake tried to ask another of the men where Roger was before a hand fell on his s
 
 “Yeah, were there supposed to be more?” I asked.
 
-The man sighed and looked back over his shoulder. 
+The man sighed and looked back over his shoulder.
 
 “Roger is getting cheap, only hiring two workers for this job. Well, whatever. My name’s Fernando; you two listen to me and follow my instructions if you want to get paid.”
 
 Both Jake and I sarcastically saluted in our best sailor impressions and shouted in unison,
 
-“Yes, sir!” Fernando frowned. 
+“Yes, sir!” Fernando frowned.
 
 “Don't be smartasses. Come on, we need to get moving. This one can only stay in the dock for less than an hour before it has to move on, and we have lots of unloading to do still.”
 
@@ -114,41 +114,41 @@ Jake and I were trying to help clear the freight from the first ship to make roo
 
 “Jake?” I asked,
 
-“Yeah, man, what is it?” 
+“Yeah, man, what is it?”
 
 “You hear that?”
 
 He paused for a moment,
 
-“Maybe all that sound is giving us tinnitus.” He laughed, but I knew he could hear the sound too. We arrived at the nondescript black truck and were waiting to load the large container on board before an accident with the staff ahead of us stole everyone's attention. 
+“Maybe all that sound is giving us tinnitus.” He laughed, but I knew he could hear the sound too. We arrived at the nondescript black truck and were waiting to load the large container on board before an accident with the staff ahead of us stole everyone's attention.
 
-We saw a similar container come tumbling down off the loading ramp; it broke open, and there was a terrible pause as everyone looked accusingly at the poor man who had been pushing the crate. He looked mortified, and the truck driver jumped out and started yelling at him. 
+We saw a similar container come tumbling down off the loading ramp; it broke open, and there was a terrible pause as everyone looked accusingly at the poor man who had been pushing the crate. He looked mortified, and the truck driver jumped out and started yelling at him.
 
 Others moved in to help or just to look at the bizarre container. I caught a glimpse too and was confused by what I saw. It looked like a bunch of… mannequins?
 
 I looked over to Jake, and he started to laugh.
 
-“Looks like someone got busted for breaking the sex dolls.” He chuckled but clutched his head as if he had a headache. I understood immediately and felt the same buzzing sound getting louder and itching the back of my skull. I had no idea why, but suddenly those weird mannequins bothered me even more. 
+“Looks like someone got busted for breaking the sex dolls.” He chuckled but clutched his head as if he had a headache. I understood immediately and felt the same buzzing sound getting louder and itching the back of my skull. I had no idea why, but suddenly those weird mannequins bothered me even more.
 
-Soon after, a tarp was thrown over the broken container, and ours was seized by the man from the truck. 
+Soon after, a tarp was thrown over the broken container, and ours was seized by the man from the truck.
 
 “ I will handle it from here. Don't want any more mistakes…” He glowered at the pale worker who had broken the box. “The Proud Tailor does not tolerate incompetence. I’m submitting an incident report.” The worker stepped back as if he had been struck and looked like he might run away before nodding meekly and stepping away.
 
 Both Jake and I were confused by what the hell we had just seen, and that was not the end of it. By the end of the night, everything had been either stored or shipped off. One particularly large container remained in the storage area.
 
-We were walking to the office to talk to Roger and see if we were done for the night. Jake eyed the container and mumbled, 
+We were walking to the office to talk to Roger and see if we were done for the night. Jake eyed the container and mumbled,
 
 “Think there's treasure in that thing? You know, like a modern-style treasure chest? Just instead of gold it's like expensive bullshit?” He grinned, and I considered what might really be in it. Then I remembered the strange mannequins and thought I might not want to know.
 
 We got to the office and heard Roger speaking with someone else in there. We waited outside and heard some odd bits of a conversation,
 
-“You are putting me in a tough spot here, Kage, you know that, right? It's not safe here for long, if…they come looking for it.” A panicked response in a quite unfamiliar accent could be heard. 
+“You are putting me in a tough spot here, Kage, you know that, right? It's not safe here for long, if…they come looking for it.” A panicked response in a quite unfamiliar accent could be heard.
 
 “I will pay you triple; you know I’m good for it. The things in there, you wouldn't believe it if I told you; it's a miracle. There are secrets they know, and now I have a piece; we…have a piece. I will leave the package in your capable hands until the final shipment. The next one will be soon; be ready; once we have enough, I’m taking this far away from the waters. But I need to return to the ship; the hour is upon us, and I must go; remember what you stand to gain, and what you stand to lose. Until next time, Roger.”
 
 Suddenly the door flew open, and Jake and I were both knocked down to the ground. We did not even have time to see who had just departed so abruptly before he was gone. We moved inside to see Roger. He looked surprised and quickly moved a strange glinting object off his desk.
 
-“Hey, lads, good job on your first day. No incidents, at least not involving you.” He winced and continued. “That will do for today. Here is your pay.” He held out envelopes to both Jake and me. When we opened them, we were shocked by the amount. 
+“Hey, lads, good job on your first day. No incidents, at least not involving you.” He winced and continued. “That will do for today. Here is your pay.” He held out envelopes to both Jake and me. When we opened them, we were shocked by the amount.
 
 Before we could respond, he held up a hand,
 
@@ -160,11 +160,12 @@ Jake looked back and scratched his chin.
 
 “What’s up?” I asked,
 
-“You see that weird little trinket, some kind of white gold or something? It looked valuable. I bet that was what that guy was talking about. These bastards are sitting on some huge treasure haul; that's why they can pay us so well.” I considered the prospect but shrugged, 
+“You see that weird little trinket, some kind of white gold or something? It looked valuable. I bet that was what that guy was talking about. These bastards are sitting on some huge treasure haul; that's why they can pay us so well.” I considered the prospect but shrugged,
 
-“Whatever the treasure situation is, it doesn't matter, no questions, remember? Come on, I’m exhausted and want to get home and get some sleep; we can speculate on all the pirate booty he is hiding later.” We started for the van, and Jake started giggling before mumbling, 
+“Whatever the treasure situation is, it doesn't matter, no questions, remember? Come on, I’m exhausted and want to get home and get some sleep; we can speculate on all the pirate booty he is hiding later.” We started for the van, and Jake started giggling before mumbling,
 
-“Booty.” I pressed my face into my palm and groaned. 
+“Booty.” I pressed my face into my palm and groaned.
 
 We drove home in a tired silence. Our first night was over. Things had definitely been strange, but the next night was going to be even worse.
 
+[Part 2.](https://www.reddit.com/r/nosleep/s/PGm6dNprz4)

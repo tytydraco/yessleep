@@ -62,7 +62,7 @@ It came to me in a dream. I was with the Followers and Children of the Grey Lord
 
 We were in a damp cave, with rays of twilight breaking through a large opening up top. It was longer than it was wide, about 40 feet long and 20 feet wide. The walls of the cave, moist and rough, extend up about fifty feet; narrowing slightly as you reach the top. Dirty water flows over the slick, rocky ground.
 
-30-odd men, women, and children huddled in the cave, and above them I towered. I was shouting, no I was preaching. I was saying how the town was full of nonbelievers and husks; how the wrath of the Grey Lord shall befall those who reject It. I proselytized for the Revenge of the Grey Beast, and how the hills shall echo with the Grey Lord’s Lament. That glorious day, when the husks shall be cleansed from our Earth.
+30-odd men, women, and children huddled in the cave, and above them I towered. I was preaching; passionately teaching how the town was full of nonbelievers and husks. How the wrath of the Grey Lord shall befall those who reject It. I proselytized for the Revenge of the Grey Beast, and how the hills shall echo with the Grey Lord’s Lament. That glorious day, when the husks shall be cleansed from our Earth.
 
 I told my congregation how they were blessed; that their loyalty to the Grey Lord shall be rewarded. Their bloodlines would be blessed and their harvests bountiful. That we would build a new town, one to honor our Grey Lord. I stopped and scanned the faces of those before me. They looked entranced, completely at my will. At It’s Will.
 
