@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/ryrxeM55yB)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/ztUHkdnjxM)
+[Previously](https://www.reddit.com/r/nosleep/s/ryrxeM55yB)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/ztUHkdnjxM)| [Next](https://www.reddit.com/r/nosleep/s/oDbVgyHuQ5)
 
 We were going through the training schedule for the following month when my adjutant came into the conference room.
 

@@ -195,7 +195,7 @@ I heard his 700 keys furiously clanking around on his waist, as if he were in a 
 
 He was right, though. Something about it didn’t make any sense. I noticed the last person on his list. After doing a quick Facebook search I found that the person had very limited information on it. But yes, the profile picture was changed in the last week. Lloyd came with the drinks.
 
-“You noticed anything with that one?” I asked.  
+“You noticed anything with that one?” He asked.  
 “No not really. Oh hang on. It says here that one of the languages she knows is ASL.”  
 “ASL? What’s that?”  
 “American Sign Language. Lloyd, this person might be deaf.”  
