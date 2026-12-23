@@ -1,107 +1,105 @@
-...and I should have acted. Now, the strangest things are happening to me. I feel a sense of something like dread, but it’s hard to put into words. I think she’s trying to warn me… or, maybe she’s angry with me… 
+[Part One](https://www.reddit.com/r/nosleep/s/ONz7g5Gdpr)
 
-Tat and I had been working together remotely for fourteen years. That’s a long time! I spoke with her almost every day via chat or video. We texted each other constantly. Gossip, memes, pictures, and videos of new shoes we bought, outfit checks, food, concerts.
+The chat popped up as I sat at my desk.
 
-We lived on opposite sides of the country and had never met in person, but that does not mean we weren’t friends. We shared a lot with each other over the years about our struggles with depression, anxiety, and other deeply personal things. I truly loved her, and she was a fixture in my life.
+*Tatiana is typing…*
 
-I received daily videos of my Godson, her French Bulldog, Damien. I got pics the day she picked him up and brought him home as a puppy. I was supposed to take him if anything happened to her, and in hindsight, this is where the foreshadowing began.
+“Oh my god! Why haven’t you been answering?! I responded.
 
-She would give me her flight information when she travelled so I could check whether she made it to her next destination without the plane crashing. We shared the kind of crippling anxiety that only friends could understand and laugh about. Anyone else would know we were nuts; but maybe she wasn’t actually nuts and *knew* her time was up soon.
+*Tatiana is typing…*
 
-“I was up all night with the worst stomach and back pain I think I’ve ever experienced. I seriously thought I was dying.” she told me one morning.
+“I can’t wait to hear this because I hope you have a really good explanation, like, you were in jail or something.”
 
-“Well, I don’t like that.” I responded.
+*Tatiana is typing…*
 
-We discussed her symptoms and where the pain was located, then used Dr. Web Browser to try to diagnose it. It could have been anything from gas to appendicitis.
+“Seriously? Spit. It. Out.”
 
-“So, you need to go to the doctor, Tat.”
+I stared at the screen for what felt like an eternity.
 
-“I will if it comes back. I feel better, it’s just still kind of sore.”
+*Ether*
 
-We laughed about how neither of us will go near a doctor unless our arm is severed; and even then, “’Tis but a flesh-wound!”
+“What?” I responded.
 
-A few weeks later it happened again. She had an appointment already scheduled with her orthopedist about an ongoing back problem that she thought was related to the new pain she was experiencing.
+The chat went silent.
 
-He wanted her to have an MRI but was told she’d have to take her hair extensions out. We laughed about the exchange.
+“What is she talking about?!” I yelled.
 
-“Are you kidding me? Do you know how much these cost? I have to go to Vegas to get these done!”
+I was panicking now. My eyes began to tear up, and then I opened them.
 
-As time went on, the pain kept coming intermittently, and I begged her to go to the hospital. It was getting ridiculous; something was obviously wrong. She was now vomiting at times from the intensity of it.
+It was a nightmare. I curled into a ball in my bed and sobbed.
 
-I started to get on her daily about it.
+Tat was gone.
 
-I’d guilt trip her on the phone; “But you PROMISED you would go to the hospital if it happened again.”
+I had called her a thousand times that Thursday, and her best friend finally answered.
 
-I’d beg by text; “Please go get your hair re-done so you can get that MRI.”
+The paramedics found her on the floor of the laundry room.
 
-I got frustrated in the chat and we argued about it. 
+She had called 911 herself at 2:30 pm. which means she had been ignoring me for nine hours.
 
-“What if your pancreas is infected and you go septic? WHY are you just suffering like this instead of getting some answers that might help?”
+She suffered a tear in her intestine and went septic.
 
-“Wow, it’s like you’re more worried about it than I am! I’m fine!” Tat responded.
+She told her brother she didn’t want to go through multiple surgeries and stay hooked up to machines.
 
-“So, what, it went away?”
+They let her go.
 
-“No… but it does eventually go away.” she said.
+The scream that left my body when I found out physically hurt. The room was spinning. I had to find the floor before it found me.
 
-“So, you just stopped telling me about it, so you didn’t have to listen to me nag?”
+“I have no idea what happens after this life, but I need you to let me know you’re okay, Tat!” I cried.
 
-“Pretty much.”
+Tat asked her brother to get Damien to the pet resort because they love him, and that they would help find him a good home. I wasn’t breaking a promise, that was what she wanted. So, I let My Godson go, too.
 
-We didn’t speak for the rest of that day.
+I crawled into bed, screaming into my pillow. Overcome with grief and *guilt.*
 
-When it was time for her trip to “Sin City” to get her hair re-done, I asked whether she was going to get the kind of extensions that are safe for an MRI.
+“I should have called 911.” I sobbed.
 
-“Yesss MOM!”
+The worst feeling was that she ignored me. I told her I was freaking out, I told her I knew something was wrong. I’ll never understand why she decided to suffer like that, alone, instead of waiting until it killed her.
 
-We were the same age, but yes, I tend to nag at those I care about.
+She knew that I would have called for an ambulance if she’d told me that it was happening again.
 
-Looking back at the impending doom I now see, we had a conversation about how anyone would know whether either of us came into work. We both worked pretty independently, without talking to our supervisors for days at a time, and spent most of our time at home, alone.
+She didn’t want to hear me nagging that she needed to go to the hospital?
 
-“I could be dead for days before anyone finds out my work isn’t getting done.” she said.
+Do you know how this makes me feel?
 
-So, we started checking in with each other every morning, even if it was a busy day. Sometimes, we’d just say, “I see you!”
+What if she was waiting for me to make the call she was too afraid to make herself, and I didn’t. Maybe she would still be here.
 
-On this Thursday morning, she was not logged in. I texted her asking where she was with no response.
+\---
 
-Tatiana would never miss work on a Thursday. It was a crucial day for her weekly duties, and she took her job wayyyy too seriously.
+“Ether? Isn’t that a void? WHAT WAS THAT DREAM?”
 
-“Maybe she really doesn’t feel well. I’ll let her sleep” I told myself.
+Sure, I’d heard about Ether, (or Aether), in passing. Probably watching some kooky alien show or something. I picked up my phone.
 
-An hour later, I texted her again because I *knew* something was wrong. I was just about to call her when a department email came through saying that she had called off for the day.
+I browsed through internet forums, new-age websites and blogs, and watched a few videos.
 
-“Okay, so why isn’t she answering me? Am I blowing this out of proportion?”
+“Okay, everyone’s got a different opinion, and no one actually knows because no one knows what happens after this life. Maybe nothing at all.”
 
-I decided to let her sleep, but I felt uneasy.
+I hated the idea that she was lost in some cold, dark void.
 
-She got into an argument with our department manager the previous day. I can understand her frustration because Boss Lady seems to find something to be incredibly petty about every few months, for no discernable reason.
+“Essence of life, bridge to the spiritual world, a void, a chakra… which is it?” I rolled my eyes.
 
-I had Tat on the phone that day, trying to talk her down from quitting. Her rage was valid, but I sensed something was making her overreact just a bit. I could hear it in her voice. She seemed too upset over the usual nonsense that we’d been dealing with for years, but everyone has their breaking point.
+Something clattered in the kitchen. I froze and listened. It sounds cliché, but yes, my heart was pounding in my throat.
 
-“Maybe she really is quitting and doesn’t want to deal with me begging her not to” I thought.
+“Maybe something shifted in the dish rack?” I wondered.
 
-“Hey, can you just let me know you’re okay? I know you’d never miss work on a Thursday. What is going on???” I texted her.
+It was too loud for that, though.
 
-“Tat, I’m freaking out. Please talk to me.”
+I eventually got up the courage to tip-toe in there with my only weapon in hand: my cell phone.
 
-No response.
+I peeked in to find the bottom cupboard doors open. The roll-out shelf where I keep pots, pans, and their lids was pulled out. The were several different lids on the floor; large, small, glass, steel. They were sitting too neatly to have fallen, as if they’d been placed there. 
 
-I finally messaged her supervisor, which is a breach of an unspoken contract to never discuss each other’s business with anyone. Ever.
+I ran back to the bedroom and locked the door, then called the police.
 
-“I know that you can’t tell me why Tat called in today, but I need to know that she’s physically okay. She would never call out on a Thursday, and I feel like something is wrong.”
+“I think there’s someone in my house.” I whispered to the operator.
 
-Her supervisor responded that Tat sent her an email saying she was up all night with a stomachache, and that she didn’t think it was a big deal.
+They arrived quickly, thankfully, and did a walk through; upstairs and downstairs, the backyard. They checked the windows and doors. Everything was locked. There was no one.
 
-“I expect her in tomorrow.” she typed.
+It was embarrassing. I needed a shower and hadn’t slept well in days. My eyes were swollen from crying. I looked like a goblin.
 
-“Just heard you were up all night with a stomachache, Tat, what’s up?” I texted.
+I retreated to my bed, locked the bedroom door, and basically collapsed.
 
-I thought about calling 911. I thought about threatening to call 911.
+I dreamt of “swimming” through the air, high above the coastal towns below; in the ocean, exploring seagrass beds; in the forest, back-stroking gently among the trees, looking up at the canopy.
 
-So many thoughts…
+I’ve never experienced anything so beautiful.
 
-“Maybe that’s why she isn’t answering. You’re being dramatic. Now she’s mad that you talked to her supervisor.”
+I’ve been having some equally horrifying dreams as well, like experiencing stomach pains that linger long after I wake up; or standing over my own body as it lies in bed in my small bedroom.
 
-I definitely should have acted on my instincts…
-
-[Part Two](https://www.reddit.com/r/nosleep/s/lQnQNigE55)  
+I feel a sense of foreboding… but I’m not exactly afraid. It’s so hard to explain. I feel like she’s trying to warn me. She’s nagging me! I hope she’s not angry that I never made that call…

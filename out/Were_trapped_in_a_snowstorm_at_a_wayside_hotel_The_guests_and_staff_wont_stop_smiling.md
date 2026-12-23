@@ -277,3 +277,5 @@ A part of me wanted to keep moving, to find out what was hidden at the top floor
 Wasting no time, I made a call to Lucy, but the signal wasn’t consistent enough for a call, but it might suffice for a message. I sat down on a step and started writing a long message for Lucy, telling her about the hotel, and that we were trying to escape. I told her to call the police if she didn’t hear from us, and that I loved her. She wouldn’t respond, but the message went through just in time for the signal to once again decay. 
 
 More determined than ever, I stood back up and prepared for a descent. The lobby should be on the ground floor, but now that I’d experienced the hotel defy the laws of physics, getting down there might be more complicated than I thought.
+
+[Part 2](https://www.reddit.com/r/nosleep/comments/1ys4wkw/were_trapped_in_a_snowstorm_at_a_wayside_hotel/)
