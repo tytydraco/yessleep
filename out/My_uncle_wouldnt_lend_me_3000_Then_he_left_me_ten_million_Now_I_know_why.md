@@ -114,4 +114,4 @@ It's hard to text with broken fingers.
 
 &nbsp;
 
-[X](https://www.reddit.com/r/MotelTeeth/)
+[MT](https://www.reddit.com/r/MotelTeeth/)

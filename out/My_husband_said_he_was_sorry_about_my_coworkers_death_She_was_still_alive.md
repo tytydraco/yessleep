@@ -1,4 +1,4 @@
-My husband, Dan, is not only a mumbler, but frustratingly apologetic. He's the kind of guy who says sorry when someone else bumps into him. He even says sorry to the dog when he steps over her. He says it so often, and so quietly, that after eight years of marriage I barely hear it. It's like the hum of the fridge these days. Background noise.
+My husband, Dan, is not only a mumbler, but frustratingly apologetic. He's the kind of guy who says sorry when someone else bumps into him. He even says it to the dog when he steps over her. He says it so often and so quietly that after eight years of marriage I barely hear it. These days, it's like the hum of the fridge. It's background noise.
 
 So I can't tell you when the weirdness began. I can only tell you about the first time I really noticed it. It was a Tuesday morning. I was leaning against the counter with my coffee when he shuffled past, kissed the top of my head, and mumbled, "Sorry, babe. I shrank your favorite shirt."
 
@@ -24,9 +24,9 @@ He blinked twice.
 
 He apologized again as I stormed out of the room. He told me he'd buy an even better one, the one with Cher holding a boa constrictor I'd been eyeing.
 
-I told the t-shirt story at work the following week, and Ebonie, who sat across from me and I'm pretty sure had the loudest laugh on the planet, decided Dan wasn't pulling a cruel prank. No, he was psychic. For days, she'd lean over the divider and ask me to have him predict the lottery numbers or find out whether her date that weekend was going to be as cheap as the last one.
+I told the t-shirt story at work the following week, and Ebonie, who sat across from me and I'm pretty sure had the loudest laugh on the planet, decided Dan wasn't pulling a cruel prank. No, he was psychic. Every few days she'd lean over the divider and bug me to have him predict the lottery numbers. She also wanted me to find out if her date that weekend was going to be as cheap as the last one.
 
-And I had another one for her. A few nights after the shirt incident, Dan had mumbled through his toothbrush, "Sorry I missed your birthday."
+And I had another for her: a few nights after the shirt incident, Dan had mumbled through his toothbrush, "Sorry I missed your birthday."
 
 My birthday wasn't until August, and he'd never missed one.
 
@@ -108,13 +108,15 @@ I didn't even open my eyes. I didn't ask him about it. I knew he wouldn't rememb
 
 I hated him at that moment, but it prepared me. I went back to the hospital every day that week. I held my grandmother's hand and told her I loved her. I told her about the Cher shirt, because she always liked a good Dan story. I said goodbye to her four separate times. Then, the following Monday, she sat up in bed and asked for a coffee. By the end of the month, she was home. I remember sitting in the hospital parking lot, laughing until I cried, because for the first time since Ebonie's death, one of my husband's sorrys had been wrong.
 
-For a few weeks, things returned to normal. My grandmother's recovery cheered me up, and Dan and I were cozy again. Of course, neither of us mentioned Ellie. My cast then came off, and my grandmother called every Sunday to complain about her physical therapist. I started to let myself believe it was over, that whatever had been happening had run its course.
+For a few weeks, things returned to normal. My grandmother's recovery cheered me up, and Dan and I were cozy again. Of course, neither of us mentioned Ellie. My cast then came off, and my grandmother called every Sunday to complain about her physical therapist. I started to let myself believe it was over. I believed that whatever had been happening had run its course.
 
-On a Saturday afternoon in February, Dan clipped the leash onto the dog and stood in the doorway in his big green parka. "Sorry, I'll be quick." He always apologized for leaving, even for twenty minutes. I told him, "No more sorrys," without looking up from my book.
+One afternoon in February, Dan clipped the leash onto the dog and stood in the doorway in his big green parka. "Sorry, I'll be quick." He always apologized for leaving, even for twenty minutes.
 
-An hour later, I heard scratching at the front door. It was the dog, soaked through and shaking. She was alone. Her leash trailed behind her, frozen stiff. 
+"No more sorrys," I said, without looking up from my book.
 
-Police found Dan that evening in the pond at the end of our street, floating face down in a hole in the ice near the reeds. A woman walking by told them she'd seen the dog take off after some geese and then a man chasing after her onto the ice. The officer who came to the door that night stood on my porch with his hat in his hands and said:
+An hour later, I heard scratching at the front door. It was the dog, just the dog, soaked through and shaking. Her leash trailed behind her, practically frozen.
+
+Police found Dan around sunset in the pond at the end of our street. He was floating face down by the reeds where the ice had given away. A woman walking by told them she'd seen the dog take off after some geese and then a man chasing after her onto the ice. The officer who came to the door that night stood on my porch with his hat in his hands and said:
 
 "Ma'am, I'm sorry for your loss."
 
@@ -134,6 +136,10 @@ I sat very still. Dan had said those exact words one night, just as tenderly, fr
 
 He was. He just hadn't met her yet.
 
-On a humid August night, just before dawn, I woke up to a ridiculously early text from my grandmother. She wished me a happy birthday. I'd nearly forgotten. Knowing I wouldn't be able to sleep again, I got up and unceremoniously began folding laundry. The baby monitor then crackled beside me. On the screen, Ellie was asleep in her crib, alone in the room, the night light casting long shadows off the bars of her crib. And then through the little speaker came a whisper:
+On a humid August night, just before dawn, I woke up to a ridiculously early text from my grandmother. She wished me a happy birthday. I'd nearly forgotten. Knowing I wouldn't be able to sleep again, I got up and unceremoniously began folding laundry. The baby monitor then crackled beside me. On the screen, Ellie was asleep in her crib, alone in the room, the night light casting long shadows off the bars of her crib. And then through the little speaker came a sharp whisper:
 
 "Sorry he missed your birthday."
+
+&nbsp;
+
+[MT](https://www.reddit.com/r/MotelTeeth/)
