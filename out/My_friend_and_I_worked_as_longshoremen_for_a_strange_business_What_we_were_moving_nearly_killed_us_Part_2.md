@@ -129,3 +129,5 @@ I remembered the odd soothing chime of those metal idols and my head felt fuzzy;
 “Alright, man, if you are sure, but if things get weird, we are leaving pronto, okay?”
 
 I agreed and hung up, feeling like we were waiting to walk into a trap, but feeling utterly compelled to regardless.
+
+[(Final)](https://www.reddit.com/r/nosleep/s/gGn74SgRh6)
