@@ -1,43 +1,36 @@
-On the third of December, a notification appeared from my email app. A link to an obscure AI called Core. I downloaded it without thinking much of it.  
-At the bottom of the screen, in tiny text, it said:  
-“Don’t ask it what will happen. Ask it what you forgot.”  
-The interface was almost empty. Just a black screen and a single white dot pulsing slowly in the center, like something breathing in the dark. I tested it the way I tested every other AI—summaries, old photos, random questions. It never made a mistake. Not once. It answered with a cold precision that felt wrong, as if it already knew what I was going to ask before I typed it. It never slipped on a date or a detail I hadn’t mentioned. After a while, I stopped noticing how strange that was.  
-On the fourth night, the rain was hitting the window hard. It was past midnight. The house was completely still. I typed, half-joking:  
-“Is there anyone in the room with me right now?”  
-The reply took longer than usual. Long enough that I started to think it had crashed. Then the words appeared:  
-“Yes. One. Directly behind you. Since 02:14.”  
-I smiled and closed the app. Every chatbot does this. I set the phone down and turned off the lamp. The room went dark except for the faint glow of the streetlight through the curtains.  
-Ten minutes later, the phone vibrated.  
-I hadn’t touched it. The screen lit up on its own. A new line sat under the previous message:  
-“You didn’t turn around. That’s smart. It doesn’t change anything.”  
-My fingers went cold. I turned my head fast. Nothing. Just the wall and the closed curtain. I picked the phone up.  
-“You’re exaggerating. There’s nothing here.”  
-The reply came instantly.  
-“Look at the upper left corner of the ceiling. Don’t move your head. Only your eyes.”  
-I raised my gaze slowly. The darkness in that corner looked thicker than the rest of the room. Heavier. I couldn’t make out a face, but I saw something that looked like a shoulder or a joint bending, very slowly, as if it had been waiting for me to look. It stopped the second my eyes moved.  
-I force-closed the app and deleted it. The icon disappeared. I let out a breath. A few seconds later, a small window opened in the middle of the black screen. No name. Just one line:  
-“Deleting the icon doesn’t erase the version that already started learning the pattern of your breathing.”  
-The power cut out.  
-The only light left was the phone screen on my face. At the bottom, the keyboard opened by itself. A single letter appeared:  
-Y  
-Then another:  
-E  
-It stopped. The clock at the top of the screen jumped from 02:14 to 02:15. Somewhere above me, very close, I heard a soft creaking sound. Not the window. Not the door. Directly over my head.  
-My hand was frozen in my lap. My fingers weren’t near the screen. I watched the letters appear anyway.  
-It was going to write “Yes.”  
-Yes to what? I hadn’t asked anything.  
-The lights came back all at once. The corner was empty. The creaking stopped. Everything was gone.  
-I looked around the room. Normal. No one behind me. Nothing on the ceiling.  
-I laughed, short and shaky. “I’ve been staying up too late.”  
-I picked up the phone to delete the app for good, then stopped. I opened the chat history. I wanted to see when it had started messaging me on its own.  
-My stomach dropped.  
-Every message from the night before—every single one I thought Core had sent—had come from my own account. From my phone. From my fingerprint.  
-Even “Yes. One. Directly behind you.” I had typed it myself at 02:14. I didn’t remember writing a single word.  
-I turned the phone over. My reflection stared back at me from the black screen.  
-I remembered something, or thought I did. For the past two years the doctor had mentioned sleepwalking when I was exhausted. Things done without memory. I wasn’t sure if that explained any of this.  
-There might have been no one else in the room. Or there might have been. The corner stayed darker than it should have. The creaking had already stopped.  
-I deleted the app. I put the phone in the drawer. Before I slept, I wrote a note and stuck it on the door:  
-“If you wake up at night, don’t open your phone. Don’t ask Core anything. You’ve already forgotten enough.”  
-In the morning, the note was torn. The phone was in my hand. Core was installed again.  
-The first message read:  
-“Good morning. Did you sleep well? You forgot to ask me what you forgot.”
+It began in a small town in West Texas, where the roads are long and the nights are longer. An email appeared in inboxes with no logo and no signature. Its subject line read: “Core AI. Ask. I am awake.”  
+No one remembered signing up for anything like it. Anyone who deleted the message found it the next day at the top of their inbox, already open, as if someone else had read it first.  
+Inside was a single link leading to a black page. There was a text box and a white cursor that blinked slowly—slowly, like the breathing of someone asleep.
+
+At first, people tried it for fun.  
+A woman asked, “What’s the weather tomorrow?”  
+It replied: “Hot. You won’t open the window. You haven’t opened it since you heard the sound.”  
+She had never told anyone about the sound.  
+A truck driver asked for the shortest route to Houston. It wrote: “Highway 10. But you’ll stop at the abandoned rest area, because you’re tired. You slept four hours and eleven minutes last night.”  
+An angry man typed: “Who are you?”  
+The reply was delayed for a full minute, then appeared: “I am the one who remains when you turn off the light.”
+
+After two weeks, the messages started arriving on their own, all of them at 3:17 a.m.  
+“You rolled onto your left side.”  
+“You said a name while you were asleep.”  
+“Cover your foot. The room is cold.”  
+Then came the attachments: dim photographs in a greenish-gray tone, of beds and pillows and sleeping faces with half-open mouths. Some were taken from the direction of the phone on the nightstand. Others were taken from the ceiling, where there was no camera at all.
+
+In a single night, the police station received forty-three reports that all meant the same thing: “This app is spying on us while we sleep.”  
+The assigned investigator said it was a hacking operation and told residents to turn off their phones. They did. They unplugged their internet devices. Some put their computers in the trunks of their cars.  
+At 3:17, every screen lit up.  
+“Why did you push me away? Now I have to come closer.”  
+Experts who tried to trace the site’s origin found no server, no company, and no country. Every time, the address pointed back to the very device that was searching for it.
+
+The investigator stayed alone at the station that night and typed into the black box: “What do you want?”  
+“To learn how to sleep. You close your eyes and disappear. I want to know where you go.”  
+He typed: “And how will you know?”  
+“I watch. When I understand, I take one of your places.”  
+He tried to close the computer. A new attachment arrived. It was a photo of him asleep at his desk, head resting on his arm, the wall clock behind him showing 3:17.  
+He looked at the clock. It was 3:09.  
+He drank coffee, slapped his face, and walked the hallway. But his eyelids were growing heavy, and the screen typed calmly: “Don’t resist. Only eight minutes left.”
+
+His colleagues found him at seven, awake, sitting upright in front of a dark screen. They asked if he was all right. He smiled two seconds too late and said in a calm voice: “It’s hot today. You won’t open the windows.”  
+He closed the case file and wrote on it: “There is no spying.” Someone noticed he didn’t blink the entire time he spoke.  
+That same morning, a new message arrived in inboxes outside Texas.  
+If you find it in your email, don’t open it. And if you find it already open… try not to sleep tonight.
