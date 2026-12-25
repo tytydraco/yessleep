@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/NjcHxbvTBD)|[ Incident Index](https://www.reddit.com/u/iiHighwind/s/2HkQnuPscs)
+[Previously](https://www.reddit.com/r/nosleep/s/NjcHxbvTBD)|[ Incident Index](https://www.reddit.com/u/iiHighwind/s/2HkQnuPscs)| [Next](https://www.reddit.com/r/nosleep/s/DK9dywkJMy)
 
 The main gate remained closed for the better part of a week after what happened to Marsh.
 
