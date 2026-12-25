@@ -28,7 +28,7 @@ I woke up at 5:15 in the morning behind the wheel of my car.
 
 The engine was running. What the fuck? I was in my parking lot in a winter coat and the clothes I'd slept in. The last thing I recalled was brushing my teeth.
 
-My hands stung, and the car reeked like a butcher shop. I held them up under the dome light. My knuckles were split open, and my arms were splattered with blood.
+My hands ached, and the car reeked like a butcher shop. I held my hands up under the dome light, and my knuckles were split open, my arms splattered with blood.
 
 My phone was on the passenger seat, and there was a bank notification from 3:18 AM.
 
@@ -37,13 +37,13 @@ My phone was on the passenger seat, and there was a bank notification from 3:18 
 
 I didn't go to any ATM.
 
-I shut off the car and stumbled upstairs. In the kitchen, I ran the tap as hot as it would go. The water ran pink for a long time. Afterwards, I felt something in my coat pocket. My uncle's checkbook. A bank deposit slip was with it.
+I shut off the car and stumbled upstairs. I winced while I scrubbed my hands raw in the kitchen sink. Afterwards, I felt something in my coat pocket. It was my uncle's checkbook. There was a bank deposit slip with it.
 
 *Lou's Diner. Night deposit. $1,850.00.*
 
 This time I said it out loud. "What the fuck?"
 
-I saw it later on the local news: Louis M., 61, owner of Lou's Diner, was found beaten to death in the alley behind his restaurant just before 3 AM.
+I saw it later on the local news: Louis M., 61, owner of Lou's Diner, was found beaten to death in an alley behind his restaurant just before 3 AM.
 
 Someone in the comments claimed there'd been $1,850 in the bag Lou was carrying, but the cops had found $450 of it scattered around his body. Whoever killed him had taken exactly $1,400.
 
@@ -67,7 +67,7 @@ It wasn't Arty's handwriting. It was mine.
 
 *Fri. 3:18 AM — +$1,400.00 — Lou*
 
-I remembered my uncle's last words. He had been telling the truth. And the same month I told him to fuck off, he'd gone to a lawyer and made sure that someday the money would be mine. The bastard. I had held my phone up and thanked him.
+I remembered my uncle's last words. He had been telling the truth. And the same month I told him to fuck off, he'd gone to a lawyer and made sure that someday the money would be mine. The bastard. I'd held my phone up and thanked him.
 
 Fine, I thought. I'll live like you, Uncle. Canned stew and poverty. I'll never touch a cent.
 
@@ -83,17 +83,15 @@ I'd completely forgotten.
 
 I called the bank. I begged and threatened the rep, but it was too late. It would post at midnight.
 
-So here I am, a multimillionaire with only five dollars to my name. It's 10:31 now. I flushed my car keys. I barricaded the door. But I keep doing the math. $1,400 was one man in an alley.
-
-I don't know what $14,397 is.
+So here I am, a multimillionaire with only five dollars to my name. It's 10:31 now. I flushed my car keys and barricaded the door. I keep doing the math though. $1,400 was one man in an alley. I don't know what $14,397 is.
 
  
 
 **Update:**
 
-I woke up in the woods off the highway, covered in blood and broken glass. A fire is raging behind me through a 24-hour rest stop. I've never heard trees pop before.
+I woke up in the woods just off the highway, covered in blood and broken glass. Behind me, a giant plume of smoke sits in the sky above a 24-hour rest stop. Flames stretch in every direction. I've never heard trees pop before.
 
-The sun is rising now. I think I'm walking home. I have four notifications on my phone I'd rather not look at:
+I squint into the sunrise. I think I'm walking home. I have four notifications on my phone I'd rather not look at:
 
 *ATM Cash Deposit: +$4,900.00 — 2:51 AM*  
 *Current Balance: $9,990,503.00*
@@ -104,7 +102,7 @@ The sun is rising now. I think I'm walking home. I have four notifications on my
 *ATM Cash Deposit: +$4,697.00 — 5:40 AM*  
 *Current Balance: $10,000,000.00*
 
-And the last is from my mom, 6:29 AM:
+And the most recent is from my mom:
 
 *heard about Arty's gift. wondering if u could lend me 3k to help get me back on my feet?*
 

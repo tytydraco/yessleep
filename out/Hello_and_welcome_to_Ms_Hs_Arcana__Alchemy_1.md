@@ -47,3 +47,5 @@ She said all this and to be honest it was the most tempting offer I had ever hea
 What followed next was just normal paperwork. She had to give me cash as a paycheck due to my predicament but the entire time I just had a feeling about her, be it cautious or uneasy I couldn't put my finger on it but for the pay and a somewhat free spot to sleep I couldn't say no. Once the paperwork was done she told me my first day was tomorrow so I would need to rest so she escorted me outside and around the building in which I found a small blue and red tent with what she promised inside. She then gave me my privacy and allowed me to rest which was the cap to a rather strange day but only if I knew what would follow. Inside as well in a small tin was a container of fried fish and mixed vegetables. I of course couldn't refuse a gift like this so I happily devoured it.
 
 Of course this is only the beginning and I have many more stories of my life and experience but some customers have walked in so I have to tend to them. Till the next time I write.
+
+[Entry 2](https://www.reddit.com/r/nosleep/s/NY2EemBwqE)

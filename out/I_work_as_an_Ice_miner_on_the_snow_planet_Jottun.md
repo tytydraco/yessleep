@@ -114,7 +114,7 @@ We were getting close to the garage when I heard a deep guttural roar in the dar
 
 “I thought it was just my imagination or something”, he said.
 
-That’s when I turned and saw two glowing white eyes staring back at us. I blinked for a moment trying to check if it was a momentary hallucination but then it blinked back. It was so tall it almost that its eyes felt part of the night, like if you gazed at it from a distance it blended into the starry night sky. It stood a few feet from the base’s light posts and around it, it seemed like it was swallowed by the dark. We froze, not knowing what to do or if we would have time to call someone at that moment. The fucking thing followed us all the way back to the base and it was standing mere feet from us. All I could think was Rick’s story of how it almost bent the truck’s door with one arm.
+That’s when I turned and saw two glowing white eyes staring back at us. I blinked for a moment trying to check if it was a momentary hallucination but then it blinked back. It was so tall that its eyes felt part of the night, like if you gazed at it from a distance it blended into the starry night sky. It stood a few feet from the base’s light posts and around it, it seemed like it was swallowed by the dark. We froze, not knowing what to do or if we would have time to call someone at that moment. The fucking thing followed us all the way back to the base and it was standing mere feet from us. All I could think was Rick’s story of how it almost bent the truck’s door with one arm.
 
 It roared again, this time loud enough to reverberate in our ears and Mills raised his gun but I had to stop him.
 
@@ -156,7 +156,7 @@ We were rearing to go when the realization hit us. 
 
 “Where the fuck is Donahue?”, one of the researchers yelled.
 
-The group that was with him looked around, doing a proper headcount and realized that they were a man short. I tried to remember where he or if he even started to run but I couldn’t, when the wind rolled in everything became caked in white and I never saw him. The head security guy was about ready to pull out despite everyone’s pleas, some even wanted to go out and search for him but by then the blizzard had gotten so strong the outside looked like a giant white wall. So he made the hard choice of pulling out before the blizzard got worse.
+The group that was with him looked around, doing a proper headcount and realized that they were a man short. I tried to remember where he was or if he even started to run but I couldn’t, when the wind rolled in everything became caked in white and I never saw him. The head security guy was about ready to pull out despite everyone’s pleas, some even wanted to go out and search for him but by then the blizzard had gotten so strong the outside looked like a giant white wall. So he made the hard choice of pulling out before the blizzard got worse.
 
 The rest of them were crying and screaming at him as we drove back to the base, begging him to go back and get Donahue but the option was obvious. A lot of us just refused to see it. We waited out the storm in anticipation, that had to be some of the longest hours of my life, having to sit there and just want nothing more to go out there and find him. It all happened so fast too, which is the usual with these things but I couldn’t imagine what Donahue might’ve been feeling.
 
@@ -198,7 +198,7 @@ I stopped one of the guards as they passed me and told him to look through his b
 
 “Just do it, please”
 
-He pulled it out from his side and peered through, had to adjust for a bit as he did. I was stealing glances between Donahue and him, my leg shaking in anticipation as I watched him. Some were already reaching the hill and started to climb. That’s when I heard the guard and mutter:
+He pulled it out from his side and peered through, had to adjust for a bit as he did. I was stealing glances between Donahue and him, my leg shaking in anticipation as I watched him. Some were already reaching the hill and started to climb. That’s when I heard the guard mutter:
 
 “What the hell?”
 
@@ -212,7 +212,7 @@ I realized then what felt so wrong about it, his yells didn’t seem natural. It
 
 “GET THE FUCK AWAY FROM HIM! THAT’S NOT FUCKING DONAHUE! GET AWAY FROM HIM NOW”
 
-The guard let out a shot with his gun and everyone stopped and listened to us. I was told to run back over, some stared back at us, back at him, not really sure what to do. Slowly, I saw them begin to retreat back towards us, Donahue still continued to yell at them for help. No changes, no nothing, it was like he was a broken record forced to sing the same tune over and over again. The others seemed to pick up on it as well, how unnatural he was and began running back and away from him for good.
+The guard let out a shot with his gun and everyone stopped and listened to us. I told them to run back over, some stared back at us, back at him, not really sure what to do. Slowly, I saw them begin to retreat back towards us, Donahue still continued to yell at them for help. No changes, no nothing, it was like he was a broken record forced to sing the same tune over and over again. The others seemed to pick up on it as well, how unnatural he was and began running back and away from him for good.
 
 I saw from where I stood, Donahue stopping, realizing now that they weren’t coming to him anymore. Next, I saw his body being lifted into the air, attached to his back was some spiky arm that looked like an insect, everyone saw it too. Donahue, it, whatever it was, let out a low guttural moan before both disappeared behind the hill and vanished in a cloud of snow.
 
