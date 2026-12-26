@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/2wAoZMDxC9)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/gGDZSX4nt5)
+[Previously](https://www.reddit.com/r/nosleep/s/2wAoZMDxC9)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/gGDZSX4nt5)| [Next](https://www.reddit.com/r/nosleep/s/6dFvnN9UTY)
 
 "Mister?"
 
