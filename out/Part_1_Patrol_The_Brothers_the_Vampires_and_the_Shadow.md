@@ -131,3 +131,5 @@ I wasn’t sure how to comfort them. Their reality just broke. They were in shoc
 “What? No, you were like that first and that’s why I acted like that.” I said to the ancient benevolent entity that, until now, I dared not question.
 
 We looked at each other in our normal silence, both registering that for two years we both thought the other had a serious personality causing the other to act the same way back. Then we both just smiled at each other as if we’d done it a thousand times before. As the first glimmer of sunshine began to beam over the horizon Shadow vanished. Now I’m left alone with just my coffee to sip on.
+
+[Part 2](https://www.reddit.com/r/nosleep/comments/1yuf6tm/comment/19uqax2r7egf6/?screen_view_count=2)
