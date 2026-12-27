@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/BxjUZJm3C7)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/q4XKHENdJL)
+[Previously](https://www.reddit.com/r/nosleep/s/BxjUZJm3C7)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/q4XKHENdJL)| [Next](https://www.reddit.com/r/nosleep/s/FH3sCbmWWc)
 
 I had to go down to headquarters a few weeks after the incident at the main gate. The officer investigating the shooting had a couple of questions regarding the account I'd given him of what had happened that morning. One of the things he wanted to know was why I hadn't sent the men out through the pedestrian gate to recover Marsh. I told him what I'd seen in the guardhouse and explained that we hadn't been able to work out how the woman had got into the building.
 
