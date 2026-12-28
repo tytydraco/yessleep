@@ -1,3 +1,5 @@
+He’d been dead over two years by then.
+
 It went on for two or three months, I guess. Every night, when my wife was too tired to keep her eyes open, she’d lie there silently begging him, over and over, to keep an eye on me for a little while.
 
 His name was Binzi. We grew up in the same village. He was two years older than me.
