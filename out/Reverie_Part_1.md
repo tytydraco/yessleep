@@ -20,7 +20,7 @@ The kettle clicked on. I moved around the kitchen, preparing breakfast to the fa
 
 Two pairs of footsteps came racing down the stairs.
 
-Suzie and Liam appeared around the corner, their matching auburn hair catching the sunlight as they hurried towards the table. They arrived, armed with knives and forks, demanding breakfast before I'd even finished turning the bacon over. I couldn't help smiling.
+Suzie and Liam appeared around the corner, their matching auburn hair caught the sunlight as they hurried towards the table. They arrived, armed with knives and forks, demanding breakfast before I'd even finished turning the bacon over. I couldn't help smiling.
 
 "Good morning, you two." elation carried in my words.
 
