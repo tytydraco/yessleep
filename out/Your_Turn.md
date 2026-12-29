@@ -1,3 +1,5 @@
+I couldn't do it. I tried, I'm sorry.
+
 Hear me and be warned.
 
 I lived my life normally like you. I had a life, things I enjoyed doing, friends I shared jokes with, people I loved. I had my life, until it was taken.
@@ -38,7 +40,7 @@ I nodded and let the man get back to his shift. Curiosity pulled me into the dar
 
 I approached him and observed his body. It was a grisly sight as the etchings in his flesh were crudely carved and ran all over his torso, from his waistline up to his neck. The more I looked the more I saw a pattern. In between the shapes were letters I recognized as Latin. I scanned his body until I found an uninterrupted phrase and read it.
 
-The man’s hand reached out and grabbed my collar as his eye fluttered open revealing a milky opaqueness.  I stumbled back but his other hand grabbed the other side of my collar, pulling me in close to him.
+The man’s hand reached out and grabbed my collar as his eye fluttered open revealing a milky opaqueness.  I stumbled back but his other hand grabbed the other side of my collar, pulling me in close to him.
 
 “The offering is accepted” he said delightfully oozed through dreadful breath. I broke his grip and stumbled to the floor as he caught himself on the railings of the hospital bed facing me. He grinned at me before he fell limp and tumbled out the bed, flopping to the floor as IVs and tubes were ripped out of him. Nurses rushed in, cutting on the lights and helped me to my feet. I had never seen a dead man come back to life.
 
@@ -84,7 +86,7 @@ I didn’t know how to explain, I still don’t. I tried to explain but she woul
 
 “I don’t- I didn’t?” I asked her.
 
-“Ive seen it!” she yelled. If anybody saw the shit you were looking at, you would be destroyed. WE would be destroyed”
+“Ive seen it!” she yelled. If anybody saw the shit you were looking at” she cried. “Its disgusting, you’re going to be put on a watchlist.”
 
 Our trip was cut short as we made our way back to the city in silence. Once back, my wife headed upstairs and shut the door. I stayed downstairs, running over the events in my head. I didn’t even know stress could do something like that; there’s no way it could.
 
@@ -110,10 +112,14 @@ We made our way upstairs to my bedroom as she commented on the state of the plac
 
  
 
-*Asmodee vocem meam audiat*
+*Vashalem vocem meam audiat*
 
  
 
-I am sorry. I have lied to you. This is not just a warning. It is an apology, a guide, bait. I was visited in my dreams by the entity that has turned my life into this, and it gave me an option. Continue on in the turmoil I was in or do to others what has been done to me. I am so sorry stranger, but I can’t keep on like this. I need release.
+I truly am sorry. I have not been honest with you, not entirely. This is a warning, but it is also more than that. It is an apology, a guide, bait. Whatever is happening to me, something is doing it and it visited me.
 
-You’ve read the phrases throughout this post, if not out loud, you have in your head as I did and unfortunately that is good enough. It is now a part of your life, attached to you. The offer I prepared will be accepted upon your recital. It’s your turn, best of luck.
+It visited me in my dreams and showed me my life without the despair I had been thrown into. It also showed me how much worse it can get. This thing gave me an option, continue until I ended up as the monster it showed or do to others what has been done to me and have my life returned to me. I am so sorry stranger, but I can’t keep on like this. I need release.
+
+I posted this and my life got better, for a time. I thought it was safe. I took down the post to prevent further harm being done, and as quickly as I did that, this entity crawled back into my life, infesting it.
+
+Theres no escaping it, you must succumb. You’ve read the phrases throughout this post, if not out loud, you have in your head as I did and unfortunately that is good enough. It is now a part of your life, attached to you. The offer I prepared will be accepted upon your recital. It’s your turn, best of luck.

@@ -1,6 +1,6 @@
-This is a writing exercise I did whilst I was in juvie, the psychiatrists there called it “narrative therapy”: basically, I would write my past in the form of a story, in hopes of recontextualizing it. I left juvie years ago after I was rehabilitated, and never showed this story to anyone, as I thought they would believe me to be crazy, but I think it is fair to assume my experience will be taken more seriously in this place.
+I left juvie years ago after I was rehabilitated, and never told the things I am about to say to anyone there, as I thought they would believe me to be crazy, but I believe it is fair to assume my experience will be taken more seriously in this place.
 
-This is all, I hope my tale gives you some enjoyment, in spite of everything in it.
+This is all, I hope you can help me make sense of what just happened to me when I was a child, and the strange events that took my family from me.
 
 “My two parents are not currently present in my life, and I am still wondering if it was my fault, and if I hallucinated everything that happened just like my doctors suggest. I come close to believing their words when we consult during the day, but every night, when I am alone with my thoughts, I can remember how things actually happened, and I still feel like I can summon them with a single plea to the wind.
 
@@ -78,3 +78,5 @@ I do not know for how long I just stood there, just looking at the carnage aroun
 
 I was taken to juvie, and here now I reside, waiting for what the state will do to me.”
 
+  
+  

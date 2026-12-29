@@ -61,3 +61,5 @@ Ooh deadly, I knew this was going to be interesting! No wonder they need Mom at 
 *"Experts are trying to come up with some proper numbers. The most important thing is not to worry. The last thing we need is overloaded hospitals. That'll cause a whole other crisis entirely."*  
 Hmm, I don't like the sound of that. I don't want Mom to be gone too long, I don't do well by myself. Not all night long anyway.
 
+  
+[Part Two](https://www.reddit.com/r/nosleep/s/fdhVRYyH9T)

@@ -163,3 +163,5 @@ I typed back, "Still here. Soup tonight."
 I didn't tell her about the phone, or night. It's tagged. It's dated. It's on the shelf where I can see it, still charging. Whatever you left it here for, you can come back and claim it any night you want.
 
 If you happen to read this, I'll be here at the desk. I'm always at the desk. And I'll remember your face, even if no one else does.
+
+[Part 2. ](https://www.reddit.com/r/nosleep/s/NsCjwihHpB)

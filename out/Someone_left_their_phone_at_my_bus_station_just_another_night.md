@@ -1,3 +1,5 @@
+Part 1: https://www.reddit.com/r/nosleep/s/fqCBBVyiJa
+
 Well, another night at the bus station.
 
 Thursday, eleven o'clock, your phone was still on the low shelf behind me. I unplugged it yesterday, sitting at a hundred percent, screen was dark, tag blank-side out. No calls. No texts. I checked it when I clocked in, same as I checked it Wednesday. A hundred percent doesn't go anywhere.
