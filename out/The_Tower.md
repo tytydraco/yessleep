@@ -1,132 +1,116 @@
-I miss her everyday. I have spent so long working that i didn't realize the repetition in my tasks. She would ask about everything i did and i would be so vague. I wish she was here again so I could tell her what it was like. Staring up at the night sky. The fog hiding the trees below. The music on the radio. I should have taken more time off work. I'm so tired. I've been sitting here for so long.
+Nobody knows where it comes from or where it returns to. What we do know is that every year, on the thirteenth of August, in Lancaster County Pennsylvania, it appears for exactly three days: A large, gray stone tower. Naturally, fascination and speculation gripped the public, as well as every governing body in the world.
 
-I worked with two other towers at the park. We would call in every hour to make sure we were doing fine. A mandatory mic check. Half past midnight, Tower A wasn't responding. My friend in Tower C said he would go check on them. Which is highly forbidden but he went anyway. I never did hear back from either of them. Eventually the radio made a sound and i jumped over to answer.
+Growing up in the county twenty years ago, I remember the soldiers walking our streets. And the sprawling military base that encircled the monolith. For a while the government tried to understand it, to truly grasp this disappearing structure. They sent scientists and soldiers to investigate and gather data. But unlike the monolith, those men and women disappeared for good. Eventually they defunded the research and dismantled the base, leaving a single stark directive for the world: **Stay away from the tower.**
 
-"Hello? Tower C?"
+ After that, theories were all that were left. Some thought it was an alien space ship, a portal to other dimensions, the tower of Babel, etc., etc. Some, particularly those of the county, began worshipping the tower as a god itself. What do I think it is? I still have no idea. I hope by writing this out, I can begin to rationalize what I experienced, and what I’ve seen after ascending the tower.
 
-Nothing.
+I didn’t climb the monument looking for God, aliens, or a new dimension to explore. I went there looking for the only person left in this world that mattered to me.
 
-"Tower A, this is Tower B, respond."
+I remember our wedding day. My wife, Anna, wore this beautiful, white, long-sleeve, lacey flowing dress, with a veil that accentuated her beautiful brown hair and caramel skin. Her smile never failed to fill my heart with hope. At that time, Anna was the most beautiful person I’d ever seen. That was before our daughter Ariel was born.
 
-A slow wheezing voice that dragged its words, like an old man who heavily drank and smoked his whole life replied.  
-"Goneeeeee."
+She was a perfect combination of her mom and me. Our precious baby girl. Those six months were the best of my life. We both would dread those cries that would stir us from our peaceful slumber. But now I’d give anything to have them back.
 
-"Repeat? Hello? Who are you?"
+ The doctor called it SIDS. No real explanation. Just an uncomfortable conversation and the world’s smallest coffin. Our baby was gone forever. I never saw my wife smile again.
 
-"A deceiverrrr. Like themmm."
+The months that followed were a blur of quiet sobs and numb dissociation. We had both become ghosts in our own house, speaking only in pained whispers and worried glances. That ever present emptiness became our normal. Anna’s absence on that fateful afternoon was unmistakable. It didn’t take me long to guess where she’d gone.
 
-"Okay you can stop fucking with me now. You got me!"
+My wife was my complete opposite—an eternal optimist who saw the good in everything and everyone. The average person feared the unknown of the tower; Anna looked beyond that. She genuinely believed the tower was a stairway to heaven. Like it was a way to reunite with the people we’ve lost. Now, my gut told me that Anna had gone to the one place she could never return from. 
 
-"They will responddddd."
+Between frantic calls, texts and voicemails to my wife, I was packing a bag. Life took my child, but I refused to lose Anna too. Within a few minutes, I was in my truck, speeding through the winding back roads. My knuckles turned white as I gripped my steering wheel, like I was hanging onto it for dear life. In the distance, I could see it: that monolithic cyclopean affront to architecture. Its leaden, matte-like surface swallowed the afternoon sunshine, giving it an almost two dimensional look. Without any buildings to break up its scale, it became deeply disorienting to gaze upon. My heart hammered against my ribs as I pressed the gas pedal into the floor.
 
-I was going to say something else but then i heard it. The scream of my late spouse, out in the woods below. Far off. Possibly from tower A. I ran through the door that lead to the tower balcony. A place to look down for any hikers or other park rangers. Before i had even grabbed the railing, a voice came through the radio. Her voice.  
-"I'm lost, Aaron. Help me."
+Bringing the truck to a screeching halt, I killed the engine, ripped my seatbelt off, and grabbed my backpack. I jumped out and scanned the area. Besides the tower, it was a relatively barren field with some beer bottles littered throughout. Probably from teenagers thinking it’d be “fun” to get drunk next to the alien monolith. Fifty yards away, I spotted a light blue sedan with the driver side door still open. 
 
-I turned and walked back to the radio. I sat at my chair, angry. Like this was all a prank.  
-"This isn't funny. Tower A? Is this you??" I say with some irritation and worry.
+“Fuck.” I whispered. 
 
-"I think I am trapped here. My soul. How we used to walk these trails together, Aaron. You never were the spiritual type."
+I sprinted toward Anna’s Toyota Corolla, praying I was wrong—praying I’d find her still inside. So I could pull her into my arms and tell her everything would be okay. When I reached the empty car, tears burned my throat, and a sharp ache gripped my chest. 
 
-I sat there in a stunned silence. I felt the tears gather in my eyes. I didn't have to ask for proof it was her. She gave it herself. She never spoke to anyone besides me about being spiritual. She felt embarrassed by it.  
-"Where are you?" I say into the microphone.
+"Goddammit, baby," I choked out.
 
-"I am in a tower like yours. But it's empty. You showed me those floodlights once. Turn them on so i can find my way back to you. This fog is so dense."
+ Slowly, I turned toward the tower. Up close, the air felt heavy, and a suffocating silence coiled around my neck like cold tendrils. Nothing seemed to grow within 15 yards of the ashen monolith. The sunlight itself refused to reflect off its matte surface. It stood there entirely inert and inscrutable.
 
-"Your way back? You're dead. You've been dead for so long." I say despite my tightening throat.
+The only break in the pore-less gray stone was a set of stairs that coiled around it like a snake. Each step was a slate as smooth as the tower itself. The tread of the steps stopped at the edge of each riser, retaining the smooth surface area. Sharp little shadows moved along those edges as the sun traveled west. There wasn’t a single scuff or scrape to indicate that anyone had treaded these railingless steps before… including my wife. 
 
-"Oh honey, I'm so sorry. I know we can't meet again. But i think my soul can move on if-"  
-And her voice stops. I shout into the microphone "Hello? Hello??" before the old mans voice returns.
+The air itself shifted as I placed my boot on the first step. I pressed my left hand on the tower. Its smooth stone was as cold as a corpse. A stark contrast to the humid August heat. A sense of dread washed over me as if I was willingly walking into my own tomb. Every bone in my body was screaming at me to turn around. To go home and just crawl into my bed. But if I didn’t go up, Anna wouldn't come back.
 
-"What are you doingggg?"
+What felt like hours passed as I climbed. Slowly, almost imperceptibly, the pitch of the stairs got steeper and steeper until I was forced on all fours crawling upwards. My calves burned and my lungs heaved as sweat stung my eyes. I kept telling myself I was almost there. *In just a couple more turns, she will be there.* 
 
-"Who is this?? Put my wife back on!"
+Up there, the hot summer breeze turned into a violent gale that whipped my limbs, threatening to peel me off like a scab and be thrown onto the dirt below. My body reached its limit when the contents of my lunch began to crawl its way back up my esophagus. Barely managing to turn my head in time, I began to retch, emptying my stomach into the open air. Wiping my mouth, I made the mistake of looking down for the first time since starting this journey. 
 
-"Your wife is not hereee."
+The Lancaster farmland below looked eerily flat. Like a painted canvas that was stretched too thin. Worse, the tower itself warped beneath me. The steps coiled down like a snake preparing to swallow its prey whole. My stomach lurched as I felt a strange pull urging my way down. Almost as if the tower itself was attempting to pour me out to the ground below.
 
-"Then who is that?? Who are you?!"
+Gasping, I hurriedly turned my head away, flipping over and lying flat on my back. My hands pressed once more against the tower’s wall and the stone beneath me. My eyes raced from side to side as I started hyperventilating. I still couldn’t see where the tower ended and the sky began. Squeezing my eyes shut with my heart hammering in my chest, the exhaustion finally took hold as I succumbed to unconsciousness. 
 
-"A deceiverrrr. Like-"  
-I shut off the radio and walked back out onto the balcony. I had never shut the door and hadn't noticed the cold air leaking in until just now. I turned on the flood lights. I went back to the radio and turned it back on, to hear her voice mid sentence saying "-it! I see it, Aaron! I'm on my way!" She sounded so relieved. So happy. Before i could answer, the old mans voice returned once again.  
-"You are a foool."
+ When I finally came to, the first thing that hit me before I even opened my eyes was the temperature. The hot August gale was gone, replaced by a biting cold that sunk its teeth into every area of my exposed skin. Yet the air hung dead and motionless. Forcing my eyes open, the only thing waiting for me was even more pervasive darkness. I couldn’t see my fingers. I just felt the heavy, stagnant chill that clawed all around me. As if I had awoken inside the bowels of some great dead beast.
 
-I shouted in angered denial.  
-"That's my wife! I know it!"
+I wasn’t sure what I should do next so I did the only thing that I could: I kept climbing. The stone on my hands and feet became a lifeline as I fumbled around, making sure my hand found purchase before moving up again. Before long, I had developed a steady rhythm despite the numbing pain that enveloped my fingertips and nose. Snot pouring down became a strange comfort combating the harsh bitter cold. 
 
-"You know nothinggggg. You will dieeee here."  
-Every word he spoke sounded like it hurt him physically. But i heard no grunts of pain.
+I was making good headway before something caught my attention. A strange almost imperceptible sound that I couldn’t quite make out. Each step I ascended, the noise crept up louder and louder until I could tell what it was: It was a baby crying. My careful climb turned reckless as tears fell from my eyes. A smile spread across my face as I had thought at that moment that Anna was right.
 
-"Give me a straight answer then! Who are you?? How is my wife here!??"
+“Hold on Ariel! Daddy’s coming! You don’t need to cry! I’m here!” I yelled. 
 
-"Old. Oldddd. We are Oldddd. Your wife is dead. Deaddddd. They lie to youuuu."
+Suddenly the crying stopped, replaced only by a suffocating silence. 
 
-"Who lies? If that isn't her why does it sound like her?"
+“Don’t leave me please. I’m sorry.” I sobbed as I curled into a ball hugging my knees to my chest as tears fell onto the stone underneath me.
 
-"She was missing. Them found her."
+ My solitary moment of self-pity shattered at a sound from the darkness right below. A gargling and gasping noise from something that I was certain wasn’t human.
 
-"Them?"
+“D..ON…T C..RY DA…DD…Y’S CO….M..ING.” It spoke.
 
-"Them. We. All of us. Ate herrrrr. Screamiiiing."
+As a searing hot pain shot up my ankle as if I was being branded like cattle. I cried out as whatever it was pulled hard, a wet ripping sound echoing as it yanked me further down the steps. Adrenaline filled my veins and my heart pounded in my chest as I kicked out with all my might.  connecting with something soft and rubbery. It dislodged from my ankle leaving a warm wetness in its wake.
 
-I was about to turn off the radio before her voice came back through.  
-"I see the lights Aaron! I'm so close!"
+“Y..OUR… F..AU..LT.” It gargled out.
 
-Without responding i turned off the radio and walked back towards the balcony to see if i could locate her. The voice came back through.  
-"Do notttttt open that doorrrrrr."
+Trying to ignore the pain in my ankle, I moved as fast as I could up the steps, trying to make distance between the scraping stone behind me. I refused to die there, to let myself be swallowed by the dark and that thing. I promised Anna we would die together.
 
-I spoke to myself as i slowly turned to face the radio.  
-"I turned that off."
+   
+That’s when my hand met something that wasn’t stone. It was warm, wet, and fleshy, pulsating under my palm as my grip slid across soft bits of hair. I recoiled with disgust as bile crept back up my throat. Barely able to swallow it down, I reached back out to feel the “step” again. There was no mistake. It was shaped exactly like the stone steps before it, but it was the polar opposite to the hard, cold surface.
 
-"It doesss not matter."
+For the first time, I was glad I couldn't see what I was touching. I pushed upward, each sickening step squelching beneath me, until a warm, orange-red light finally shone through the dark. A sense of hope surged through my chest. I truly believed that Anna would be right there just past the light. Waiting for me with a smile, holding our baby girl. 
 
-From the other side of the room, i could now see something even worse. The radio was not plugged in. It never had been. The confusion had gone on long enough. I didn't need a rational answer. I needed to be ready. "Why are you helping me?"
+Instead, I had crossed the gates of hell. Stepping onto the top of the tower, I found rows of what looked like trees that swayed in the red lit orchard—except their trunks were giant legs that stopped at the ankle. The branches were grotesque, elongated fingers, snapped at multiple joints with smaller, crooked digits sprouting from the breaks. Scattered around the roots like fallen fruit were human eyes, ears, noses, tongues, and lips, with nothing to show they had ever belonged to a whole.
 
-"I choseeee to."
+In the center of these rows was one tree that stood much taller than the rest. At the base was a man. He appeared to be raking at the discarded bits of human matter that fell from the blossomed digits. Each time, they left a wet pop that reverberated in the open air. My heart began to pound against my ribs. A primal fear gripped me as I noticed what he was wearing: the same jeans, boots, and flannel I was. I had to get out of there.
 
-"That's not my wife is it?"
+I spun around to run, but the way back down was gone. Frantically, my eyes darted back and forth until I finally looked up. Floating in the sky above this top of the tower, a staircase continued upward. I had to find a way onto those steps.
 
-"Nottttttt your wifeee."
+Despite the white-hot pain in my ankle, I kept my feet light and silent until I spotted the base of the staircase right behind the central tree. All I had to do was sneak past him, get up the steps, and Anna would be on the other side.
 
-"My wife is dead." I said as if to confirm it to myself instead of actually asking. The voice answered regardless.
+I was no more than ten or fifteen yards away when he suddenly stopped raking and stood eerily upright. I froze to make sure he hadn't noticed me. Then, with a sickening snap, he spun his head 180 degrees around. What greeted me wasn’t my own face, but a gaping hole where a face should be, slowly oozing something thick and black down his neck and chin.
 
-"Deaddddd."
+Keeping my eyes locked on him, I backed faster toward the exit. With several audible crunches, he rotated his head upside down, flipped his torso around, dropped onto all fours, and galloped at me at an unnatural speed.
 
-"What is that then?"
+He caught up in seconds, grabbing my injured ankle. I slammed into the ground headfirst with a loud thud. All I could see was stars as the thing mounted me, wrapping its fingers around my throat and squeezing. When my vision finally cleared, I threw a few last-ditch punches, flailing wildly until my left hand disappeared into its gaping face-hole with a sickening squelch. Hot black fluid poured from the orifice directly onto my face as its grip loosened on my neck. I yanked my hand free and began to crawl away, kicking wildly at it with the stairs just a few yards ahead.
 
-"Themmm. Weeee. Older than the treesssss."
+It didn’t stay dazed for long. I felt it skitter up my legs and back. It seized my left pinky and ring finger and bent them backward with a devastating crunch. I screamed in pain, flipping onto my back and kicking at it with everything I had. Its hands clacked furiously at me. My fingers brushed a fallen flesh-branch on the ground. I grabbed it, and when the creature leapt at me again, I shoved it deep into the back of what I assumed was its throat. It recoiled, clawing frantically at the foreign object lodged in its flesh 
 
-"How do i stop it."
+I didn’t give it time to recover. I was already scrambling up the steps out of there, praying it wasn’t smart enough to follow.
 
-"You can not. Leaveeeee."
+It didn’t take me long to claw my way up the final step of this staircase. Looking at the desert expanse before me. The heat that blistered my skin was a stark contrast to the cold wetness below. Throughout the expanse was a series of marble faceless statues that depicted a little boy doing various activities: school work, throwing a football, and opening gifts. Some depicted older adult statues ridiculing and hitting the boy. There was a melancholy that radiated deep into me from these specific statues.
 
-I understood and grabbed my coat. I walked out to the balcony and quickly descended the steps to my ranger car down below. About halfway though i remembered that i left the car keys on top of the radio. I ran back up the stairs, grabbed them and quickly came back down. Before reaching the grass, at the bottom, i saw my car and stopped. The hood illuminated by the moon and shrouded faintly by fog. On the other side of the hood of the car was a head peaking over. On the head were two very small horns. I could only see the head from the eyes up. The skin was pitch black. The eyes were wide and human. It was just crouched behind the car peaking over at me. I stood there, still, as it sat there, still. Despite my terror, i got a hold of myself and turned, running back up the stairs, all the way to the top. I didn't hear it chase after me. I heard no grass move or steps creak aside from my own. I turned as i reached the door, to see behind me.
+The statues began to shift from that same melancholic boy as I walked, blood oozing out of my ankle, wetting the sand beneath my feet. A man buying his first car, getting ready for his first date, etc. It wasn’t until I reached one statue depicting that same boy on his wedding day that I stopped. I recognized who the now-grown man was. 
 
-There at the corner of the stairs just below me, it was peaking around the corner. It's head perfectly horizontal. As if it was tilting its entire body behind the corner of the stairs. It's eyes still wide and human looking, staring at me. My heart raced and i felt it pulsing in my head. I backed up slowly and shut the door behind me, still never hearing it move once. I put my desk in front of the door and blocked off the windows around me. Once again the voice came over the radio.  
-"You can not. Leaveeeeee."
+Walking deeper into the heated sands, I saw one statue that stood much larger than the rest. A statue depicting a family. There was a short, faceless woman cradling a baby. That same man has his hand around her waist, looking down lovingly at their stone offspring. I turned towards the expanse before me. I couldn’t see the steps out of there so I stepped further into the sands.
 
-"What was that!?"
+That was when I heard a sudden sound of scraping and cracking, causing me to turn around when I did. Each statue was now looking at me, following closely behind. For some reason, I didn’t feel fear at that moment. But instead, something almost resembling peace came over me.
 
-"Them. Weeee."
+I limped further towards the light that illuminated the desert sands. Then I was forced to shield my eyes from its blinding radiance. The heat shifted into a warm gentle breeze that hugged at my skin. And the light finally died down to a gentle glow. I dropped my hand and found myself standing in a field of tall, soft grass. No longer could I feel the pain in my ankle.
 
-"You're one of those things??"
+Sitting in the field 20 yards away, a woman was on her knees with her hands over her face. It was Anna. That beautiful brown hair had gotten all mangled up and her jeans and shirt were in tatters. Cuts and bruises were scattered all throughout her body. Likely from her own tribulation. I sprinted faster than I ever had before.
 
-"Yessss. Weeeee."
+“Anna! Baby! I’m here! Are you okay?” I yelled.
 
-"What do i do!? How do i kill it?!"
+“Ariel isn’t here. My baby isn’t here,” was all she could choke out before she continued sobbing. I stopped myself before nearly falling from my running. Gravity let me stumble enough to finally touch Anna again. She was here. She was okay.
 
-The voice was silent. And before long, my wife's voice came through the radio again.  
-"Open the door, Aaron." "Open the door, Aaron." "Open the door, Aaron." Open-"
+“I know, baby. It isn’t your fault,” I managed to choke out through tears of my own. We sat there holding each other for hours, sobbing until exhaustion eventually took hold of us. We passed out in each other's arms. 
 
-I took a rubber mallet i had by the door and smashed the radio in two swings. The sound of the metal breaking was hardly over before i could hear her. "Open the door, Aaron."  
-She was outside. In my peripherals, i could see through the window on the door that something was standing there, staring at me. I was about to look before a cheap Walkman beside my radio turned on, the voice grating through the static.  
-"Do not."
+When we awoke, we were both lying together in the open farmland of Lancaster, Pennsylvania. There were beer bottles scattered around our bodies. We had somehow made it back. She was back with me.  The tower was nowhere to be seen.
 
-I refrained from looking at the door. I calmly walked over to the table and sat down. I opened the back of the Walkman and confirmed what i remembered. It had no batteries. Regardless, not even having to press the button to speak, I asked.  
-"What do i do?"
+ We both spent a few days in the hospital. Police officers took our answers to their million questions. Other government agency officials managed to ask even more. The time spent in interviews, tougher and spare from Anna, felt longer than our hospital stay. We were both allowed to go home once they accepted that our experience left them with more questions than ever. But we both couldn’t rationalize what had happened to us. 
 
-"Waitttt."
+We spent the following months less than ghosts for once. I would cry over how we could have lost each other. She would do the same. As if losing our daughter wasn’t hard enough. We somehow lived, and Anna wouldn’t take that for granted again. That scare ended up bringing back some light to our lives.
 
-"For?"
+Laughter filled the rooms of our home again. It was like we were approaching a sense of normalcy amidst our grief. We’d look at each other, remembering how we’re still here in spite of everything. Even though it wasn’t Anna’s true smile, it was something close to it. She’s still the most beautiful woman in the world.
 
-"The Sunnnnnn."
+She encouraged me to write about my experiences with the tower.
 
-It's 4am. I am still waiting. I'm really hungry and remembered I left my food in the car. No way I can get that. It's still there in my peripherals. It hasn't moved all night. I just have to wait a little longer. I don't know what i will do tomorrow. I have no doubt I will make it to sunrise. But what happens tomorrow night? Or the week after? This might just be my life now. I have a friend a few states over. But i don't want to give everything up. I will come back to work. If i have to do this every night, i will. I will not run.
+“In hopes you’ll be able to finally sleep well at night,” Anna had said. Despite improvement in other areas, I still struggled with that since the tower. So I did just that. But that was just what I went through. Hopefully someday, she’ll tell me about what happened or even do the same. Until then, listen to my warning: **Stay away from the tower.**

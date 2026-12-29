@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/t39SqU4opy)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/vntQ6BFAwe)
+[Previously](https://www.reddit.com/r/nosleep/s/t39SqU4opy)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/vntQ6BFAwe)| [Next](https://www.reddit.com/r/nosleep/s/2RXFoNDqAu)
 
 I was going through some documents with my adjutant, Clarke, one morning when Patty came into my office.
 
