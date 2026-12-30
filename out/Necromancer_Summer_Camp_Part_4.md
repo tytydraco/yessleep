@@ -1,5 +1,4 @@
-[Part 1](https://www.reddit.com/r/BloodcurdlingTales/comments/1w1fykn/necromancer_summer_camp/) [Part 2](https://www.reddit.com/r/nosleep/comments/1qnvpd7/necromancer_summer_camp_part_2/) [Part 3](https://www.reddit.com/r/nosleep/comments/1tkxc8t/necromancer_summer_camp_part_3/)  
-
+[Part 1](https://www.reddit.com/r/BloodcurdlingTales/comments/1w1fykn/necromancer_summer_camp/) [Part 2](https://www.reddit.com/r/nosleep/comments/1qnvpd7/necromancer_summer_camp_part_2/) [Part 3](https://www.reddit.com/r/nosleep/comments/1tkxc8t/necromancer_summer_camp_part_3/)
 
 The next thing I remember, I was fighting my way out of a groggy haze. It took all of my willpower just to open my eyelids, but the sunlight scorched my eyes, causing them to seal involuntarily again. I fought back, and this time endured the pain of the blinding light. My vision was still fuzzy at first, but when it focused, I could see my body—in the hands of a hooded stranger. Black-gloved fingers dug into me as I was cradled in his arms. I was powerless to move. Not even my lungs or tongue had the authority to act.
 
@@ -111,7 +110,7 @@ Simon looked around and then to the piles beneath him. He grabbed a long, crooke
 
 Reluctantly, I got to my feet and trudged over to the sorcerer. I held out my hand, and he placed the ivory rod carefully into my palm.
 
-“This is a bone wand. It will only obey your command. Some magic is learned from tomes, but this is a focus for the wild magic that innately surges through you. You will know how to use it in time.”
+“This is a bone wand. It will only obey your commands. Some magic is learned from tomes, but this is a focus for the wild magic that innately surges through you. You will know how to use it in time.”
 
 The wand seemed to hum instantly upon making contact with my flesh. A rush of energy coursed through my veins. Pure ecstasy resonated within me. I had almost forgotten about my dire situation.
 
