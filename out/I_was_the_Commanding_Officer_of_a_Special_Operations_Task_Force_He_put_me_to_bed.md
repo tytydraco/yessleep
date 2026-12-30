@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/ikoC6G7kCx)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/vntQ6BFAwe)
+[Previously](https://www.reddit.com/r/nosleep/s/ikoC6G7kCx)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/vntQ6BFAwe)| [Next](https://www.reddit.com/r/nosleep/s/sv5GKnvEXN)
 
 The little girl came back to my office the following afternoon. Clarke was the first to see her, having spotted her standing on the ceiling outside the office whilst he was on the phone with one of the company clerks.
 
