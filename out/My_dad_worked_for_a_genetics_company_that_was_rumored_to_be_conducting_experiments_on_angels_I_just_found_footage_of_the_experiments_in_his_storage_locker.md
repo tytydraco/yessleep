@@ -236,6 +236,8 @@ My mom called, but I didn’t answer. She left me a message.
 
 “Is everything okay?” she asked. “Please call me back as soon as you get this and let me know you’re not hurt.”
 
-That reporter, Jeannie, had written back to me, too. She’d asked me if I wanted to meet for coffee. Before I meet her, though, there are still three more videos on that CD in my laptop I haven't watched yet.   
-  
+That reporter, Jeannie, had written back to me, too. She’d asked me if I wanted to meet for coffee. Before I meet her, though, there are still three more videos on that CD in my laptop I haven't watched yet.
+
 I want to watch them, but I’m scared of what I might see. I’m scared of what my dad might have done. 
+
+[Part 2](https://www.reddit.com/r/nosleep/comments/1ywszwm/my_dad_worked_for_a_genetics_company_that_was/)
