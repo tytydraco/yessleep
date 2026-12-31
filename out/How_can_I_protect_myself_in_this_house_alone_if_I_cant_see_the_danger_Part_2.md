@@ -1,6 +1,5 @@
 [Part One](https://www.reddit.com/r/nosleep/s/BfGstCczTc)
 
-  
 *'Harrowing video evidence of the Brownsville Virus has come in from Washington.'*  
 *'Sufferers reportedly experiencing severe organ failure.'*  
 *'So far there are no known survivors.'*  
@@ -61,5 +60,7 @@ It's louder now, inside my head, a little bit like nails down a chalkboard.
 I throw my hands over my ears, wishing there was some way I could block it out, wanting it to stop, needing the nightmare of the last few days to end.  
 *Knock, knock.*  
 "Hello?"  
-Wait, was that…a voice? 
+Wait, was that…a voice?
 
+  
+[Part Three](https://www.reddit.com/r/nosleep/s/bmFamB5aXb)

@@ -12,9 +12,9 @@ I spoke to her about it privately and asked whether looking at pictures of her m
 
 This wasn't the first time she'd mentioned seeing her mother. Something that might surprise people who don't work in this field is how often children report seeing dead relatives. It's not something we generally discourage. A lot of the time it's a dream that the child has difficulty distinguishing from a real experience, particularly if they're under seven or eight. 
 
-So I asked a few of the usual questions. Where was she when she saw her? Was she asleep? Did her mum look the way she remembered her? 
+So I asked a few of the usual questions. Where was she when she saw her? Was she asleep? Did her mum look the way she remembered her?
 
-She said something here that I initially misunderstood. 
+She said something here that I initially misunderstood.
 
 She said her mum didn't want her to know what she looked like anymore.
 
@@ -32,7 +32,7 @@ Anyway, I spent a good portion of Saturday going through some of my older files 
 
 I've been reading through them on and off since Saturday. What I'm particularly struggling with is that in almost every instance, I've encouraged these children to do the exact opposite of what their relatives were asking them to do.
 
-I've transcribed some of the relevant sections below. There's obviously a lot of material I've had to leave out for confidentiality reasons. 
+I've transcribed some of the relevant sections below. There's obviously a lot of material I've had to leave out for confidentiality reasons.
 
 **June 2011 — Male, 6**
 
@@ -68,4 +68,4 @@ There are a few instances in the more recent files of children who stopped seein
 
 I keep thinking about all the children who begged me to let them forget, and how much of my time with them was spent making sure they didn't.
 
-I'll keep you updated. 
+I'll keep you updated.

@@ -2,7 +2,7 @@ Let’s get this out of the way: I am not a good person who made some bad choice
 
 I was not *blinded by rage*. 
 
-I knew what I was doing. 
+I knew what I was doing.
 
 From the first swing to the very last. 
 
@@ -46,9 +46,9 @@ Yip was the kindest man I’ve ever known. 
 
 “Just…don’t.” 
 
-His brown eyes widened at something over my shoulder. 
+His brown eyes widened at something over my shoulder.
 
-The veritable Adonis cast his head to the floor and slinked away, tail tucked between his legs. 
+The veritable Adonis cast his head to the floor and slinked away, tail tucked between his legs.
 
 Heard who spooked Yip before I saw them. Slow, plodding footsteps accompanied wet, ragged exhales. A sleepwalker drowning on perfectly good air. 
 
@@ -60,7 +60,7 @@ Impossibly, unnaturally swollen. 
 
 My old man died of heart failure: fluid soaking up in all the wrong places, legs like tree trunks in his casket. But this guy…it was everywhere. Every inch of him seemed primed to burst. 
 
-He passed me. 
+He passed me.
 
 Stared daggers at the retreating Yip, even as the man melted into a crowd, even as a correctional office loudly announced themselves and pulled me away; he just kept staring. 
 
@@ -78,7 +78,7 @@ My cell wasn’t much more than a toilet and a mattress, but to my absolute asto
 
 That rest never came. 
 
-Tossed and turned the whole night on account of the strange ambient noise that pervaded St. Kolvolt’s after sunset. Started with these ghastly whispers. Wind with a gothic melody, so quiet I assumed I was imagining things until I stood up and realized it was louder in one of the corners. Wasn’t easy to see the perforations in the dark, but when I dragged my fingertips down the wall, I could feel them. 
+Tossed and turned the whole night on account of the strange ambient noise that pervaded St. Koval’s after sunset. Started with these ghastly whispers. Wind with a gothic melody, so quiet I assumed I was imagining things until I stood up and realized it was louder in one of the corners. Wasn’t easy to see the perforations in the dark, but when I dragged my fingertips down the wall, I could feel them. 
 
 The cell had a goddamned speaker system. 
 
@@ -94,7 +94,7 @@ So, yeah, sleep wasn’t on the menu that first night. Terrible timing. I had it
 
 But I was worried for nothing. 
 
-Everyone kept to themselves. Spoke politely. Shared books without argument or insult. I couldn’t wrap my head around it. I’d spent a few months in county jail when I was young, and that shit was like being locked up in the Roman Colosseum. These people looked like the same sort of clientele - cold-eyed bastards with the facial scars and the finger tattoos - but they didn’t act like them. They were meek. Completely and utterly neutered. 
+Everyone kept to themselves. Spoke politely. Shared books without argument or insult. I couldn’t wrap my head around it. I’d spent a few months in county jail when I was young, and that shit was like being locked up in the Roman Colosseum. These people looked like the same sort of clientele - cold-eyed bastards with the facial scars and the finger tattoos - but they didn’t act like them. They were meek. Completely and utterly neutered.
 
 Wouldn’t have to wait long to find out what kept them in check. 
 
@@ -108,7 +108,7 @@ And the swollen man watched him like a hawk. 
 
 Then, one morning, I woke up, looked out of my cell, and assumed I'd lost my mind, because what I saw made no earthly sense. Locks of curly hair, made of honey-colored metal, draped over golden shoulders. 
 
-But the truth was undeniable. 
+But the truth was undeniable.
 
 Overnight, the statue had been rotated 180 degrees. 
 
@@ -118,7 +118,7 @@ The only noise I’d heard was the speaker system’s placid melody.
 
 And now, St. Koval was staring directly into Daisy’s cell. 
 
-\- - - - - 
+\- - - - -
 
 It happened during breakfast. 
 
@@ -196,7 +196,7 @@ I ground my teeth hard enough to displace a filling.  
 
 I’d fallen for Yip’s ploy. 
 
-He'd been fucking with me. 
+He'd been fucking with me.
 
 Rage frothed beneath my skin. I felt the outburst coming, but before it could materialize, something caught my attention. I could hear the melody more clearly.  
 
@@ -216,7 +216,7 @@ He might have been screaming somewhere within the central chamber. 
 
 It was too deafening to tell. 
 
-God only knows how long it lasted. 
+God only knows how long it lasted.
 
 How long *he* lasted. 
 
@@ -240,7 +240,7 @@ Standing at the feet of St. Koval, skin swollen, breathing heavy. He stared at u
 
 That’s how all the apostles smell when they’re fresh. 
 
-\- - - - - 
+\- - - - -
 
 Four years before I was due to be released, Yip got his happy ending. 
 
@@ -306,7 +306,7 @@ I picked up a small stone and skulked toward the young man. 
 
 This was my chance. 
 
-If I was on the chopping block, I’d create a better candidate: a textbook example of a volatile soul, just like Daisy. A fight should do it; I’d start the mayhem, direct the young man’s ire at someone else, and walk away like nothing happened. 
+If I was on the chopping block, I’d create a better candidate: a textbook example of a volatile soul, just like Daisy. A fight should do it; I’d start the mayhem, direct the young man’s ire at someone else, and walk away like nothing happened.
 
 I raised my arm. 
 
@@ -344,7 +344,7 @@ But the moment I put one foot into that van - 
 
 it all came crashing down. 
 
-A golden idol hung from the woman’s necklace, locks of honey-colored hair peeking out from beneath her blazer. 
+A golden idol hung from the woman’s necklace, locks of honey-colored hair peeking out from beneath her blazer.
 
 The radio was on; a faint gothic melody drifted through the speakers. 
 
@@ -376,7 +376,7 @@ I dove into the forest. 
 
 And I just kept going. 
 
-\- - - - - 
+\- - - - -
 
 Been on the run for about a week now. 
 
@@ -400,7 +400,7 @@ No weapons were in the car. 
 
 I rolled my shoulders, gripped the wheel at ten-and-two, and waited. 
 
-Knuckles hit the glass beside me. 
+Knuckles hit the glass beside me.
 
 All I could see was a thick-set torso through the window. I took a deep breath and started rolling it down.
 
@@ -434,9 +434,9 @@ But I think I get it now. 
 
 I thought all apostles burn out quickly, but Yip was released four years ago, and I imagine he’s been an apostle all that time. 
 
-So why's he still alive? 
+So why's he still alive?
 
-What makes him different than people like Daisy? 
+What makes him different than people like Daisy?
 
 His temperament. 
 
@@ -450,9 +450,9 @@ But stable ones? 
 
 The ones who are level-headed enough to survive that prison? 
 
-They live longer. 
+They live longer.
 
-They're the ones St. Koval wants. 
+They're the ones St. Koval wants.
 
 If they're really, truly stable, who knows how long they could last?
 
@@ -460,6 +460,6 @@ Under the right guidance, who knows what they’re capable of? 
 
 With enough cruelty, who knows how long 
 
-they can be made 
+they can be made
 
 [to suffer?](https://www.reddit.com/r/unalloyedsainttrina/comments/1j88zl3/welcome_to_a_very_chaotic_horror_subredditupdated/)
