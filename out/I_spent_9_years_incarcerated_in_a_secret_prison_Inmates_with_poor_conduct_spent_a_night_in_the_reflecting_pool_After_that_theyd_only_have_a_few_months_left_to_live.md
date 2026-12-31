@@ -106,7 +106,7 @@ Oozing sores up and down his arms. Skinny like the dead. Practically toothless. 
 
 And the swollen man watched him like a hawk. 
 
-Then, one morning, I woke up, looked out of my cell, and assumed I'd lost my mind, because what I saw made no earthly sense. Locks of curly hair, made of honey-colored metal, draped over golden shoulders. 
+Then, one morning, I woke up, looked out of my cell, and assumed I'd lost my mind, because what I saw made no earthly sense. Locks of curly hair made of honey-colored metal, draped over golden shoulders. 
 
 But the truth was undeniable.
 
@@ -130,9 +130,9 @@ Daisy stopped.
 
 Looked the man up and down. 
 
-His lips twisted into a wild smirk; I suppose he favored his odds. 
+His lips twisted into a vicious smirk; I suppose he favored his odds. 
 
-He slogged the swollen man across the jaw. 
+He slugged the swollen man across the jaw. 
 
 The *crunch* of Daisy’s knuckles breaking echoed through the mess hall. 
 
@@ -400,7 +400,7 @@ No weapons were in the car. 
 
 I rolled my shoulders, gripped the wheel at ten-and-two, and waited. 
 
-Knuckles hit the glass beside me.
+Knuckles tapped the glass beside me.
 
 All I could see was a thick-set torso through the window. I took a deep breath and started rolling it down.
 

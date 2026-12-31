@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/zigUyMxfVM)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/NyqwCzaR26)
+[Previously](https://www.reddit.com/r/nosleep/s/zigUyMxfVM)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/NyqwCzaR26)|[ Next](https://www.reddit.com/r/nosleep/s/ZCQKj5NEVq)
 
 The little girl was sitting at my coffee table one afternoon when I felt somebody tap my knee.
 
