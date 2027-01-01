@@ -1,6 +1,6 @@
 Currently posting my thoughts to see what others think about this situation. Sorry if it's a little different than the other posts. It originally was something I wrote down in my notes app, so I simply copy and pasted it from there. My thoughts are more accurate and less fuzzy when I can get them out through words. Something I'm still trying to get used to being someone who has always relied on visual communication instead.
 
-Entry 1
+# Entry 1
 
 >While I understood that my latest work was technically accurate: the imagery of the sea composed of dynamic lines, shapes, and forms; with a pleasing combination of color and lighting for the sunset lit scene; and even a brilliantly laid out composition of beach goers, I could not for the life of me shake the feeling that something was off. But as much as I wanted to finish the seaside landscape that had taken me weeks to complete, anxiety began to creep in, sowing the seeds of doubt. I put everything into capturing the beach my family vacationed at every summer during my distant childhood, but now, gazing at the piece as a whole, I couldn’t tell what was missing. Maybe I needed a break from the work in progress, the emotional distance of a week or perhaps a month of being away from it. The time arming me with the ability to see what I could not at the moment.
 
@@ -27,7 +27,7 @@ But even as I went about my day, I couldn’t help but obsess about the painting
 
 >Once I was sure the painting wouldn’t be ruined by it, I covered the beach from my childhood with an old shirt. The phone call I had hours ago played in my mind. The fact that some stranger would want to pay for a painting spoke volumes of the kind of faith my friends had for my artistic abilities. The next one would be better, I sighed as I lit another cigarette that I knew was bad for me. Nothing felt as untrue as that.
 
-Entry 2
+# Entry 2
 
 >Being one of the last guests to arrive at the dinner party, I found it difficult to mingle with the crowd of strangers gathered in the living area. I knew this friend who had invited me to the party since college, but I hadn’t a clue who the hell anyone else was. Apparently, in the space of five years, my friend became acquainted with a whole slew of boring, self-entitled people.
 
@@ -40,7 +40,7 @@ The doorbell rang a cheerful jingle, and my interest piqued when an amazingly at
 
 >"That would be great," she replied. In the short window of time that elapsed, I took in her image. The woman had straight brown hair that tied up in a neat and orderly bun. Her nose was well defined, almost beak-like in its structure. An observer could tell that she took a lot of pride in her appearance, her figure petite, yet toned. As our conversation changed to more idle talk, I realized how perfect a subject she would be for me to paint. I thought about asking her if she was in a relationship, but the announcement that the food was ready to be served from my friend's partner interrupted me. Damn. Maybe after dinner.
 
->The friend sat everyone down at the table, and I realized he seated us at one corner of the table for the sole purpose of allowing me to talk to my potential client. The first few minutes, I kept snatching glances at the woman, struggling to make any type of conversation. But after a few trickles of meaningless rambling, the floodgates opened and we spent the rest of that evening in a conversation entirely of our own. The others were too busy discussing a company project to hear the woman ask me how long I’ve been making art.  
+>The friend sat everyone down at the table, and I realized he seated us at one corner of the table for the sole purpose of allowing me to talk to my potential client. The first few minutes, I kept snatching glances at the woman, struggling to make any type of conversation. But after a few trickles of meaningless rambling, the floodgates opened and we spent the rest of that evening in a conversation entirely of our own. The others were too busy discussing a company project to hear the woman ask me how long I’ve been making art.
 
 >"Always been skilled at drawing," he said. "I guess for me, painting was the next step up on the evolutionary chain of disappointing my parents."  
 The smile she mirrored back was hesitant.
@@ -53,11 +53,11 @@ The smile she mirrored back was hesitant.
 
 >“You can reach me here,” she said. “When can you start on the painting? I’m free most weekends.”
 
->I blushed when she asked for my number. I knew it was just for business purposes, but I still felt awkward reciting it to her so that she could enter it into her phone. I glanced around at the other people, but they were still making fun of someone at my friend’s company. I did, however, notice how the loud voices bothered the woman, how her eyes averted downwards as the person telling the story raised his. The cacophony of laughter didn’t help either.  
+>I blushed when she asked for my number. I knew it was just for business purposes, but I still felt awkward reciting it to her so that she could enter it into her phone. I glanced around at the other people, but they were still making fun of someone at my friend’s company. I did, however, notice how the loud voices bothered the woman, how her eyes averted downwards as the person telling the story raised his. The cacophony of laughter didn’t help either.
 
 >After dinner, I said goodbye to my friend and found the woman waiting for me outside the house. At first, I considered if she had stayed behind to talk about the price of the commission—something we both mutually avoided discussing the entire night. We did start discussing this, but once the conversation was out of the way, the woman lingered, as if expecting something else. When I stumbled over my words, the woman thanked me, and walked to her car parked in the friend’s driveway. I was dumbfounded, but was slowly becoming eager to work on the project, like when I was younger and learning how to paint for the first time. I would have to have a few beers when I got home to take the edge off from being so social, but the party itself had been a success in my eyes. I watched her leave and then made my way to my own car, where I drove off into the darkened streets.
 
-Entry 3
+# Entry 3
 
 >I woke up the next day with a throbbing migraine. I was able to piece together the events that transpired the night before–going to the party and then meeting the woman who had commissioned art from me–but I still had the biggest hangover I’d had in a while. I looked at my phone and rose with a start. I agreed to meet up with my new client at noon to discuss what exactly she wanted commissioned, and it was already 11 o’clock. Rushing to get ready, I took a quick shower, threw on some clothes I haphazardly rifled through from my dresser, and was out the door in thirty minutes. The drive took me another twenty minutes of commute, and when I arrived at the prearranged destination, a coffee shop I frequented often, I was surprised to see no sign of her anywhere despite giving me the impression of the type of person that would get there fifteen minutes early.
 
@@ -67,7 +67,7 @@ Entry 3
 
 >The woman chuckled, as if what I said was some sort of joke, and then when she realized I was being serious, she told me her name. It was the same name that the woman gave me last night. I froze, unsure how to respond. “Very funny,” I said, my mood souring after a moment of processing, “Did my friend put you up to this?”
 
->The woman didn’t seem to think it was a joke at all. Her smile dropped and in its place was an expression of sheer confusion. “Um, you are the artist I talked to last night? Aren’t you?”  
+>The woman didn’t seem to think it was a joke at all. Her smile dropped and in its place was an expression of sheer confusion. “Um, you are the artist I talked to last night? Aren’t you?”
 
 >The room began to spin as I saw how serious the woman was. Something in the pit of my stomach lurched and I could taste a small surge of vomit in my mouth. Composing myself, I got out my phone. Opening an app, I searched for the woman I had friended the night before, and sure enough, instead of the conservatively dressed woman I remembered talking to, the person staring back at me from the profile pic was the stranger sitting in the chair across the table. I let out an audible gasp, the image of the woman conjuring chills that sent my arm hair standing on end. “This can’t be,” I said. “You’re not…”
 
@@ -81,3 +81,5 @@ Entry 3
 I simply nodded, unable to confirm her request verbally. She let go of my arm and I left, too terrified to remember to throw away my abandoned coffee cup.
 
 I'm reading what I've typed into my app, and still don't know what to think about my retelling of events. There's something inside me that tells me that this is wrong. But when I try to recall the images, the details that should be stored clearly in my visual library, I only get more blurry. Like I have aphantasia. I'm really curious to know what you think about this.
+
+[Part 2](https://www.reddit.com/r/nosleep/s/B62LKoKAZm)

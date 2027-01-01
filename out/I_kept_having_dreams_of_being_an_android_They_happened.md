@@ -134,5 +134,4 @@ I raised my hand. “What are you talking about?”
 
 Allison passed her phone to me. There was a video open. A high-definition video in which
 
-I hang from a rooftop above a shredder
-
+I hang from a rooftop above a [shredder](https://www.reddit.com/r/nosleep/comments/1yz28rv/i_kept_having_dreams_of_being_an_android_i_wish/)
