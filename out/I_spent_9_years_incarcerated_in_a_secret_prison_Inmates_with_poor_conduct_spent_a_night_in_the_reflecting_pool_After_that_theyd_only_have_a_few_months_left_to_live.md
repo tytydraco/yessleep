@@ -20,7 +20,7 @@ Six years for aggravated assault with a deadly weapon, two years for resisting a
 
 Couldn’t catch me complaining. 
 
-Compared to Riker’s, Saint Koval’s Penitentiary and Healing Commune seemed like a luxury resort. Sure, it had all the hallmarks of a prison - high walls, barbed wire, et cetera - but the natural beauty of upstate New York made incarceration seem a little more tolerable. Least I’d be breathing clean air while I waited for my life to start over. 
+Compared to Riker’s, Saint Koval’s seemed like a luxury resort. Sure, it had all the hallmarks of a prison - high walls, barbed wire, et cetera - but the natural beauty of upstate New York made incarceration seem a little more tolerable. Least I’d be breathing clean air while I waited for my life to start over. 
 
 Then I saw the inside. 
 
@@ -244,7 +244,7 @@ That’s how all the apostles smell when they’re fresh. 
 
 Four years before I was due to be released, Yip got his happy ending. 
 
-I worried he wouldn’t, though I never let him know. 
+I worried he wouldn’t, though I never let him know.
 
 Escape didn’t seem like a logical outcome. We’d been siphoned to St. Koval’s for a reason. Military experimentation, or involuntary cult recruitment, or for the sadistic glee of some unhinged billionaire - I couldn’t say, but whatever the reason, it certainly wasn’t legal. Would the institution really tolerate the liability of letting people go? 
 
