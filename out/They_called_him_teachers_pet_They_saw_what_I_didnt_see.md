@@ -1,0 +1,19 @@
+It was the middle of the school term when Ms. Rochelle replaced our fifth grade homeroom teacher, Mr. Forem. Nobody knows what happened to him, but we definitely missed him. He always used to try to make us laugh with his awful jokes and didn’t write me up when I was running late for school.   
+Ms. Rochelle was a middle-aged Black woman with a ponytail, a mole, and she always dressed like a medieval woman. It was her style, I guess. After she introduced herself, she said this sentence that I will never forget: “I will always take care of my babies.”  You’ll see what she means later on. The other kids don’t matter: this story is about Ms. Rochelle, CJ, Dejaun, and Tony. 
+
+CJ was a short, White boy with freckles and always dressed like a goth. CJ was always quiet, and he constantly got picked on by Dejaun and Tony. Dejaun used to say “Let's connect the dots on your face.” CJ had a facial tic that Tony used to mimic. But Dejaun and Tony shut up as soon as they saw Ms. Rochelle turn her eyes towards them. Oftentimes, I ask CJ about his mom, and he says, “She's fine.” I wonder if he told her about his Dejaun and Tony problem.
+
+A week later, CJ started sitting in the seat in front of Ms. Rochelle's desk. They even arrived to homeroom together. Tony has started calling him a teacher’s pet, but Ms. Rochelle started making him stand in the corner. Ms. Rochelle must have been funny, because CJ has started laughing more often. You know, come to think about it, that wasn’t what I was hearing. As the weeks went on, Ms. Rochelle started wearing a black bamboo hat. I'm surprised that the school let her do that with our strict dress code. 
+
+CJ didn’t have many friends, but I wanted him to know that we were cool. So on Monday morning before Dejaun and Tony arrived, I asked CJ how his mom was doing. I also asked what he liked to do for fun. He waited two minutes before lifting his head, and I tell you no lie: I heard him chirping! I tried to look him in the eyes, and they looked like giant eight balls! I put my head down on my desk and kept it there until we changed classes.
+
+This isn’t normal! I don’t believe in dark magic or anything, but there was something about that seat. One Tuesday morning, CJ was late so I sat in his seat. Ms. Rochelle scowled at me, but I ignored her. As soon as I sat down, I felt a dark energy wrap around my neck. I can't really explain it: I was choking, but no sound was coming out of my mouth. I saw nothing but a dark abyss with smoke flying out. After what seemed like a lifetime, CJ walked in. I felt something tapping me on the shoulder, and I gladly gave him his seat back. As soon as the bell rang, I ran out of homeroom that day.
+
+Wednesday morning was the day that CJ broke. Ms. Rochelle was out that day, so Dejaun and Tony took that opportunity to be relentless. They kept calling him “Freckle devil” while the sub sat at his desk reading a book. I wanted to say something, but didn’t know what. After two minutes, CJ crawled out of the room on all fours crying while Dejaun gave Tony a high-five. I was too scared to follow him. Excuse my language, but why the fuck was he walking on his hands and knees?
+
+I was going to get my answer soon. I still can't believe I'm writing this. One Thursday morning before school started, I was sitting at my desk when I heard Ms. Rochelle let out a cackling laugh. She and CJ hadn’t come in yet. Around two minutes later, I heard her say, “Get em” and after that I heard Dejaun and Tony scream. I was too afraid to look out the window. Dejaun and Tony didn't come inside that day. 
+
+Ms. Rochelle walked in, and CJ was right beside her. CJ wasn't walking normally. It was like with each step, he came closer to falling forward. He had gotten more hairy since yesterday. 
+
+Wait! I know I don't see a tail growing! I'm losing my mind! I asked CJ how his mom was doing, and he replied “That's Ms. Rochelle to you.”
+
