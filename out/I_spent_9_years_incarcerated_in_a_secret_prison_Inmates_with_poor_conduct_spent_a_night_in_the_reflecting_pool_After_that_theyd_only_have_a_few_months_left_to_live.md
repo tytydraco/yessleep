@@ -124,7 +124,7 @@ It happened during breakfast. 
 
 The meth-head was making another scene. Screaming about stolen hash fries or something, I honestly can’t remember. But I remember the hush that fell over the mess hall as the swollen man lumbered toward Daisy. Everyone but me knew what was next. 
 
-“Follow me,” the swollen man commanded. His voice was thick and revolting. Mucoid. Buried under decades of phlegm. 
+“Follow me,” the swollen man commanded. His voice was thick and revolting. Mucoid. Buried under decades of rusted phlegm. 
 
 Daisy stopped.
 
@@ -206,7 +206,7 @@ A rollicking crescendo. 
 
 From a whisper to a wail in the blink of an eye. 
 
-Something pierced the dissonance. A noise that inspired a primal, heart-crushing fear. The *squish* of wringing out a wet cloth mixed with the *crackle* of a sunflower seed being crushed between teeth. 
+Something pierced the dissonance. A noise that inspired a primal, heart-crushing fear. The *squish* of wringing out a wet cloth mixed with the *crackle* of a sunflower seed being smashed between teeth. 
 
 Then, Daisy began screaming. 
 
@@ -244,7 +244,9 @@ That’s how all the apostles smell when they’re fresh. 
 
 Four years before I was due to be released, Yip got his happy ending. 
 
-I worried he wouldn’t, though I never let him know. Escape didn’t seem like a logical outcome. We’d been siphoned to St. Koval’s for a reason. Military experimentation, or involuntary cult recruitment, or for the sadistic glee of some unhinged billionaire - I couldn’t say, but whatever the reason, it certainly wasn’t legal. Would the institution really tolerate the liability of letting people go? 
+I worried he wouldn’t, though I never let him know. 
+
+Escape didn’t seem like a logical outcome. We’d been siphoned to St. Koval’s for a reason. Military experimentation, or involuntary cult recruitment, or for the sadistic glee of some unhinged billionaire - I couldn’t say, but whatever the reason, it certainly wasn’t legal. Would the institution really tolerate the liability of letting people go? 
 
 Turns out, they would. 
 

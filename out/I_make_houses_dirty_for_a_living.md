@@ -23,3 +23,5 @@ So I loaded up my van and that’s really all I remember. Everything is so fuzzy
 I dropped the heavy pamper, in complete darkness, and booked it to my car leaving all my equipment inside. That’s why I’m still here. I can’t leave. I brought at least a year’s worth of supplies and I have two clients tomorrow. But I’m afraid to go in. I’m burning up in this damn suit so I’m going to get out and take it off. I think I’m going to go back and collect my belongings. I'll write back when i'm finished.
 
 Please if anyone knows Orlok Moros, can you tell me who he is?
+
+[I make houses dirty for a living - UPDATE](https://www.reddit.com/r/nosleep/s/qHr3aoC7QW)

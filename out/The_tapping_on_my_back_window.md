@@ -1,0 +1,18 @@
+This starts in my car outside McDonald’s around 10:20pm. I was placing an online order for me and my friend who had stayed behind at my apartment on my college campus. I placed my order and drove up to the menu board/speaker and told them I was picking up an online order. 
+
+After confirming my order the employee told me to pull up, so I did, just wanting to this to be quick. Just my luck the person in front of me was one of those people where they order just enough where it takes them forever for the employees to move them along. I don’t blame the employees at all for this. It was late and people like that are really annoying. But I pulled up behind that person and set my car in park to wait. It had been raining hard earlier so there was heavy dripping from the roof down onto the roof of my car. I sighed and turned up the music and zoned out a bit, hoping the car in front of me would pull further up soon. 
+
+When the person in front of me finally pulled up and allowed me to pull up to the first window, the employee wasn’t there and I figured they needed to help get the other employees make more fries or something like that. The McDonald’s in my area is criminally understaffed so something like this wasn’t new. 
+
+After a few seconds I noticed the tapping had moved to my back window and it had gotten quicker. I thought that I had gotten out of the dripping so I pulled up a bit more so the dripping would stop. It didn’t so I got annoyed and looked through my rear view mirror then I screamed. 
+
+There was a hand tapping on my back window at the same pace and volume as the dripping water. The person was crouched behind my car and reaching their hand up to tap on my window. 
+
+I froze for a minute before slamming on my horn to alert nearby people to this weirdo tapping on my window. The person stood up and stared through my back window for a second before taking off into the neighborhood behind the McDonald’s. An employee rushed over to the window not too long after and asked me what the hell my problem was, I rolled down my window a crack and yelled there was a guy behind my car tapping on my window. The employee’s face dropped a bit before telling me that this sort of thing happened a lot and to “not go home right away”. 
+
+I nodded, still shocked by the whole situation, said no to my receipt, and pulled up to the second window after a second because the car in front of me had taken off shortly before I laid on my horn. I grabbed my food and took off, just trying to get the fuck out of the area and drive around for a bit. 
+
+By my college campus, there is an entrance to a highway that I took to the farthest edge of town and turned off by a local pizza joint before going back to my apartment on the other side of town.   
+When I had gotten back into my college apartment’s parking lot, I grabbed my things and the food, booking it back to my building and slammed my door shut, locking all three locks. 
+
+By the look in the guy’s eyes(I had gotten a glimpse at his face before he ran), he was clearly strung out and not all there in reality but it was still terrifying considering the fact that I was stupid and didn’t re-lock my car doors after parking beside the first window. I’m lucky the tapping was all he did and didn’t try to get into my car. I don’t go to that McDonald’s anymore and have since started going to a different restaurant miles away from that McDonald’s. Can’t even look at that place anymore without remembering the guy crouched behind my car while I was briefly unaware.
