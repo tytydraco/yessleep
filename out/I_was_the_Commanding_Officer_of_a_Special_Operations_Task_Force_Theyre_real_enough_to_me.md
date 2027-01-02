@@ -1,4 +1,4 @@
-[Previously](https://www.reddit.com/r/nosleep/s/uJPJEZCWme)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/re2gApfEPg)
+[Previously](https://www.reddit.com/r/nosleep/s/uJPJEZCWme)| [Incident Index](https://www.reddit.com/u/iiHighwind/s/re2gApfEPg)| [Next](https://www.reddit.com/r/nosleep/s/8hXM8HurMH)
 
 I had some trouble doing up the buttons on my shirt the following morning. The knuckles on my right hand had swollen up overnight, and I had to get Clarke to open a bottle of water for me when I got into the office.
 
